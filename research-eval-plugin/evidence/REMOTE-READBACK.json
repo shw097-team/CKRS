@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "kind": "CKRSResearchEvalRemoteReadback",
+  "repository": "https://github.com/shw097-team/CKRS.git",
+  "branch": "feature/ckrs-research-eval-20261217",
+  "pushed_commit": "99f53b2e2d04ab28571d33da102a798434cac047",
+  "ls_remote": "99f53b2e2d04ab28571d33da102a798434cac047\trefs/heads/feature/ckrs-research-eval-20261217",
+  "remote_matches_local": true,
+  "push_note": "Temporary credential store was used and deleted; no credential/log leakage."
+}
