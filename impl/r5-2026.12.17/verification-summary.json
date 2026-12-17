@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "kind": "CKRS_R5_UpgradeImplementation_PublicSummary",
+  "status": "C01_C09_APPLIED_C10_PENDING_EXTERNAL_RECEIPTS",
+  "version": "0.3.0",
+  "ambp_bundle_digest": "04a02a9e62cb3bdc2524cfe421c8457456f18ef8aeed8c001f19029cc6d05b06",
+  "ambp_subject_sha256": "b6b70fe68baf128310c9e2083afb4b21f03824a219840ca4063645574f26580b",
+  "product": {
+    "branch": "impl/r5-product-2026.12.17",
+    "commit": "2b02b815fd1f6ee241e10502f0cca16eae5b5f58",
+    "tree": "1775e2cd6e2d4b94dfd059b908c49d86d1cbae33",
+    "baseline_v022": "4199fbfa08798239558e86c3fbb408e0edd76b64"
+  },
+  "formal_root": {
+    "task_states_completed": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09"
+    ],
+    "referenced_artifacts": 288,
+    "all_referenced_digests_match": true
+  },
+  "backup_pre_r5": {
+    "count": 202,
+    "missing_or_size_mismatch": 0,
+    "sha256_mismatch": 0
+  },
+  "verification": {
+    "r5_contract_target": "15 passed in 20.07s",
+    "product_regression": "94 passed in 115.02s (0:01:55)",
+    "verify_ambp_state": "PASS",
+    "verify_ambp_checks": 17,
+    "selftest_state": "PASS",
+    "selftest_negative_cases": 33,
+    "construction_entry_state": "READY",
+    "construction_entry_next_task": "C10",
+    "completed_tasks": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09"
+    ]
+  },
+  "c10": {
+    "status": "PENDING_EXTERNAL_RECEIPTS",
+    "requirement": "Fresh/foreign CKRS_REVIEW_RECEIPT and exact-set receipts bound to the final product tree; Maker cannot self-sign.",
+    "product_acceptance": "NOT_RUN",
+    "g05_g08": "NOT_RUN",
+    "release": "NOT_APPLICABLE"
+  },
+  "fresh_closure_review": {
+    "verdict": "ACCEPT",
+    "report_sha256": "b3b6b3cc43cee7824961fa50962ee62121b13ea697a696f6436898467adf8ee2",
+    "scope": "local fresh-context closure review; not an external C10 review receipt"
+  }
+}

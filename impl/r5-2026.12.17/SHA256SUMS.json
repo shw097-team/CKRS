@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "kind": "CKRS_R5_Implementation_PublicProjectionSums",
+  "files": {
+    "IMPL-R5-2026.12.17.md": {
+      "bytes": 1067,
+      "sha256": "5bda1c6ecd43818549cf82d77e0b172d26ceb5e9b44a69675c2c90abedbfb9b9"
+    },
+    "impl/r5-2026.12.17/README.md": {
+      "bytes": 2741,
+      "sha256": "af9ffdc5029ecfaa31a6cb5a13dbda314cff03fb482f277f754a9efb307ad796"
+    },
+    "impl/r5-2026.12.17/verification-summary.json": {
+      "bytes": 2032,
+      "sha256": "d2dc7becee578eda1bf456979658bb1c14735c9e0d72a45a57797fb6e70c40c5"
+    }
+  }
+}
