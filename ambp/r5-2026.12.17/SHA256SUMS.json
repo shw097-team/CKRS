@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "kind": "CKRS_AMBP_R5_PublicProjectionSums",
+  "files": {
+    "openspec/changes/build-ckrs/proposal.md": {
+      "bytes": 5305,
+      "sha256": "b2af9d02e647de2846b9fc94d0be4ced870ec7633e77f6bb2c2f703716f4dc0b"
+    },
+    "openspec/changes/build-ckrs/design.md": {
+      "bytes": 8242,
+      "sha256": "7997dd23ce94580d8b212189f3ea4f63b700919c181d5b6e20ff1f6156161c7b"
+    },
+    "openspec/changes/build-ckrs/tasks.md": {
+      "bytes": 4450,
+      "sha256": "5128c27b071cbb4bd6cf938486f890b90ab25c77f37cfdf0320666a4f2683837"
+    },
+    "openspec/changes/build-ckrs/specs/ckrs/delivery-governance/spec.md": {
+      "bytes": 6912,
+      "sha256": "5813abfd4e4058275b2e07921f75f8fc6638280b42f0e98ad263b3ebe3ebc689"
+    },
+    "openspec/changes/build-ckrs/specs/ckrs/engineering-research/spec.md": {
+      "bytes": 3632,
+      "sha256": "6e3881260aca81ceee242caf6461c5a87477cac6e7284b9517447595d79700b6"
+    },
+    "openspec/changes/build-ckrs/specs/ckrs/evidence-verification/spec.md": {
+      "bytes": 8950,
+      "sha256": "5b81a272bd11c9961bde6c405f6f5dbbfe6db5144063478092d6ffcede80d547"
+    },
+    "openspec/changes/build-ckrs/specs/ckrs/knowledge-sources/spec.md": {
+      "bytes": 14139,
+      "sha256": "1dc7fa2c2221174615aeb278adc84b395fbf146d0471ebbcf2ecf8821b9c6579"
+    },
+    "openspec/changes/build-ckrs/specs/ckrs/product-foundation/spec.md": {
+      "bytes": 5649,
+      "sha256": "ed66d0a4900990461378ffd3b080e7c6c74e2a4a21b14aefffbdef0af501f474"
+    },
+    "openspec/changes/build-ckrs/specs/ckrs/research-workflow/spec.md": {
+      "bytes": 11185,
+      "sha256": "d601c0bbb1c026f118fc9944d39aebb732acacd6876108b1bfe36243ba9209a6"
+    },
+    "cases/cases.tsv": {
+      "bytes": 21466,
+      "sha256": "15270cf298e0a4b0cd350c7955ce1e7f2f1a28bc08786f6bfb755ed9c0211045"
+    },
+    "cases/expected-case-ids.json": {
+      "bytes": 963,
+      "sha256": "c4b18e3d29704c07fe4085d0ee4b94a814445dbb3117e99e909d4bf389df018a"
+    },
+    "dag.tsv": {
+      "bytes": 2213,
+      "sha256": "4c9b0bf5280017fba1d01ba84833035a482c52223f6431c0af6ed66e5dfd75ad"
+    }
+  }
+}
