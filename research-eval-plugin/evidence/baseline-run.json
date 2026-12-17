@@ -1,0 +1,6 @@
+{
+  "ok": true,
+  "baseline_digest": "57398611bab358604d3f5320660984837c2ea8c76786553b84fa7c7cb13dad01",
+  "target_digest": "ce3392f78831309362c5c4bf3225a5205150ce3457015e57694ebda746a91212",
+  "out": "evaluation/research-capability/pre-upgrade"
+}

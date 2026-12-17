@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.tmp
+.pytest_cache/
+evidence/fde/pytest-temp/
+evidence/**/pytest-temp/

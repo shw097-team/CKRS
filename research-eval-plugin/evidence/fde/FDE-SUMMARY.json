@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "kind": "CKRSResearchEvalFdeSummary",
+  "submission_class": "TEST_ENV_ONLY",
+  "bundle_revision": "2026.12.17-research-eval-4",
+  "bundle_digest": "7b7c3bc774e2ebfb0011e6fa40114b7cfa63f3ce12915db802128650f581696c",
+  "formal_root": "formal-roots/ckrs-research-eval-r4final",
+  "target_digest": "ce3392f78831309362c5c4bf3225a5205150ce3457015e57694ebda746a91212",
+  "tasks": {
+    "T01": "APPLIED",
+    "T02": "APPLIED",
+    "T03": "APPLIED",
+    "T04": "APPLIED",
+    "T05": "APPLIED",
+    "T06": "APPLIED"
+  },
+  "all_applied": true
+}

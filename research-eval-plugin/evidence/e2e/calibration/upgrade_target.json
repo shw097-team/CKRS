@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "kind": "CKRSResearchEvalUpgradeTarget",
+  "mission_id": "CALIBRATION",
+  "created_at": "2026-12-17T00:00:00Z",
+  "baseline_digest": "988cd7f22401a680ea07c73266d52f0c9ddef9ae015cc74a5dc48cb1cff7a039",
+  "evidence_level": "TEST_ENV_ONLY_FIXTURE",
+  "claim_scope": "ITERATION_TARGET_LIMITED_BASELINE",
+  "task_suite": {},
+  "criteria": {
+    "min_tasks": 2,
+    "min_repeats": 1,
+    "required_strata": [
+      "S1",
+      "S2"
+    ],
+    "required_arms": [
+      "native",
+      "current",
+      "upgrade"
+    ],
+    "required_improvements": [
+      "breadth",
+      "depth",
+      "overall_coverage",
+      "usability"
+    ],
+    "min_gain": {
+      "breadth": 0.05,
+      "depth": 0.05,
+      "overall_coverage": 0.05,
+      "usability": 0.05
+    },
+    "max_cost_ratio": 3.0,
+    "min_traceability": 0.9,
+    "correctness_noninferiority_margin": -0.02,
+    "critical_errors_zero": true
+  },
+  "track_policy": {
+    "standard_efficiency": {
+      "enabled": true,
+      "default": true,
+      "max_cost_ratio": 1.0
+    },
+    "high_allowance": {
+      "enabled": true,
+      "requires_opt_in": true,
+      "soft_ratio": 2.0,
+      "target_ratio": 2.5,
+      "hard_ratio": 3.0,
+      "ratio_rule": "mean<=hard and p90<=hard and max<=hard"
+    },
+    "cross_track_claim_forbidden": true
+  },
+  "baseline_metrics": {
+    "N": {
+      "quality": 0.96875
+    },
+    "C": {
+      "quality": 1.0
+    }
+  },
+  "baseline_cost": {
+    "N": {},
+    "C": {}
+  },
+  "native": {
+    "arm_id": "N",
+    "role": "native",
+    "version": "Native",
+    "toolchain": [],
+    "budget_mode": "standard",
+    "metrics": {
+      "quality": 0.96875
+    },
+    "cost": {}
+  },
+  "current": {
+    "arm_id": "C",
+    "role": "current",
+    "version": "0.2.2",
+    "toolchain": [],
+    "budget_mode": "standard",
+    "metrics": {
+      "quality": 1.0
+    },
+    "cost": {}
+  },
+  "reference": null,
+  "deficits": [
+    {
+      "metric": "quality",
+      "native": 0.96875,
+      "current": 1.0,
+      "gap_current_minus_native": 0.03125,
+      "deficit": false
+    }
+  ],
+  "required_matrix": {
+    "min_tasks": 2,
+    "min_repeats": 1,
+    "required_strata": [
+      "S1",
+      "S2"
+    ],
+    "required_arms": [
+      "native",
+      "current",
+      "upgrade"
+    ]
+  },
+  "baseline_sources": [
+    "S"
+  ],
+  "known_strengths": [],
+  "known_deficits": [],
+  "limitations": [],
+  "required_next_evidence": [
+    "Full typed 48-task/4-stratum candidate bundle before any production claim.",
+    "Host telemetry plus source snapshots and locators for material claims.",
+    "Independent fresh review; tool output is TEST_ENV_ONLY until accepted."
+  ],
+  "target_digest": "fa61c1e04266c971714b731c3979abf68678f43889f112995d28779cea0e8f47"
+}

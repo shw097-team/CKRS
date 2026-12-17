@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "kind": "CKRSResearchEvalDelivery",
+  "submission_class": "TEST_ENV_ONLY",
+  "mission": "CKRS-RESEARCH-EVAL-2026.12.17",
+  "product": "ckrs-research-eval",
+  "version": "0.1.0",
+  "am_blueprint_revision": "2026.12.17-research-eval-4",
+  "am_blueprint_bundle_digest": "7b7c3bc774e2ebfb0011e6fa40114b7cfa63f3ce12915db802128650f581696c",
+  "artifacts": {
+    "package_zip": {
+      "path": "delivery/ckrs-research-eval-0.1.0.zip",
+      "sha256": "8fdf097db3c01d67ac8db53fe08c1dac4e6ad7ec035dd754f306847c32780ed7",
+      "bytes": 30332
+    },
+    "skill": {
+      "path": "plugin-dist/ckrs-research-eval/skills/ckrs-research-eval/SKILL.md",
+      "sha256": "e881134d3ae302f7e31c1b81e2b8bdcd79aab681bc2ec23ca0502f813a88c3f5"
+    },
+    "cli": {
+      "path": "plugin-dist/ckrs-research-eval/skills/ckrs-research-eval/scripts/research_eval.py",
+      "sha256": "fe4c88a5638896ec90db13745919151fc52e510a8308947e6f00cdf2589a042f"
+    },
+    "tests": {
+      "path": "plugin-dist/ckrs-research-eval/tests/test_research_eval.py",
+      "sha256": "1f28f29578e98b44a7652ede20cf59058c200b4afeb8ae93e713bae614910703"
+    },
+    "baseline": {
+      "path": "evaluation/research-capability/pre-upgrade/baseline.json",
+      "sha256": "24777a3d3a0c43353ae8721287c207c131f725b8945479367961e8c7e931fe07"
+    },
+    "target": {
+      "path": "evaluation/research-capability/pre-upgrade/upgrade_target.json",
+      "sha256": "b406c899188ef5c2a75526f84c9e9f491b8d9ff10b18045d588e293dac0a2d06",
+      "target_digest": "ce3392f78831309362c5c4bf3225a5205150ce3457015e57694ebda746a91212"
+    },
+    "install_readback": {
+      "path": "delivery/INSTALL-READBACK.json",
+      "sha256": "c9af0ffc95fd13022118e6c7239fb9077fdc089beb86a96fff81264e9c449c22"
+    },
+    "fde_summary": {
+      "path": "evidence/fde/FDE-SUMMARY.json",
+      "sha256": "e6fbc8abe7d0401d4d3fc975dee3b0585eafacbcb956e82eaa67dc0f3414bf63"
+    }
+  },
+  "verification": {
+    "pytest": "15 passed, 1 skipped (Windows symlink privilege)",
+    "fde": "T01-T06 APPLIED, formal_root=formal-roots/ckrs-research-eval-r4final",
+    "fresh_review": "ACCEPT; no remaining P0/P1",
+    "ckrs_core_changed": false,
+    "pa_ases_runtime_dependency": false
+  },
+  "limitations": [
+    "TEST_ENV_ONLY; no formal release or independent qualification.",
+    "Pre-upgrade baseline is frozen V2/V3 legacy summary evidence, not a new 48-task run.",
+    "Locator traceability validates non-empty locator + verified snapshot hash, not semantic entailment.",
+    "Symlink/reparse regression is skipped on this Windows host without symlink privilege."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "task": "T01",
+  "manifest_version": "0.1.0",
+  "marketplace": "ckrs-research-eval-local",
+  "outside_addon_changed": [],
+  "plugin_manifest_sha256": "c40cd6079cd6936c1e70c8e5b567fe37dcbec1157e8a2e0c4132cdc23fcea9ca"
+}

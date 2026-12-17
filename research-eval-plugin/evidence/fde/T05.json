@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "task": "T05",
+  "target_digest": "ce3392f78831309362c5c4bf3225a5205150ce3457015e57694ebda746a91212",
+  "target_sha256": "b406c899188ef5c2a75526f84c9e9f491b8d9ff10b18045d588e293dac0a2d06",
+  "baseline_sha256": "24777a3d3a0c43353ae8721287c207c131f725b8945479367961e8c7e931fe07",
+  "deficit_count": 3
+}

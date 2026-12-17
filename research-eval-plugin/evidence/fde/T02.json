@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "task": "T02",
+  "skill_sha256": "e881134d3ae302f7e31c1b81e2b8bdcd79aab681bc2ec23ca0502f813a88c3f5",
+  "commands": [
+    "init",
+    "baseline",
+    "score",
+    "compare",
+    "target",
+    "verify"
+  ]
+}

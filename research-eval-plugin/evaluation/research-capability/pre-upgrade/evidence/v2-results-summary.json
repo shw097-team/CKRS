@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "kind": "RFCBenchmarkV2ResultSummary",
+  "status": "TEST_ENV_ONLY",
+  "arm_scores_out_of_48": {
+    "B0_native": {"repeats": {"r1": 48.0, "r2": 48.0}, "mean": 48.0, "normalized_percent": 100.0},
+    "B1_ckrs_0_2_1_local": {"repeats": {"r1": 44.5, "r2": 48.0}, "mean": 46.25, "normalized_percent": 96.35},
+    "B2_ckrs_0_2_2_qmd": {"repeats": {"r1": 48.0, "r2": 45.5}, "mean": 46.75, "normalized_percent": 97.4}
+  },
+  "dimension_means_out_of_2": {
+    "B0_native": {"correctness": 2.0, "citation": 2.0, "completeness": 2.0, "epistemic_control": 2.0},
+    "B1_ckrs_0_2_1_local": {"correctness": 2.0, "citation": 1.708, "completeness": 2.0, "epistemic_control": 2.0},
+    "B2_ckrs_0_2_2_qmd": {"correctness": 1.917, "citation": 1.958, "completeness": 2.0, "epistemic_control": 1.917}
+  },
+  "judge_agreement": {
+    "pair_count": 144,
+    "exact_agreement": 0.9583,
+    "within_one_agreement": 1.0,
+    "cohen_kappa_unweighted_3cat": 0.4808,
+    "note": "kappa paradox: extreme ceiling with only 6/144 disagreements"
+  },
+  "objective_citation": {
+    "all_line_bounds_valid_rate": 1.0,
+    "B0_quote_in_range_pooled": "77/80 = 0.9625",
+    "B1_quote_in_range_pooled": "97/101 = 0.9604",
+    "B2_quote_in_range_pooled": "84/90 = 0.9333"
+  },
+  "setup_seconds": {
+    "B0_native": 0.0,
+    "B1_ckrs_0_2_1_local": 1.182,
+    "B2_ckrs_0_2_2_qmd": 40.026
+  },
+  "headline": "No quality superiority demonstrated for CKRS on six closed-corpus factual tasks; native B0 reached ceiling. B2 improved slightly over B1 but differences are within judge/stochastic noise."
+}

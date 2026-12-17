@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "kind": "CKRSResearchEvalInstallReadback",
+  "submission_class": "TEST_ENV_ONLY",
+  "host": "Codex CLI 0.164.0 isolated CODEX_HOME",
+  "plugin_id": "ckrs-research-eval@ckrs-research-eval-local",
+  "name": "ckrs-research-eval",
+  "version": "0.1.0",
+  "installed": true,
+  "enabled": true,
+  "install_policy": "AVAILABLE",
+  "auth_policy": "ON_INSTALL",
+  "commands": [
+    "init",
+    "baseline",
+    "score",
+    "compare",
+    "target",
+    "verify",
+    "check-tree"
+  ]
+}

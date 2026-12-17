@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "kind": "CKRSResearchEvalUpgradeTarget",
+  "mission_id": "CKRS-PREUPGRADE-TARGET-2026.12.17",
+  "created_at": "2026-12-17T00:00:00Z",
+  "baseline_digest": "57398611bab358604d3f5320660984837c2ea8c76786553b84fa7c7cb13dad01",
+  "evidence_level": "TEST_ENV_ONLY_LEGACY_SUMMARY",
+  "claim_scope": "ITERATION_TARGET_LIMITED_BASELINE",
+  "task_suite": {
+    "id": "CKRS-PREUPGRADE-V2-V3-2026.12.16",
+    "task_count": 7,
+    "benchmarks": [
+      "RFCBenchmarkV2(6)",
+      "BestEffortV3(1)"
+    ],
+    "repeats": {
+      "V2": 2,
+      "V3": 1
+    },
+    "strata": [
+      "S1-closed-authoritative",
+      "S2-longform-open"
+    ],
+    "description": "Frozen pre-upgrade evidence only; less than the 48-task four-stratum production graduation suite."
+  },
+  "criteria": {
+    "min_tasks": 48,
+    "min_repeats": 2,
+    "required_strata": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "required_arms": [
+      "native",
+      "current",
+      "upgrade"
+    ],
+    "required_improvements": [
+      "breadth",
+      "depth",
+      "overall_coverage",
+      "usability"
+    ],
+    "min_gain": {
+      "breadth": 0.05,
+      "depth": 0.05,
+      "overall_coverage": 0.05,
+      "usability": 0.05
+    },
+    "max_cost_ratio": 3.0,
+    "min_traceability": 0.9,
+    "correctness_noninferiority_margin": -0.02,
+    "critical_errors_zero": true
+  },
+  "track_policy": {
+    "standard_efficiency": {
+      "enabled": true,
+      "default": true,
+      "max_cost_ratio": 1.0
+    },
+    "high_allowance": {
+      "enabled": true,
+      "requires_opt_in": true,
+      "soft_ratio": 2.0,
+      "target_ratio": 2.5,
+      "hard_ratio": 3.0,
+      "ratio_rule": "mean<=hard and p90<=hard and max<=hard"
+    },
+    "cross_track_claim_forbidden": true
+  },
+  "baseline_metrics": {
+    "NATIVE-B0": {
+      "v3_open_longform_quality": 0.96875,
+      "v2_closed_corpus_quality": 1.0,
+      "v2_quote_in_range_rate": 0.9625
+    },
+    "CURRENT-CKRS-0.2.2-QMD": {
+      "v3_open_longform_quality": 1.0,
+      "v2_closed_corpus_quality": 0.9739583333333334,
+      "v2_quote_in_range_rate": 0.933333
+    },
+    "REFERENCE-CKRS-0.2.1": {
+      "v3_open_longform_quality": 1.0,
+      "v2_closed_corpus_quality": 0.9635416666666666,
+      "v2_quote_in_range_rate": 0.960396
+    }
+  },
+  "baseline_cost": {
+    "NATIVE-B0": {
+      "v3_wall_minutes": 15.0,
+      "v3_wall_minutes_ratio_to_native": 1.0,
+      "v3_report_chars": 45019.0,
+      "v3_report_chars_ratio_to_native": 1.0,
+      "v2_index_setup_seconds": 0.0
+    },
+    "CURRENT-CKRS-0.2.2-QMD": {
+      "v3_wall_minutes": 36.0,
+      "v3_wall_minutes_ratio_to_native": 2.4,
+      "v3_report_chars": 99250.0,
+      "v3_report_chars_ratio_to_native": 2.204625,
+      "v2_index_setup_seconds": 40.026
+    },
+    "REFERENCE-CKRS-0.2.1": {
+      "v3_wall_minutes": 27.0,
+      "v3_wall_minutes_ratio_to_native": 1.8,
+      "v3_report_chars": 90875.0,
+      "v3_report_chars_ratio_to_native": 2.018592,
+      "v2_index_setup_seconds": 1.182
+    }
+  },
+  "native": {
+    "arm_id": "NATIVE-B0",
+    "role": "native",
+    "version": "Codex Native (V2/V3 B0)",
+    "toolchain": [
+      "native-codex"
+    ],
+    "budget_mode": "standard",
+    "metrics": {
+      "v3_open_longform_quality": 0.96875,
+      "v2_closed_corpus_quality": 1.0,
+      "v2_quote_in_range_rate": 0.9625
+    },
+    "cost": {
+      "v3_wall_minutes": 15.0,
+      "v3_wall_minutes_ratio_to_native": 1.0,
+      "v3_report_chars": 45019.0,
+      "v3_report_chars_ratio_to_native": 1.0,
+      "v2_index_setup_seconds": 0.0
+    }
+  },
+  "current": {
+    "arm_id": "CURRENT-CKRS-0.2.2-QMD",
+    "role": "current",
+    "version": "CKRS v0.2.2 + QMD 2.9.0",
+    "toolchain": [
+      "ckrs@4199fbfa08798239558e86c3fbb408e0edd76b64",
+      "qmd-2.9.0"
+    ],
+    "budget_mode": "standard",
+    "metrics": {
+      "v3_open_longform_quality": 1.0,
+      "v2_closed_corpus_quality": 0.9739583333333334,
+      "v2_quote_in_range_rate": 0.933333
+    },
+    "cost": {
+      "v3_wall_minutes": 36.0,
+      "v3_wall_minutes_ratio_to_native": 2.4,
+      "v3_report_chars": 99250.0,
+      "v3_report_chars_ratio_to_native": 2.204625,
+      "v2_index_setup_seconds": 40.026
+    }
+  },
+  "reference": {
+    "arm_id": "REFERENCE-CKRS-0.2.1",
+    "role": "reference",
+    "version": "CKRS v0.2.1 + QMD",
+    "toolchain": [
+      "ckrs@v0.2.1",
+      "qmd-2.9.0"
+    ],
+    "budget_mode": "standard",
+    "metrics": {
+      "v3_open_longform_quality": 1.0,
+      "v2_closed_corpus_quality": 0.9635416666666666,
+      "v2_quote_in_range_rate": 0.960396
+    },
+    "cost": {
+      "v3_wall_minutes": 27.0,
+      "v3_wall_minutes_ratio_to_native": 1.8,
+      "v3_report_chars": 90875.0,
+      "v3_report_chars_ratio_to_native": 2.018592,
+      "v2_index_setup_seconds": 1.182
+    }
+  },
+  "deficits": [
+    {
+      "metric": "v2_closed_corpus_quality",
+      "native": 1.0,
+      "current": 0.9739583333333334,
+      "gap_current_minus_native": -0.02604166666666663,
+      "deficit": true
+    },
+    {
+      "metric": "v2_quote_in_range_rate",
+      "native": 0.9625,
+      "current": 0.933333,
+      "gap_current_minus_native": -0.029167000000000054,
+      "deficit": true
+    },
+    {
+      "metric": "v3_open_longform_quality",
+      "native": 0.96875,
+      "current": 1.0,
+      "gap_current_minus_native": 0.03125,
+      "deficit": false
+    }
+  ],
+  "required_matrix": {
+    "min_tasks": 48,
+    "min_repeats": 2,
+    "required_strata": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "required_arms": [
+      "native",
+      "current",
+      "upgrade"
+    ]
+  },
+  "baseline_sources": [
+    "V2-SUMMARY",
+    "V2-PROTOCOL",
+    "V3-SUMMARY",
+    "V3-PROTOCOL"
+  ],
+  "known_strengths": [
+    "Current v0.2.2+QMD had 32/32 on the single V3 best-effort task versus 31/32 native.",
+    "Current evidence showed no critical errors in the V3 sample and 0.9333 V2 quote-in-range rate."
+  ],
+  "known_deficits": [
+    "V2 closed corpus: current 46.75/48 is 1.25 raw points (2.60pp) below native 48/48.",
+    "V3 relied on one task, n=1 per arm, one completed judge, and a 23/24 rubric cell ceiling; not statistically decisive.",
+    "Current V3 wall time ~2.4x native and report chars ~2.204x native; standard efficiency gate is not met.",
+    "Prior summaries lack typed claim coverage, breadth/depth tree, traceability and host token/tool telemetry.",
+    "V2 setup index time was 40.026s for v0.2.2+QMD versus 0s for native on-demand lookup.",
+    "The current plugin CLI v0.2.1 reproduced default cost/subagent/experiment EXHAUSTED behavior before new upgrade implementation."
+  ],
+  "limitations": [
+    "Historical summary evidence only; values normalized per source max.",
+    "No unmeasured cost is zero-filled.",
+    "V2 and V3 are different scales/suites and are recorded as separate observations.",
+    "All data is TEST_ENV_ONLY and not independent qualification."
+  ],
+  "required_next_evidence": [
+    "Full typed 48-task/4-stratum candidate bundle before any production claim.",
+    "Host telemetry plus source snapshots and locators for material claims.",
+    "Independent fresh review; tool output is TEST_ENV_ONLY until accepted."
+  ],
+  "target_digest": "ce3392f78831309362c5c4bf3225a5205150ce3457015e57694ebda746a91212"
+}

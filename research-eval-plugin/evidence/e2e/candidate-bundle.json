@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "kind": "CKRSResearchEvalBundle",
+  "mission_id": "CKRS-RESEARCH-EVAL-E2E-2026.12.17",
+  "provenance": {
+    "mode": "formal",
+    "captured_at": "2026-12-17T00:00:00Z",
+    "raw_refs": [
+      {
+        "id": "E2E-RAW",
+        "path": "raw/snapshot.txt",
+        "sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a",
+        "kind": "snapshot"
+      }
+    ],
+    "notes": [
+      "Deterministic E2E fixture only; TEST_ENV_ONLY."
+    ]
+  },
+  "tasks": [
+    {
+      "task_id": "E1",
+      "stratum": "S1",
+      "weight": 1,
+      "repeats": 1,
+      "gold_points": [
+        {
+          "id": "P1",
+          "material": true
+        },
+        {
+          "id": "P2",
+          "material": true
+        },
+        {
+          "id": "P3",
+          "material": true
+        }
+      ]
+    },
+    {
+      "task_id": "E2",
+      "stratum": "S2",
+      "weight": 1,
+      "repeats": 1,
+      "gold_points": [
+        {
+          "id": "P1",
+          "material": true
+        },
+        {
+          "id": "P2",
+          "material": true
+        },
+        {
+          "id": "P3",
+          "material": true
+        }
+      ]
+    }
+  ],
+  "arms": [
+    {
+      "arm_id": "N",
+      "role": "native",
+      "version": "Native",
+      "toolchain": [
+        "native"
+      ],
+      "budget_mode": "standard"
+    },
+    {
+      "arm_id": "C",
+      "role": "current",
+      "version": "0.2.2",
+      "toolchain": [
+        "qmd"
+      ],
+      "budget_mode": "standard"
+    },
+    {
+      "arm_id": "U",
+      "role": "upgrade",
+      "version": "e2e-fixture",
+      "toolchain": [
+        "ckrs",
+        "research-eval"
+      ],
+      "budget_mode": "high",
+      "opt_in": true,
+      "extension_authorization": "TEST_ENV_ONLY calibration owner/task opt-in for 2.5x"
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "N-E1",
+      "task_id": "E1",
+      "arm_id": "N",
+      "repeat": 1,
+      "status": "completed",
+      "claims": [
+        {
+          "claim_id": "N-E1-1",
+          "point_id": "P1",
+          "material": true,
+          "verdict": "correct",
+          "locator": "fixture/E1.md:L1",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        },
+        {
+          "claim_id": "N-E1-2",
+          "point_id": "P2",
+          "material": true,
+          "verdict": "correct",
+          "locator": "fixture/E1.md:L2",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        },
+        {
+          "claim_id": "N-E1-3",
+          "point_id": "P3",
+          "material": true,
+          "verdict": "unsupported",
+          "locator": "fixture/E1.md:L3",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        }
+      ],
+      "coverage": [
+        {
+          "gold_id": "P1",
+          "hit": true,
+          "depth": 1
+        },
+        {
+          "gold_id": "P2",
+          "hit": true,
+          "depth": 1
+        },
+        {
+          "gold_id": "P3",
+          "hit": true,
+          "depth": 1
+        }
+      ],
+      "usability": {
+        "score": 3,
+        "max": 5,
+        "checks": [
+          "decision"
+        ]
+      },
+      "cost": {
+        "wall_seconds": 100.0,
+        "tokens": 1000,
+        "usd": 1.0,
+        "searches": 10,
+        "opens": 5
+      },
+      "evidence": {
+        "critical_errors": 0,
+        "self_reported": false
+      }
+    },
+    {
+      "run_id": "C-E1",
+      "task_id": "E1",
+      "arm_id": "C",
+      "repeat": 1,
+      "status": "completed",
+      "claims": [
+        {
+          "claim_id": "C-E1-1",
+          "point_id": "P1",
+          "material": true,
+          "verdict": "correct",
+          "locator": "fixture/E1.md:L1",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        },
+        {
+          "claim_id": "C-E1-2",
+          "point_id": "P2",
+          "material": true,
+          "verdict": "correct",
+          "locator": "fixture/E1.md:L2",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        },
+        {
+          "claim_id": "C-E1-3",
+          "point_id": "P3",
+          "material": true,
+          "verdict": "unsupported",
+          "locator": "fixture/E1.md:L3",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        }
+      ],
+      "coverage": [
+        {
+          "gold_id": "P1",
+          "hit": true,
+          "depth": 2
+        },
+        {
+          "gold_id": "P2",
+          "hit": true,
+          "depth": 2
+        },
+        {
+          "gold_id": "P3",
+          "hit": false,
+          "depth": 0
+        }
+      ],
+      "usability": {
+        "score": 3,
+        "max": 5,
+        "checks": [
+          "decision"
+        ]
+      },
+      "cost": {
+        "wall_seconds": 80.0,
+        "tokens": 800,
+        "usd": 0.8,
+        "searches": 8,
+        "opens": 4
+      },
+      "evidence": {
+        "critical_errors": 0,
+        "self_reported": false
+      }
+    },
+    {
+      "run_id": "U-E1",
+      "task_id": "E1",
+      "arm_id": "U",
+      "repeat": 1,
+      "status": "completed",
+      "claims": [
+        {
+          "claim_id": "U-E1-1",
+          "point_id": "P1",
+          "material": true,
+          "verdict": "correct",
+          "locator": "fixture/E1.md:L1",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        },
+        {
+          "claim_id": "U-E1-2",
+          "point_id": "P2",
+          "material": true,
+          "verdict": "correct",
+          "locator": "fixture/E1.md:L2",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        },
+        {
+          "claim_id": "U-E1-3",
+          "point_id": "P3",
+          "material": true,
+          "verdict": "correct",
+          "locator": "fixture/E1.md:L3",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        }
+      ],
+      "coverage": [
+        {
+          "gold_id": "P1",
+          "hit": true,
+          "depth": 3
+        },
+        {
+          "gold_id": "P2",
+          "hit": true,
+          "depth": 3
+        },
+        {
+          "gold_id": "P3",
+          "hit": true,
+          "depth": 3
+        }
+      ],
+      "usability": {
+        "score": 5,
+        "max": 5,
+        "checks": [
+          "decision"
+        ]
+      },
+      "cost": {
+        "wall_seconds": 250.0,
+        "tokens": 2500,
+        "usd": 2.5,
+        "searches": 25,
+        "opens": 12
+      },
+      "evidence": {
+        "critical_errors": 0,
+        "self_reported": false
+      }
+    },
+    {
+      "run_id": "N-E2",
+      "task_id": "E2",
+      "arm_id": "N",
+      "repeat": 1,
+      "status": "completed",
+      "claims": [
+        {
+          "claim_id": "N-E2-1",
+          "point_id": "P1",
+          "material": true,
+          "verdict": "correct",
+          "locator": "fixture/E2.md:L1",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        },
+        {
+          "claim_id": "N-E2-2",
+          "point_id": "P2",
+          "material": true,
+          "verdict": "correct",
+          "locator": "fixture/E2.md:L2",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        },
+        {
+          "claim_id": "N-E2-3",
+          "point_id": "P3",
+          "material": true,
+          "verdict": "unsupported",
+          "locator": "fixture/E2.md:L3",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        }
+      ],
+      "coverage": [
+        {
+          "gold_id": "P1",
+          "hit": true,
+          "depth": 1
+        },
+        {
+          "gold_id": "P2",
+          "hit": true,
+          "depth": 1
+        },
+        {
+          "gold_id": "P3",
+          "hit": true,
+          "depth": 1
+        }
+      ],
+      "usability": {
+        "score": 3,
+        "max": 5,
+        "checks": [
+          "decision"
+        ]
+      },
+      "cost": {
+        "wall_seconds": 100.0,
+        "tokens": 1000,
+        "usd": 1.0,
+        "searches": 10,
+        "opens": 5
+      },
+      "evidence": {
+        "critical_errors": 0,
+        "self_reported": false
+      }
+    },
+    {
+      "run_id": "C-E2",
+      "task_id": "E2",
+      "arm_id": "C",
+      "repeat": 1,
+      "status": "completed",
+      "claims": [
+        {
+          "claim_id": "C-E2-1",
+          "point_id": "P1",
+          "material": true,
+          "verdict": "correct",
+          "locator": "fixture/E2.md:L1",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        },
+        {
+          "claim_id": "C-E2-2",
+          "point_id": "P2",
+          "material": true,
+          "verdict": "correct",
+          "locator": "fixture/E2.md:L2",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        },
+        {
+          "claim_id": "C-E2-3",
+          "point_id": "P3",
+          "material": true,
+          "verdict": "unsupported",
+          "locator": "fixture/E2.md:L3",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        }
+      ],
+      "coverage": [
+        {
+          "gold_id": "P1",
+          "hit": true,
+          "depth": 2
+        },
+        {
+          "gold_id": "P2",
+          "hit": true,
+          "depth": 2
+        },
+        {
+          "gold_id": "P3",
+          "hit": false,
+          "depth": 0
+        }
+      ],
+      "usability": {
+        "score": 3,
+        "max": 5,
+        "checks": [
+          "decision"
+        ]
+      },
+      "cost": {
+        "wall_seconds": 80.0,
+        "tokens": 800,
+        "usd": 0.8,
+        "searches": 8,
+        "opens": 4
+      },
+      "evidence": {
+        "critical_errors": 0,
+        "self_reported": false
+      }
+    },
+    {
+      "run_id": "U-E2",
+      "task_id": "E2",
+      "arm_id": "U",
+      "repeat": 1,
+      "status": "completed",
+      "claims": [
+        {
+          "claim_id": "U-E2-1",
+          "point_id": "P1",
+          "material": true,
+          "verdict": "correct",
+          "locator": "fixture/E2.md:L1",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        },
+        {
+          "claim_id": "U-E2-2",
+          "point_id": "P2",
+          "material": true,
+          "verdict": "correct",
+          "locator": "fixture/E2.md:L2",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        },
+        {
+          "claim_id": "U-E2-3",
+          "point_id": "P3",
+          "material": true,
+          "verdict": "correct",
+          "locator": "fixture/E2.md:L3",
+          "source_snapshot_sha256": "4ae8a108149cf95bd4259679023ed942ea4df0afc4f8f908defd6f377d5c646a"
+        }
+      ],
+      "coverage": [
+        {
+          "gold_id": "P1",
+          "hit": true,
+          "depth": 3
+        },
+        {
+          "gold_id": "P2",
+          "hit": true,
+          "depth": 3
+        },
+        {
+          "gold_id": "P3",
+          "hit": true,
+          "depth": 3
+        }
+      ],
+      "usability": {
+        "score": 5,
+        "max": 5,
+        "checks": [
+          "decision"
+        ]
+      },
+      "cost": {
+        "wall_seconds": 250.0,
+        "tokens": 2500,
+        "usd": 2.5,
+        "searches": 25,
+        "opens": 12
+      },
+      "evidence": {
+        "critical_errors": 0,
+        "self_reported": false
+      }
+    }
+  ]
+}

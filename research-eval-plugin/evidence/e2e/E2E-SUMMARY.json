@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "submission_class": "TEST_ENV_ONLY",
+  "calibration_verdict": "UPGRADE_EFFECTIVE",
+  "calibration_digest": "9eaed37c3fbe6d1fa19ed9d0bff4fdd64f1d521abecd2cc8f7a92c01dbf2940a",
+  "real_target_verdict": "HOLD_INCOMPLETE",
+  "real_target_digest": "ce3392f78831309362c5c4bf3225a5205150ce3457015e57694ebda746a91212",
+  "note": "Positive path uses a 2-task calibration target; real pre-upgrade target correctly holds an undersized candidate."
+}

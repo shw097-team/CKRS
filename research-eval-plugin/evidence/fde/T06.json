@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "task": "T06",
+  "submission_class": "TEST_ENV_ONLY",
+  "outside_addon_changed": [],
+  "secret_scan": {
+    "ok": true,
+    "root": "<PLUGIN_ROOT>",
+    "files_scanned": 34
+  },
+  "target_verify": {
+    "ok": true,
+    "kind": "CKRSResearchEvalUpgradeTarget",
+    "digest": "ce3392f78831309362c5c4bf3225a5205150ce3457015e57694ebda746a91212",
+    "baseline_rechecked": true,
+    "baseline_sources_ok": [
+      "V2-SUMMARY",
+      "V2-PROTOCOL",
+      "V3-SUMMARY",
+      "V3-PROTOCOL"
+    ]
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "kind": "BestEffortV3ResultsSummary",
+  "rubric": "BestEffortResearchRubricV3",
+  "max_total": 32,
+  "judge_ids": [
+    "judge-2"
+  ],
+  "n_judges": 1,
+  "n_runs_per_arm": 1,
+  "ranking": [
+    {
+      "rank": 1,
+      "answer": "Answer-A",
+      "arm_id": "B2",
+      "mean_total": 32.0,
+      "max_total": 32,
+      "percent_of_max": 100.0,
+      "judge_totals": {
+        "judge-2": 32
+      },
+      "judge_total_spread": null
+    },
+    {
+      "rank": 2,
+      "answer": "Answer-B",
+      "arm_id": "B1",
+      "mean_total": 32.0,
+      "max_total": 32,
+      "percent_of_max": 100.0,
+      "judge_totals": {
+        "judge-2": 32
+      },
+      "judge_total_spread": null
+    },
+    {
+      "rank": 3,
+      "answer": "Answer-C",
+      "arm_id": "B0",
+      "mean_total": 31.0,
+      "max_total": 32,
+      "percent_of_max": 96.88,
+      "judge_totals": {
+        "judge-2": 31
+      },
+      "judge_total_spread": null
+    }
+  ],
+  "per_answer": {
+    "Answer-A": {
+      "arm_id": "B2",
+      "source_file": "B2_ckrs022.md",
+      "judge_totals": {
+        "judge-2": 32
+      },
+      "mean_total": 32.0,
+      "max_total": 32,
+      "percent_of_max": 100.0,
+      "judge_total_spread": null,
+      "dimensions": {
+        "factual_and_normative_accuracy": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "coverage_completeness": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "architecture_depth_and_synthesis": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "evidence_and_citation_quality": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "migration_feasibility_and_actionability": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "counterevidence_tradeoffs_and_uncertainty": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "security_engineering_quality": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "clarity_executive_usability": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        }
+      },
+      "dimension_mean_sum_check": 32.0
+    },
+    "Answer-B": {
+      "arm_id": "B1",
+      "source_file": "B1_ckrs021.md",
+      "judge_totals": {
+        "judge-2": 32
+      },
+      "mean_total": 32.0,
+      "max_total": 32,
+      "percent_of_max": 100.0,
+      "judge_total_spread": null,
+      "dimensions": {
+        "factual_and_normative_accuracy": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "coverage_completeness": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "architecture_depth_and_synthesis": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "evidence_and_citation_quality": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "migration_feasibility_and_actionability": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "counterevidence_tradeoffs_and_uncertainty": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "security_engineering_quality": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "clarity_executive_usability": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        }
+      },
+      "dimension_mean_sum_check": 32.0
+    },
+    "Answer-C": {
+      "arm_id": "B0",
+      "source_file": "B0_native.md",
+      "judge_totals": {
+        "judge-2": 31
+      },
+      "mean_total": 31.0,
+      "max_total": 32,
+      "percent_of_max": 96.88,
+      "judge_total_spread": null,
+      "dimensions": {
+        "factual_and_normative_accuracy": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "coverage_completeness": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "architecture_depth_and_synthesis": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "evidence_and_citation_quality": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "migration_feasibility_and_actionability": {
+          "scores": {
+            "judge-2": 3
+          },
+          "mean": 3.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "counterevidence_tradeoffs_and_uncertainty": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "security_engineering_quality": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        },
+        "clarity_executive_usability": {
+          "scores": {
+            "judge-2": 4
+          },
+          "mean": 4.0,
+          "spread": null,
+          "disagreement_ge2": false
+        }
+      },
+      "dimension_mean_sum_check": 31.0
+    }
+  },
+  "dimension_mean_across_arms": {
+    "factual_and_normative_accuracy": 4.0,
+    "coverage_completeness": 4.0,
+    "architecture_depth_and_synthesis": 4.0,
+    "evidence_and_citation_quality": 4.0,
+    "migration_feasibility_and_actionability": 3.667,
+    "counterevidence_tradeoffs_and_uncertainty": 4.0,
+    "security_engineering_quality": 4.0,
+    "clarity_executive_usability": 4.0
+  },
+  "disagreements_ge2": [],
+  "judge_rankings": {
+    "judge-2": [
+      "Answer-A",
+      "Answer-B",
+      "Answer-C"
+    ]
+  },
+  "judge_confidence": {
+    "judge-2": "high"
+  },
+  "deviations": [
+    "judge-1（Peirce）在評分進行中被使用者指示「時間過久，直接對結果進行收斂」而終止，未產出 raw/judge-1.json；本彙整僅含唯一完成之盲評 judge-2（confidence: high）。",
+    "各研究臂 n=1、單一評審；結論為探索性工程鑑別，非統計顯著性檢定。"
+  ],
+  "by_arm": {
+    "B2": {
+      "answer_label": "Answer-A",
+      "rank": 1,
+      "mean_total": 32.0,
+      "max_total": 32,
+      "percent_of_max": 100.0,
+      "judge_totals": {
+        "judge-2": 32
+      },
+      "dimension_means": {
+        "factual_and_normative_accuracy": 4.0,
+        "coverage_completeness": 4.0,
+        "architecture_depth_and_synthesis": 4.0,
+        "evidence_and_citation_quality": 4.0,
+        "migration_feasibility_and_actionability": 4.0,
+        "counterevidence_tradeoffs_and_uncertainty": 4.0,
+        "security_engineering_quality": 4.0,
+        "clarity_executive_usability": 4.0
+      }
+    },
+    "B1": {
+      "answer_label": "Answer-B",
+      "rank": 2,
+      "mean_total": 32.0,
+      "max_total": 32,
+      "percent_of_max": 100.0,
+      "judge_totals": {
+        "judge-2": 32
+      },
+      "dimension_means": {
+        "factual_and_normative_accuracy": 4.0,
+        "coverage_completeness": 4.0,
+        "architecture_depth_and_synthesis": 4.0,
+        "evidence_and_citation_quality": 4.0,
+        "migration_feasibility_and_actionability": 4.0,
+        "counterevidence_tradeoffs_and_uncertainty": 4.0,
+        "security_engineering_quality": 4.0,
+        "clarity_executive_usability": 4.0
+      }
+    },
+    "B0": {
+      "answer_label": "Answer-C",
+      "rank": 3,
+      "mean_total": 31.0,
+      "max_total": 32,
+      "percent_of_max": 96.88,
+      "judge_totals": {
+        "judge-2": 31
+      },
+      "dimension_means": {
+        "factual_and_normative_accuracy": 4.0,
+        "coverage_completeness": 4.0,
+        "architecture_depth_and_synthesis": 4.0,
+        "evidence_and_citation_quality": 4.0,
+        "migration_feasibility_and_actionability": 3.0,
+        "counterevidence_tradeoffs_and_uncertainty": 4.0,
+        "security_engineering_quality": 4.0,
+        "clarity_executive_usability": 4.0
+      }
+    }
+  }
+}

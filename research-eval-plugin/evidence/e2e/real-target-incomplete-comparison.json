@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "kind": "CKRSResearchEvalComparison",
+  "mission_id": "CKRS-PREUPGRADE-TARGET-2026.12.17",
+  "created_at": "2026-12-17T00:00:00Z",
+  "target_digest": "ce3392f78831309362c5c4bf3225a5205150ce3457015e57694ebda746a91212",
+  "candidate_digest": "406b47f938b9b78b928f9396212802fb1ad8ce7fedc510b11cff10c51b8a770e",
+  "provenance_mode": "formal",
+  "evidence_class": "FORMAL_CANDIDATE",
+  "target_evidence_level": "TEST_ENV_ONLY_LEGACY_SUMMARY",
+  "test_env_only": true,
+  "claim_scope": "ITERATION_TARGET_LIMITED_BASELINE",
+  "verdict": "HOLD_INCOMPLETE",
+  "ok": false,
+  "passed": false,
+  "reasons": [],
+  "gates": {
+    "completeness": {
+      "ok": false,
+      "task_count": 2,
+      "min_tasks": 48,
+      "observed_min_repeats": 1,
+      "min_repeats": 2,
+      "missing_strata": [
+        "S3",
+        "S4"
+      ],
+      "complete": true
+    }
+  },
+  "deltas": {},
+  "remediation": [
+    {
+      "metric": "comparison_completeness",
+      "requirement": "REQ-RE-03/04",
+      "finding": "candidate matrix is incomplete or below target size/repeat/strata requirements",
+      "action": "complete all arm-task-repeat cells including every required stratum"
+    }
+  ],
+  "target_baseline": {
+    "NATIVE-B0": {
+      "v3_open_longform_quality": 0.96875,
+      "v2_closed_corpus_quality": 1.0,
+      "v2_quote_in_range_rate": 0.9625
+    },
+    "CURRENT-CKRS-0.2.2-QMD": {
+      "v3_open_longform_quality": 1.0,
+      "v2_closed_corpus_quality": 0.9739583333333334,
+      "v2_quote_in_range_rate": 0.933333
+    },
+    "REFERENCE-CKRS-0.2.1": {
+      "v3_open_longform_quality": 1.0,
+      "v2_closed_corpus_quality": 0.9635416666666666,
+      "v2_quote_in_range_rate": 0.960396
+    }
+  },
+  "track": "high",
+  "cross_track_claim_allowed": false,
+  "comparison_digest": "1cd61706bd5d02655525204785a3c28cded45ca1f4920e939b322f50afe5a204"
+}

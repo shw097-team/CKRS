@@ -1,0 +1,20 @@
+{
+  "name": "ckrs-research-eval-local",
+  "interface": {
+    "displayName": "CKRS Research Eval Local"
+  },
+  "plugins": [
+    {
+      "name": "ckrs-research-eval",
+      "source": {
+        "source": "local",
+        "path": "./plugin-dist/ckrs-research-eval"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

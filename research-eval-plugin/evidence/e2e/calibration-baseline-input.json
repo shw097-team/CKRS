@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "kind": "CKRSResearchEvalBaselineInput",
+  "mission_id": "CALIBRATION",
+  "evidence_level": "TEST_ENV_ONLY_FIXTURE",
+  "captured_at": "2026-12-17T00:00:00Z",
+  "sources": [
+    {
+      "id": "S",
+      "path": "calibration-evidence/source.json",
+      "sha256": "b3d8871f42d535d3da2ee2342883c4e5f0bfc548752f5f58cddc06ab743ebdd6",
+      "benchmark": "fixture",
+      "role": "fixture"
+    }
+  ],
+  "arms": [
+    {
+      "arm_id": "N",
+      "role": "native",
+      "version": "Native",
+      "toolchain": []
+    },
+    {
+      "arm_id": "C",
+      "role": "current",
+      "version": "0.2.2",
+      "toolchain": []
+    }
+  ],
+  "observations": [
+    {
+      "arm_id": "N",
+      "source_id": "S",
+      "metric": "quality",
+      "value": 31,
+      "max": 32
+    },
+    {
+      "arm_id": "C",
+      "source_id": "S",
+      "metric": "quality",
+      "value": 32,
+      "max": 32
+    }
+  ],
+  "cost_observations": [],
+  "thresholds": {
+    "min_tasks": 2,
+    "min_repeats": 1,
+    "required_strata": [
+      "S1",
+      "S2"
+    ],
+    "required_arms": [
+      "native",
+      "current",
+      "upgrade"
+    ],
+    "required_improvements": [
+      "breadth",
+      "depth",
+      "overall_coverage",
+      "usability"
+    ],
+    "min_gain": {
+      "breadth": 0.05,
+      "depth": 0.05,
+      "overall_coverage": 0.05,
+      "usability": 0.05
+    },
+    "max_cost_ratio": 3.0,
+    "min_traceability": 0.9,
+    "correctness_noninferiority_margin": -0.02,
+    "critical_errors_zero": true
+  }
+}

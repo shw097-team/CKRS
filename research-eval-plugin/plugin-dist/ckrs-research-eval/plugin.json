@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ckrs-research-eval",
+  "version": "0.1.0",
+  "description": "Reusable Codex skill and deterministic CLI for recording pre-upgrade CKRS vs Native research capability and comparing CKRS upgrades against the frozen target.",
+  "author": {
+    "name": "CKRS Research Eval"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CKRS Research Eval",
+        "shortDescription": "Freeze and compare CKRS research capability",
+        "longDescription": "Records a digest-bound pre-upgrade baseline of current CKRS plus toolchain versus Native Codex, turns it into an Upgrade Target, and deterministically scores and compares later CKRS upgrade candidates for PA-ASES FDE self-iteration.",
+        "developerName": "CKRS Research Eval",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "defaultPrompt": "使用 CKRS 研究能力實測：先記錄升級前現版對原生 baseline 與 upgrade target，再比較升級候選。"
+      }
+    }
+  }
+}

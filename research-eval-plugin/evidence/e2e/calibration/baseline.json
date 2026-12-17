@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "kind": "CKRSResearchEvalBaseline",
+  "mission_id": "CALIBRATION",
+  "captured_at": "2026-12-17T00:00:00Z",
+  "evidence_level": "TEST_ENV_ONLY_FIXTURE",
+  "task_suite": {},
+  "sources": [
+    {
+      "id": "S",
+      "path": "evidence/S/source.json",
+      "sha256": "b3d8871f42d535d3da2ee2342883c4e5f0bfc548752f5f58cddc06ab743ebdd6",
+      "bytes": 25,
+      "benchmark": "fixture",
+      "role": "fixture"
+    }
+  ],
+  "arms": [
+    {
+      "arm_id": "N",
+      "role": "native",
+      "version": "Native",
+      "toolchain": [],
+      "budget_mode": "standard"
+    },
+    {
+      "arm_id": "C",
+      "role": "current",
+      "version": "0.2.2",
+      "toolchain": [],
+      "budget_mode": "standard"
+    }
+  ],
+  "observations": [
+    {
+      "arm_id": "N",
+      "source_id": "S",
+      "metric": "quality",
+      "value": 31.0,
+      "max": 32.0,
+      "normalized": 0.96875,
+      "note": ""
+    },
+    {
+      "arm_id": "C",
+      "source_id": "S",
+      "metric": "quality",
+      "value": 32.0,
+      "max": 32.0,
+      "normalized": 1.0,
+      "note": ""
+    }
+  ],
+  "cost_observations": [],
+  "metrics_by_arm": {
+    "N": {
+      "quality": 0.96875
+    },
+    "C": {
+      "quality": 1.0
+    }
+  },
+  "cost_by_arm": {
+    "N": {},
+    "C": {}
+  },
+  "track_policy": {
+    "standard_efficiency": {
+      "enabled": true,
+      "default": true,
+      "max_cost_ratio": 1.0
+    },
+    "high_allowance": {
+      "enabled": true,
+      "requires_opt_in": true,
+      "soft_ratio": 2.0,
+      "target_ratio": 2.5,
+      "hard_ratio": 3.0,
+      "ratio_rule": "mean<=hard and p90<=hard and max<=hard"
+    },
+    "cross_track_claim_forbidden": true
+  },
+  "known_strengths": [],
+  "known_deficits": [],
+  "limitations": [],
+  "baseline_digest": "988cd7f22401a680ea07c73266d52f0c9ddef9ae015cc74a5dc48cb1cff7a039"
+}
