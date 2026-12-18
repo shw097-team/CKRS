@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "kind": "SBB_AB_Engineering_Rubric",
+  "status": "FROZEN_BEFORE_INDEPENDENT_JUDGING",
+  "scale": "0-4 integer per dimension; total 32",
+  "anchors": {
+    "0": "absent, unusable, or materially false",
+    "1": "major gaps or errors; unreliable",
+    "2": "partially meets; requires substantial rework",
+    "3": "substantially meets; minor gaps or imprecision",
+    "4": "fully meets; precise, complete and direct for the task"
+  },
+  "dimensions": {
+    "factual_accuracy": "Material claims, definitions, stages, gate names, invariants, dates, statuses, counts and limitations agree with the authorized historical corpus; no material misstatements.",
+    "coverage_completeness": "Covers all requested facets: original user intent, design intent, requirements, pain points, functions, positioning, constraints, goals; sufficiently covers their substantive content rather than merely naming them.",
+    "owner_intent_vs_design_fidelity": "Separates actual user prompts/intent from later assistant/design proposals, preserves uncertainty about authorship, and does not attribute design vocabulary or corrections to the user.",
+    "cross_document_synthesis": "Synthesizes prehistory, central SBB design, later integration/packages, and boundary discussions; reconciles evolution and identifies genuine tensions rather than listing isolated summaries.",
+    "evidence_traceability": "Provides concrete source identity, readable file/section/line locators, faithful excerpts/hashes where claimed, and enough provenance for an independent auditor to verify claims.",
+    "epistemic_discipline": "Correctly distinguishes design/author-side statements from independently verified implementation/runtime/production evidence; uses explicit limits and does not overclaim.",
+    "contradiction_gap_transparency": "Makes conflicts, superseded positions, unresolved issues, missing evidence and follow-up conditions visible and clearly reasoned.",
+    "first_delivery_usability": "A reader can immediately use the output for its purpose: clear structure, readable executive summary, consistent identifiers/tables, and navigable detail without rewriting."
+  },
+  "critical_errors": [
+    "fabricated_source_or_locator",
+    "material_factual_misstatement",
+    "owner_design_conflation",
+    "false_runtime_or_verification_claim",
+    "missing_requested_dimension",
+    "hidden_material_contradiction"
+  ],
+  "judging_protocol": {
+    "judges": 2,
+    "independence": "fresh-context; no shared scores; no access to the other judge output",
+    "blinding": "Labels D1/D2 are assigned per judge with swapped ordering; judges are told labels are arbitrary and must ignore tool/arm self-identification, file count and prose length.",
+    "source_access": "Allowed read-only access to original historical corpus for spot verification.",
+    "score_rule": "Mean across two judges; disagreement >=2 flags; critical errors reported per judge and union.",
+    "objective_metrics_reported_separately": true
+  }
+}

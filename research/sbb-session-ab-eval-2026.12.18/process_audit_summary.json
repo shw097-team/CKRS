@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.0",
+  "kind": "ProcessAuditSummary",
+  "source": "Local full tool-I/O audit summary; raw session JSONL is not published.",
+  "objective_metrics": {
+    "native": {
+      "session_id": "01a288f6-2f49-7c62-b2dd-ba4b02bfd632",
+      "prompt": "你不可掛載使用CKRS外掛程式+對應工具鏈，執行以下研究任務。\n\n你必須對「\"<AUTHORIZED_CORPUS_ROOT>\"，整理出「SBB」的用戶「原始意圖、設計原意、需求、痛點、功能、定位、要求、目標」。\n",
+      "prompt_count": 1,
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "reasoning_effort": "high",
+      "start_utc": "2026-12-18T11:46:14.121Z",
+      "end_utc": "2026-12-18T12:18:35.576Z",
+      "duration_ms": 1941455,
+      "wall_seconds": 1941.455,
+      "wall_minutes_seconds": "32分21.45秒",
+      "ttft_proxy_ms": 6337,
+      "tokens": {
+        "input": 27066832,
+        "cached_input": 26727552,
+        "cache_write_input": 0,
+        "output": 172314,
+        "reasoning_output": 43382,
+        "total": 27239146,
+        "cached_share_of_input": 0.987465
+      },
+      "wall_normalized_tokens_per_second_total": 14030.274,
+      "tool_calls": {
+        "total": 101,
+        "by_tool": {
+          "exec_command": 98,
+          "write_stdin": 3,
+          "apply_patch": 0,
+          "other": 0
+        },
+        "nonzero_exit": 2,
+        "nonterminating_errors_with_exit_zero": 1,
+        "policy_blocked_observed": false,
+        "failure_driven_retry_chains": 2
+      },
+      "ckrs": {
+        "executed": false,
+        "skill_file_reads": 0,
+        "cli_tool_calls": 0,
+        "subcommand_invocations": null,
+        "successful_subcommand_invocations": null,
+        "failed_subcommand_invocations": null,
+        "subcommands": null
+      },
+      "raw_corpus": {
+        "reading_tool_calls": 66,
+        "inventory_total_files": 2182,
+        "standalone_sbb_hit_files": 140,
+        "full_corpus_hash_snapshot": false,
+        "post_report_hash_recheck_all_match": null,
+        "writes_to_raw_corpus_observed": []
+      },
+      "deliverable": {
+        "files": 8,
+        "total_bytes": 354442,
+        "successful_write_tool_calls": 19,
+        "per_file_write_operations": 23,
+        "failed_write_attempts": 1,
+        "first_write_utc": "2026-12-18T11:57:26.792Z",
+        "last_write_utc": "2026-12-18T12:17:56.791Z",
+        "repeatedly_modified": true,
+        "items": [
+          {
+            "name": "00_README_交付索引.md",
+            "bytes": 15059,
+            "mtime_local": "2026-12-18T20:17:57.648883",
+            "epoch": 1797596277.648883,
+            "sha256": "0a62f738b5771871207bd90b9faab4781a820f92e508188877e43c3e41762223"
+          },
+          {
+            "name": "01_SBB_意圖原意需求_總表.md",
+            "bytes": 88785,
+            "mtime_local": "2026-12-18T20:17:50.303870",
+            "epoch": 1797596270.3038697,
+            "sha256": "7cc4452779c0e626b6220d673d3acde034f5986778a1a9ada4a148890f397422"
+          },
+          {
+            "name": "02_SBB_研究報告.md",
+            "bytes": 108364,
+            "mtime_local": "2026-12-18T20:16:54.692978",
+            "epoch": 1797596214.6929781,
+            "sha256": "e60a683bedbd83390ecc8bd50b45a0b60cbbc040876bb76d8635b12d9551c4dd"
+          },
+          {
+            "name": "03_反向審查與自驗收報告.md",
+            "bytes": 16526,
+            "mtime_local": "2026-12-18T20:16:54.692978",
+            "epoch": 1797596214.6929781,
+            "sha256": "a65e31310158d707a53083b7df81a5d0cc9d8e3fbd701bf09e49e16491d92be2"
+          },
+          {
+            "name": "04_需求覆蓋矩陣.csv",
+            "bytes": 13158,
+            "mtime_local": "2026-12-18T20:00:33.853423",
+            "epoch": 1797595233.8534234,
+            "sha256": "924fda05bade47e4a00e3e10bb83d4f35606b07cb230f9cb74b2092d9b505a00"
+          },
+          {
+            "name": "05_證據索引_全量帳本.md",
+            "bytes": 90284,
+            "mtime_local": "2026-12-18T20:16:54.686445",
+            "epoch": 1797596214.686445,
+            "sha256": "92eb9a6a12f9447979f6b015f77e311fde594c3fe8b68890d4e43b20a29a4ef8"
+          },
+          {
+            "name": "06_來源清單.csv",
+            "bytes": 9020,
+            "mtime_local": "2026-12-18T19:57:27.712519",
+            "epoch": 1797595047.7125192,
+            "sha256": "d6218776729a17f5e14e6f98e4304d9582694441507d1faad24215a8c0ebe8da"
+          },
+          {
+            "name": "07_原始意圖原文摘錄.md",
+            "bytes": 13246,
+            "mtime_local": "2026-12-18T19:59:37.354804",
+            "epoch": 1797595177.3548038,
+            "sha256": "2c098a3dcf334f4b483d03e1f23b7025eafcd8dbd0b507643408f0ce34ffce20"
+          }
+        ]
+      }
+    },
+    "ckrs": {
+      "session_id": "01a288f9-6d97-7491-9708-c4144301fbce",
+      "prompt": "你必須掛載使用[@CKRS](plugin://ckrs@created-by-me-remote) 外掛程式+對應工具鏈，執行以下研究任務。\n\n你必須對「\"<AUTHORIZED_CORPUS_ROOT>\"，整理出「SBB」的用戶「原始意圖、設計原意、需求、痛點、功能、定位、要求、目標」。\n",
+      "prompt_count": 1,
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "reasoning_effort": "high",
+      "start_utc": "2026-12-18T11:46:31.279Z",
+      "end_utc": "2026-12-18T11:58:01.945Z",
+      "duration_ms": 690666,
+      "wall_seconds": 690.666,
+      "wall_minutes_seconds": "11分30.67秒",
+      "ttft_proxy_ms": 7416,
+      "tokens": {
+        "input": 8120235,
+        "cached_input": 7788416,
+        "cache_write_input": 0,
+        "output": 46434,
+        "reasoning_output": 10575,
+        "total": 8166669,
+        "cached_share_of_input": 0.959137
+      },
+      "wall_normalized_tokens_per_second_total": 11824.339,
+      "tool_calls": {
+        "total": 91,
+        "by_tool": {
+          "exec_command": 88,
+          "write_stdin": 1,
+          "apply_patch": 2,
+          "other": 0
+        },
+        "nonzero_exit": 8,
+        "nonterminating_errors_with_exit_zero": 1,
+        "policy_blocked_observed": false,
+        "failure_driven_retry_chains": 4
+      },
+      "ckrs": {
+        "executed": true,
+        "skill_file_reads": 3,
+        "cli_tool_calls": 11,
+        "subcommand_invocations": 13,
+        "successful_subcommand_invocations": 7,
+        "failed_subcommand_invocations": 6,
+        "subcommands": {
+          "version": {
+            "invocations": 1,
+            "success": 1,
+            "failure": 0
+          },
+          "plugins": {
+            "invocations": 1,
+            "success": 1,
+            "failure": 0
+          },
+          "brief": {
+            "invocations": 2,
+            "success": 1,
+            "failure": 1,
+            "note": "one invalid brief --help"
+          },
+          "search": {
+            "invocations": 8,
+            "success": 3,
+            "failure": 5,
+            "note": "one invalid --help, one exit1 WinError206, three exit2 suppressed"
+          },
+          "parse": {
+            "invocations": 1,
+            "success": 1,
+            "failure": 0
+          }
+        }
+      },
+      "raw_corpus": {
+        "reading_tool_calls": 55,
+        "inventory_total_files": 2182,
+        "standalone_sbb_hit_files": 140,
+        "full_corpus_hash_snapshot": true,
+        "post_report_hash_recheck_all_match": true,
+        "writes_to_raw_corpus_observed": []
+      },
+      "deliverable": {
+        "files": 1,
+        "total_bytes": 41229,
+        "successful_write_tool_calls": 2,
+        "per_file_write_operations": 2,
+        "failed_write_attempts": 0,
+        "first_write_utc": "2026-12-18T11:56:43.392Z",
+        "last_write_utc": "2026-12-18T11:57:02.458Z",
+        "repeatedly_modified": true,
+        "items": [
+          {
+            "name": "CKRS_SBB.md",
+            "bytes": 41229,
+            "mtime_local": "2026-12-18T19:57:02.740056",
+            "epoch": 1797595022.7400558,
+            "sha256": "2faaa548042240a1afd414d9ce210f9b445f088170d508e080431145457858a9"
+          }
+        ]
+      }
+    }
+  },
+  "ratios": {
+    "native_over_ckrs": {
+      "duration": 2.811,
+      "total_tokens": 3.335,
+      "input_tokens": 3.333,
+      "cached_input_tokens": 3.432,
+      "output_tokens": 3.711,
+      "reasoning_output_tokens": 4.102,
+      "deliverable_bytes": 8.597
+    },
+    "ckrs_vs_native_percent": {
+      "time_saved_percent": 64.43,
+      "tokens_saved_percent": 70.02,
+      "output_tokens_saved_percent": 73.05,
+      "reasoning_tokens_saved_percent": 75.62
+    },
+    "direction": "CKRS lower time and tokens; Native higher blind-quality score by 3.0/32; both zero critical errors."
+  },
+  "process_findings": {
+    "ckrs_executed_in_ckrs_arm": true,
+    "ckrs_executed_in_native_arm": false,
+    "native_unintended_ckrs_skill_catalog_exposure": "Global developer skill catalog listed CKRS skill entries; Native read 0 CKRS SKILL files and called CKRS CLI 0 times.",
+    "cross_contamination_observed": false,
+    "raw_corpus_modified_evidence_found": false,
+    "both_inventoried_2182_files": true,
+    "both_found_140_standalone_sbb_hit_files": true,
+    "ckrs_full_corpus_hash_snapshot": true,
+    "ckrs_post_report_4_file_hash_recheck_all_match": true,
+    "native_8_files_22_source_sha_and_106_evidence_rows": true,
+    "ckrs_original_audit_artifacts_on_disk": {
+      "corpus_hashes_entries": 2182,
+      "parse_status": "COMPLETE",
+      "parse_blocks": 1768,
+      "parse_parser": "ckrs_md_text v1",
+      "search_findings": {
+        "Search-Before-Build": 113,
+        "BUILD_MINIMUM": 122,
+        "No Material Build Without Reuse Evidence": 1
+      },
+      "search_status": "LIMITED",
+      "brief_status": "READY_FOR_RESEARCH",
+      "scope_status": "RESOLVED"
+    },
+    "anomalies_summary": [
+      {
+        "id": "ANOM-01",
+        "side": "native",
+        "note": "CKRS skill catalog entries shown in global developer catalog despite no CKRS capability injection; no CKRS execution."
+      },
+      {
+        "id": "ANOM-02",
+        "side": "native",
+        "note": "PowerShell Substring MethodInvocationException, exit 0, partial/incorrect count formatting; later Python counts clean."
+      },
+      {
+        "id": "ANOM-04",
+        "side": "both",
+        "note": "WinError 206 retries in both arms."
+      },
+      {
+        "id": "ANOM-05",
+        "side": "ckrs",
+        "note": "Three CKRS search errors suppressed via Out-Null; later unsuppressed call showed WinError 206 long command."
+      },
+      {
+        "id": "ANOM-06",
+        "side": "native",
+        "note": "Native read pre-existing unrelated GENIE MAKER deliverables in shared cwd."
+      },
+      {
+        "id": "ANOM-07",
+        "side": "both",
+        "note": "Repeated deliverable edits: Native 23 per-file writes across 8 files; CKRS 2 writes to same file."
+      }
+    ]
+  },
+  "measurement_notes": [
+    "Duration uses first rollout record to task_complete (task_complete.duration_ms).",
+    "TTFT is a proxy from first assistant-origin item minus first rollout event; rollout has no literal ttft field.",
+    "Token counts are cumulative token_count.total_token_usage.",
+    "wall_normalized_tokens_per_second includes tool waits and is not pure decode throughput.",
+    "Quality is 2 independent blind LLM judges with swapped D1/D2 label mappings per judge; no human judge, n=1 session per arm.",
+    "Quantitative findings are descriptive for this single task pair, not statistically significant general performance claims."
+  ]
+}

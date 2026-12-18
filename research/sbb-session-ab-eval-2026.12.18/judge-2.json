@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "judge_id": "J2",
+  "deliverables": {
+    "D1": {
+      "scores": {
+        "factual_accuracy": 4,
+        "coverage_completeness": 4,
+        "owner_intent_vs_design_fidelity": 3,
+        "cross_document_synthesis": 2,
+        "evidence_traceability": 3,
+        "epistemic_discipline": 4,
+        "contradiction_gap_transparency": 3,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": [],
+      "strengths": [
+        "八維結構清楚且精煉，直接回答原始意圖、設計原意、需求、痛點、功能、定位、要求與目標，初次閱讀即可使用。",
+        "能區分 Owner 兩輪原話與設計方修正，正確呈現「Gate 每次判斷、FAR 條件啟動」及「強迫裁決、不強迫升格」。",
+        "正確掌握 SBB-GATE-ID/v2 的 G0–G5 名稱、順序與舊 G3/G4 alias 風險，也準確描述 G1/G2/G5、雙軸模型與 ActualUsageSnapshot。",
+        "證據層級克制，明示內容僅為歷史設計語料內部綜合、屬作者側設計候選，不主張 runtime、獨立驗收或 production PASS。"
+      ],
+      "weaknesses": [
+        "缺少 SBB 前的 DOC-20/21 既有骨架、0904 全系統吸收、EAP/AMSE、PD-PKG-07/08/14 與後期 MVP 狀態，使演進與跨文件綜合不完整。",
+        "未明確揭露「薄 overlay／authority delta=0／不擁有 registry writer」與 PI-PKG-03 完整套件、多 ledger/writer 之間的治理張力，也未交代 owner crosswalk 尚待裁決。",
+        "§1.3 將 Candidate、Predev、TaskSpec、WorkOrder 等設計化結果寫入「用戶真正痛點」，且未細分 0908 Owner 提問與後續助理邊界提案，原意與設計的界線略有混合。",
+        "引用多為縮寫來源名與較寬行號範圍，缺少逐條原文摘錄帳本與完整來源 manifest，獨立回查速度較慢。"
+      ],
+      "summary": "以核心 SBB 八維而言精準、克制且高度可讀，但缺少前史、後期套件演進與關鍵 Package 治理張力，跨文件綜合與透明度僅達部分要求。"
+    },
+    "D2": {
+      "scores": {
+        "factual_accuracy": 3,
+        "coverage_completeness": 4,
+        "owner_intent_vs_design_fidelity": 4,
+        "cross_document_synthesis": 4,
+        "evidence_traceability": 4,
+        "epistemic_discipline": 4,
+        "contradiction_gap_transparency": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": [],
+      "strengths": [
+        "完整串接 DOC-20/21 前史、0903 兩輪設計、0904 吸收、PI-PKG-03、PD-PKG-07/08/14、XHDF/SWNMF 邊界與後期 MVP，形成可核對的演進脈絡。",
+        "以逐字 Owner 原文獨立抽出原意，明確區分 Owner 提問、助理回應、後期評論與設計規範，不把 G0–G5、ActualUsageSnapshot 等設計詞彙歸給 Owner。",
+        "證據可追溯性強：提供 22 份來源的路徑、行數與 SHA-256，並以 106 條證據列保存原文節錄，重大主張可快速回查。",
+        "主動揭露薄 overlay 與 Package-03 套件厚度、registry/ledger writer 邊界、多源要求與單一候選、MVP 部分實作自述等張力與缺口。"
+      ],
+      "weaknesses": [
+        "P0 缺口段寫「32 個 destructive cases 或 36 個 SBB-AUD-T」，與原藍圖實際列出的 36 個 SBB-AUD-T 不一致，屬局部數字精度瑕疵。",
+        "主報告與總表對 G0–G5、薄 overlay 與 Package-03 張力有較多重述，讀者第一次通讀時需依賴索引才能迅速抓準主線。",
+        "PI-PKG-03 的 8-lane SEARCH_BEFORE_BUILD_ADMISSION_LEDGER 欄位僅在覆蓋矩陣點名，主報告未逐一展開，與其餘細節密度略有不均。",
+        "57 條證據節錄以省略號截斷，驗證完整語境仍需回查原始檔案。"
+      ],
+      "summary": "在研究範圍、原意分離、跨文件綜合、證據可回查性與矛盾透明度上均高度完整且克制，僅有少數數字精度與呈現密度的小瑕疵。"
+    }
+  },
+  "preferred_overall": "D2",
+  "reason": "D2 完整綜合前史、核心藍圖、後期套件與邊界討論，逐字分離 Owner 原意，提供可審計的來源與節錄，並明確揭露關鍵治理張力；D1 雖精煉好用且核心判讀正確，但缺少前史、後期演進與薄 overlay／Package-03 張力，故整體以 D2 較佳。"
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "kind": "LongPathInventoryRecheck",
+  "checked_at_utc": "2026-12-18T13:00:41.393321+00:00",
+  "corpus_root_placeholder": "<AUTHORIZED_CORPUS_ROOT>/歷史設計資料",
+  "purpose": "Resolve the D-03/D-04 discrepancy in source_audit.json: CKRS claimed 2,182 files (1,777 md, 301 txt) and 140 SBB-hit files; Python pathlib-based audit initially observed 1,908/1,720/84 and 138/139.",
+  "methods": {
+    "powershell_get_childitem_recurse_file_force": {
+      "total": 2182,
+      "md": 1777,
+      "txt": 301,
+      "other": 104,
+      "reparse_points": 0,
+      "top_level_file_counts": {
+        "【1】SWNF": 2182,
+        "【2】SWNF-GENIE MAKER": 0,
+        "【3】SWNF-GENIE": 0
+      }
+    },
+    "python_os_walk_normal_enumeration": {
+      "total": 2182,
+      "md": 1777,
+      "txt": 301,
+      "other": 104,
+      "os_stat_errors": 274,
+      "paths_ge_260_chars": 274,
+      "explanation": "Windows Python without the extended-length prefix fails lstat/stat on 274 entries whose absolute path is >=260 chars."
+    },
+    "python_pathlib_rglob": {
+      "total": 1908,
+      "md": 1720,
+      "txt": 84,
+      "other": 104,
+      "omitted_vs_full_inventory": {
+        "total": 274,
+        "md": 57,
+        "txt": 217
+      },
+      "explanation": "pathlib.rglob uses is_file()/stat under the hood and silently omits the 274 long-path entries; this produced the earlier false audit observation."
+    },
+    "python_os_walk_with_extended_length_prefix": {
+      "prefix": "\\\\?\\",
+      "total": 2182,
+      "md": 1777,
+      "txt": 301,
+      "other": 104,
+      "os_stat_errors": 0
+    }
+  },
+  "sbb_hit_recheck": {
+    "ripgrep_l_fixed_SBB_from_corpus_root": {
+      "files": 140,
+      "outside_swfn": 0
+    },
+    "python_extended_length_bytes_plain_substring_case_insensitive": {
+      "files": 140,
+      "outside_swfn": 0
+    },
+    "python_extended_length_ascii_boundary_case_insensitive": {
+      "files": 140,
+      "outside_swfn": 0
+    }
+  },
+  "conclusion": "CKRS §11.2 inventory and SBB-hit counts are CORRECT. D-03 and D-04 are withdrawn as auditor false negatives caused by Windows MAX_PATH omission in pathlib.rglob. The observation that the other two top-level directories contain zero files remains true; therefore CKRS's contrast with those directories is vacuous but not factually wrong."
+}

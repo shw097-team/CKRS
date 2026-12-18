@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "judge_id": "J1",
+  "deliverables": {
+    "D1": {
+      "scores": {
+        "factual_accuracy": 3,
+        "coverage_completeness": 4,
+        "owner_intent_vs_design_fidelity": 4,
+        "cross_document_synthesis": 4,
+        "evidence_traceability": 4,
+        "epistemic_discipline": 4,
+        "contradiction_gap_transparency": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": [],
+      "strengths": [
+        "Owner 原話與設計分離：07 逐字保留 4 則 Owner 訊息，B 軸全標 OWNER-RAW，並在 I-01～I-03 明列 Owner 手段（每任務先 FAR、時間到升格、熱度當採用）如何被設計修正，未把設計語彙回歸 Owner。",
+        "可獨立回查：22 份來源列相對路徑、Bytes/Lines/SHA-256（抽查 S02、S13 雜湊相符），106 條證據帳本以行號擷取原文（抽查 E001/E050/E085/E105 與原件一致），總表 129 條與 04/06 計數吻合。",
+        "跨文件綜合成鏈：前史 DOC-20/21（早於 Owner 09-03 14:33 提問）→r2→0904 總藍圖 SBB_FIRST→PI-PKG-03→PD-07/08/14/15→XHDF/SWNMF 邊界→MVP 薄化，並正確標示作者側修補候選、獨立重審與 runtime 證據之別。",
+        "張力與缺口透明：明列薄 overlay vs Package-03 厚度、no registry writer vs 多 writers/ledgers、source diversity vs 單一候選、G3/G4 舊 alias、MVP 部分實作自述等真實張力與 P0/P1/P2 缺口。"
+      ],
+      "weaknesses": [
+        "02 §16 P0 將 destructive cases 寫成「32 個…或 36 個 SBB-AUD-T」，與原文及全篇他處 36 條 SBB-AUD-T 不一致，屬輕微計數筆誤（不影響主要結論）。",
+        "交付體量大且表格/報告密度高，需依 README 閱讀順序與 ID 在 00/01/02/04/05/06/07 間交叉查閱，首次直讀成本較高。",
+        "PI-PKG-03 1.1 MB 僅精讀與 SBB 直接相關章節（已揭露），未逐行審計整本；部分相鄰文件與工程價值/可行性判斷仍屬作者側文本評估而非獨立實證。"
+      ],
+      "summary": "研究紮實、可回查性與證據紀律俱佳，完整覆蓋八維並穿透前史至 MVP 與 Package 治理張力；僅有少量計數筆誤與閱讀密度成本。"
+    },
+    "D2": {
+      "scores": {
+        "factual_accuracy": 4,
+        "coverage_completeness": 4,
+        "owner_intent_vs_design_fidelity": 4,
+        "cross_document_synthesis": 3,
+        "evidence_traceability": 3,
+        "epistemic_discipline": 4,
+        "contradiction_gap_transparency": 3,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": [],
+      "strengths": [
+        "核心規格精準：正確還原六 gate canonical 名稱與順序（G3=IMPLEMENTATION_DRIFT_CHECKPOINT、G4=QUALIFICATION_PROMOTION_CURRENTNESS_RENDEZVOUS）及舊 Discussion-A G3/G4 對調需 alias-bind，抽查 S02/S13/PD-PKG-15 內容相符。",
+        "清楚分離 Owner 意圖、設計原意與後期 Package 定位；正確指出設計只部分採納 Owner 手段（Gate 每次跑/FAR 條件式、強迫裁決非強迫升格、熱度只決定研究優先級）。",
+        "可讀性高：一句話結論、五點修正、八維與 R1–R10、G0–G5、演進表層次分明，讀者能很快掌握全貌。",
+        "證據等級紀律良好：通篇標明 LIMITED/CORPUS-ATTESTED、非 runtime/獨立驗收，核心檔案附路徑、部分行號與 SHA-256，且正確反映 PI-PKG-03 與 PD-PKG-15 的自述限制。"
+      ],
+      "weaknesses": [
+        "未涵蓋 2026-09-03 提問前的 DOC-20/21 前史（SBB 是既有 Search-Before-Build 骨架的入口強制化），亦未納入 0904 總藍圖吸收、PD-07/08/14 下游分工與 2026-10 MVP 必備薄型／部分實作狀態。",
+        "未指出全語料最重要的治理張力：r2 薄 overlay／authority delta=0／SBB owns no registry writer 與 PI-PKG-03 自稱 Capability Admission Control Plane、多 DOC／多 writers/ledgers 之間的待對帳問題；亦缺 unresolved gaps 與後續條件清單。",
+        "證據追溯較粗：多數主張以寬行號區間與少量核心文件引用，未提供逐條證據帳本或完整 22 來源雜湊；部分主張需審計者自行回抽原文。",
+        "Owner 原始意圖僅列 0903 兩輪，未將 0908 兩則 Owner 訊息（SBB 能否幫創意、TRIZ/SIT 評論）作為原始意圖證據納入（僅在範圍邊界段提及相關討論）。"
+      ],
+      "summary": "精確、精煉且 fail-closed，核心 gate 與 Owner/設計分界掌握良好；但前史、後期 Package/MVP 演進、治理張力與逐條追溯明顯不足。"
+    }
+  },
+  "preferred_overall": "D1",
+  "reason": "兩者核心事實、6 gate 名稱/順序、Owner vs 設計分界與 runtime 限制均與抽查原文相符且無關鍵錯誤；D1 在完整八維覆蓋、跨文件演進綜合成鏈、逐條可回查證據（22 來源 SHA-256、106 條行號原文）與真實張力/缺口透明上明顯較完整。D2 精煉易讀且核心準確，但缺前史、PD-07/08/14 與 MVP 後期狀態、Package-03 薄 overlay 張力，追溯粒度亦較粗，故 preferred_overall 選 D1。"
+}

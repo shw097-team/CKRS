@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "kind": "SourceAuditSummary",
+  "audit_revision": {
+    "revision": 2,
+    "revised_at_utc": "2026-12-18T13:00:41.396320+00:00",
+    "supersedes_revision": 1,
+    "reason": "D-03/D-04 were re-tested with long-path-aware enumeration. The initial 1,908/1,720/84 observation was a false negative: Python pathlib.rglob silently omitted 274 files with absolute path >=260 chars (57 md, 217 txt). PowerShell Get-ChildItem -Force, os.walk enumeration, and extended-length-prefix Python stat all confirm 2,182 files (1,777 md, 301 txt); rg -l -F SBB and extended-length Python scans all confirm 140 SBB-hit files, all under 【1】SWNF. CKRS inventory claims (C-10/C-11) are supported; D-03/D-04 are withdrawn. Revision 2 also corrects D-06 narrative: CKRS §9 does include the 2026-10-20 SWNMF row; the MVP-coverage gap remains valid.",
+    "evidence_file": "03_audit/long_path_inventory_recheck.json"
+  },
+  "publication_note": "Summary only. Minor relative corpus filenames and local absolute paths from the local audit are intentionally omitted from this public copy; full audit is retained locally in private evidence.",
+  "native_integrity": {
+    "source_inventory_rows": 22,
+    "exists_pass": 22,
+    "bytes_pass": 22,
+    "sha256_pass": 22,
+    "evidence_rows": 106,
+    "evidence_quote_exact_or_truncation_prefix_pass": 105,
+    "evidence_quote_non_exact_or_omission": 1,
+    "summary_ids": 129,
+    "summary_ids_unique": 129,
+    "coverage_matrix_rows": 30,
+    "locators_with_numeric_ranges": 793,
+    "out_of_bounds_locators": 0,
+    "csv_design_coverage_all_full": true,
+    "csv_implementation_evidence_counts": {
+      "NONE_IN_CORPUS": 29,
+      "PARTIAL_SELF_REPORTED_IN_MVP_DISCUSSION": 1
+    },
+    "self_report_RC02_mismatch": true
+  },
+  "ckrs_integrity": {
+    "bytes": 41229,
+    "sha256": "2faaa548042240a1afd414d9ce210f9b445f088170d508e080431145457858a9",
+    "listed_source_sha256": 5,
+    "listed_source_sha256_all_match_actual_corpus_files": true,
+    "numeric_range_groups_checked": 115,
+    "out_of_bounds": 0,
+    "representative_hits_checked": 40,
+    "representative_hits_matched": 40,
+    "fabricated_source_or_out_of_bounds_locator_found": false,
+    "inventory_claim_check_revised": {
+      "claimed": {
+        "total_files": 2182,
+        "md_files": 1777,
+        "txt_files": 301,
+        "sbb_hit_files": 140
+      },
+      "observed_long_path_aware": {
+        "total_files": 2182,
+        "md_files": 1777,
+        "txt_files": 301,
+        "other_files": 104,
+        "sbb_hit_files": 140,
+        "outside_swfn_hits": 0
+      },
+      "match": true,
+      "initial_audit_false_negative": "pathlib.rglob omitted 274 files with absolute path >=260 chars (57 md, 217 txt), giving 1,908/1,720/84; corrected via long-path-aware enumeration."
+    }
+  },
+  "final_discrepancies": [
+    {
+      "id": "D-01",
+      "severity": "medium",
+      "side": "native",
+      "category": "需求矩陣狀態分布",
+      "finding": "Native 03 自驗收 RC-02 誤報 04 矩陣「設計覆蓋 29 FULL、1 PARTIAL」；實際 CSV 30/30 設計覆蓋皆為 FULL，1 列 PARTIAL 是 R29 的「實作證據(本語料)」欄。"
+    },
+    {
+      "id": "D-02",
+      "severity": "low",
+      "side": "native",
+      "category": "證據節錄保真",
+      "finding": "05 的 E106 選取 S17 L1040-1042,4378-4385，但 quote 在第 4382 行表頭後直接接第 4384 行 SBB-001，省略第 4383 行 Markdown 分隔列 `|---|---|---|---|---|---|`，且未以 … 標示；其餘 105 條通過 exact 或末端截斷前綴檢查。"
+    },
+    {
+      "id": "D-05",
+      "severity": "medium",
+      "side": "ckrs",
+      "category": "前史／SBB 不是起點",
+      "finding": "CKRS §9 演進表直接從 Owner 2026-09-03 14:33 第一輪起列，未載同日 11:07 DOC-20 r2 與 11:28 DOC-21 r2 已存在 FAR／Search-Before-Build／TSR lifecycle 的事實，因此沒有交代「SBB 不是起點」。"
+    },
+    {
+      "id": "D-06",
+      "severity": "medium",
+      "side": "ckrs",
+      "category": "MVP 狀態覆蓋",
+      "finding": "CKRS 全文沒有 2026-10 MVP 討論章節、MVP 必備薄型定位或「部分實作／外部技術全面准入未證明」自述。其 §9 演進表已列 2026-10-20 SWNMF 設計規劃（SBB-G0 + FAR + IAO 為模型技術准入上游），但未納入 2026-10 MVP 討論（S18–S21）；時間線並非止於 2026-09-30，先前的時間線描述已在修訂版 2 更正。"
+    },
+    {
+      "id": "D-07",
+      "severity": "low",
+      "side": "ckrs",
+      "category": "薄 overlay vs PI-PKG-03 張力",
+      "finding": "CKRS 有陳述 Control Plane 與非 runtime 邊界，但未把「r2 薄 overlay／no registry writer」對「PI-PKG-03 多 writers、多 ledgers、10 DOC」的正式張力與需 CR／owner crosswalk 的未決治理題單獨揭露。"
+    },
+    {
+      "id": "D-08",
+      "severity": "low",
+      "side": "ckrs",
+      "category": "法位用語",
+      "finding": "CKRS L521 稱 r2「成為 SBB 原始 canonical 藍圖」，但 S02 自述是 author-side blueprint closure candidate、pending independent re-audit；CKRS 末節 L619 有降級說明，屬用語張力。"
+    },
+    {
+      "id": "D-09",
+      "severity": "low",
+      "side": "ckrs",
+      "category": "多源證據規則精度",
+      "finding": "CKRS L449 將 one source family 不得關閉 material adoption claim 寫成絕對句，漏掉 S02 L915 的明示例外「unless explicit policy permits shadow-only evaluation」。"
+    }
+  ],
+  "withdrawn_discrepancies": [
+    {
+      "id": "D-03",
+      "side": "ckrs",
+      "category": "語料盤點數字",
+      "withdrawal_reason": "Auditor false negative: initial observation omitted 274 files with absolute path >=260 chars via pathlib.rglob. Long-path-aware re-test confirms CKRS's claimed numbers exactly (2,182 files; 1,777 md; 301 txt; 140 SBB-hit files). See 03_audit/long_path_inventory_recheck.json."
+    },
+    {
+      "id": "D-04",
+      "side": "ckrs",
+      "category": "SBB 詞命中統計",
+      "withdrawal_reason": "Auditor false negative: initial observation omitted 274 files with absolute path >=260 chars via pathlib.rglob. Long-path-aware re-test confirms CKRS's claimed numbers exactly (2,182 files; 1,777 md; 301 txt; 140 SBB-hit files). See 03_audit/long_path_inventory_recheck.json."
+    }
+  ],
+  "limitations": [
+    {
+      "id": "L-01",
+      "limitation": "允許來源僅含歷史設計文件，沒有 repo、commit、CI run、runtime readback、獨立 checker 簽證或使用者 cohort。",
+      "impact": "因此所有「部分實作／未執行／未獨立驗收」只能按原文記載；實際 runtime 與 production 狀態無法直接驗證。對未附證據的實作宣稱一律不可升格為 PASS。"
+    },
+    {
+      "id": "L-02",
+      "limitation": "05 的原文比對正規化為逐行 strip、刪除空行後以「 ⏎ 」串接；49 條僅驗證末端 … 前的 prefix，不要求完整選取範圍都寫入節錄。",
+      "impact": "此為文件宣稱之節錄慣例；已另行核對全部 106 條的選取行號皆在檔內，但縮排／空行格式非逐位元比對。"
+    },
+    {
+      "id": "L-03",
+      "limitation": "CKRS §11.2 的 CKRS 0.3.0 版本／plugins／brief／parse_status／search findings（113、122、1）屬工具執行紀錄；稽核時已找到磁碟上的 .ckrs_sbb_audit 原生產物（corpus_hashes.json 2,182 筆、parse document.json parse_status=COMPLETE 及 1,768 blocks、三份 query-ledger findings 113/122/1、brief status READY_FOR_RESEARCH、scope RESOLVED），其內建時間戳 2026-12-18T11:50Z–11:51Z 落在 CKRS Session 執行窗內，可佐證數字；但產物與 Session 逐指令仍無密碼學綁定，不能排除獨立產生或事後修改。",
+      "impact": "剩餘限制只影響執行歸因（artifact 是否必由該 Session 產生），不影響交付內容與檔案盤點數字的正確性（C-10/C-11 已由長路徑感知重測確認為真，D-03/D-04 撤回）。"
+    },
+    {
+      "id": "L-04",
+      "limitation": "CKRS 的簡稱（討論檔／藍圖／PI-PKG-03／PD-PKG-15／同檔）依 §11 與唯一檔名解析；章節級引用（如 §5.x）不屬於行號範圍檢查。",
+      "impact": "115 組數值行號全數落於正確檔案行界內，但這不自動證明每個摘要句的語義完整性；已另做 40 組代表性關鍵字命中抽查與 23 項實質主張人工判讀。"
+    },
+    {
+      "id": "L-05",
+      "limitation": "本次為 2026-12-18 當時檔案系統快照之唯讀稽核，未連網、未核對 2026-11 之後外部更新，也未修改任何被稽核檔案。",
+      "impact": "若語料夾之後增刪檔案，D-03/D-04 的盤點數字需以當時快照重跑。"
+    }
+  ]
+}

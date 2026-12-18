@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "kind": "SBBNativeVsCKRSABPublicationManifest",
+  "generated_at_utc": "2026-12-18T13:09:52.557891+00:00",
+  "publication_id": "sbb-session-ab-eval-2026.12.18",
+  "headline": {
+    "native_total_score": 31.0,
+    "ckrs_total_score": 28.0,
+    "critical_errors": {
+      "native": 0,
+      "ckrs": 0
+    },
+    "native_wall_ms": 1941455,
+    "ckrs_wall_ms": 690666,
+    "native_total_tokens": 27239146,
+    "ckrs_total_tokens": 8166669,
+    "native_over_ckrs_time_ratio": 2.811,
+    "native_over_ckrs_token_ratio": 3.335
+  },
+  "files": [
+    {
+      "path": "EVALUATION_RUBRIC.json",
+      "bytes": 3017,
+      "sha256": "30b7d34c378bc935b87e1ead5503352b70c09c923035927fe6b2eeafe65bbff3"
+    },
+    {
+      "path": "PREREGISTRATION.md",
+      "bytes": 1382,
+      "sha256": "1a52b677a91b36426cefb61f418e751759a23b61de83a2e20a822c12b34fbdee"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3209,
+      "sha256": "c41ddafdb6b5eac6c09ad320b8bb926475db59b223bd3854b81f41137e5058e3"
+    },
+    {
+      "path": "SBB_AB_METRICS.json",
+      "bytes": 26731,
+      "sha256": "7e4ade53315e878dd4f5d2e67b9d80d753b040c06965e56d0ddc0d9b4eb0468b"
+    },
+    {
+      "path": "SBB_NATIVE_VS_CKRS_ENGINEERING_REPORT.md",
+      "bytes": 36596,
+      "sha256": "f6cb2fe1b83029420cbc24882f21bf54f565b558d056ba316d14a8c8f42a8ef9"
+    },
+    {
+      "path": "judge-1.json",
+      "bytes": 5154,
+      "sha256": "edd7a5b320eddadefe955cd3bb2144cc58caabfcbe2eb33af187aa33ac865af8"
+    },
+    {
+      "path": "judge-2.json",
+      "bytes": 4358,
+      "sha256": "3fea5d9318354ced9bc38af3344e0548ccd601a0745ec002718415ab62bf3c3d"
+    },
+    {
+      "path": "long_path_inventory_recheck.json",
+      "bytes": 2355,
+      "sha256": "6e3f912e067639aa77f4076c5f558c08e5ee669042ea00d2d9c364f3bc4193b5"
+    },
+    {
+      "path": "process_audit_summary.json",
+      "bytes": 11565,
+      "sha256": "47f12f7217b39179e636c6f44327096bcfdb8171688421688abcf1ddac422207"
+    },
+    {
+      "path": "source_audit_summary.json",
+      "bytes": 8787,
+      "sha256": "9e1045773ea77fb1fe5d9f1df8cb73d1f9af116d529ac49709e9fd130d982ca6"
+    }
+  ],
+  "local_raw_evidence_digests_only_not_published": {
+    "raw_session_native": {
+      "bytes": 3738951,
+      "sha256": "9371d6efd247e790a7034758c63006bbb3d84b4e65669ec4ab143791115862bf"
+    },
+    "raw_session_ckrs": {
+      "bytes": 2328328,
+      "sha256": "9b137b469cf5cf8e75a5f72c8a9f3473a727e79dee9c3e1c335b09f4ebfade5d"
+    },
+    "raw_deliverable_ckrs": {
+      "bytes": 41229,
+      "sha256": "2faaa548042240a1afd414d9ce210f9b445f088170d508e080431145457858a9"
+    },
+    "raw_deliverable_native/00_README_交付索引.md": {
+      "bytes": 15059,
+      "sha256": "0a62f738b5771871207bd90b9faab4781a820f92e508188877e43c3e41762223"
+    },
+    "raw_deliverable_native/01_SBB_意圖原意需求_總表.md": {
+      "bytes": 88785,
+      "sha256": "7cc4452779c0e626b6220d673d3acde034f5986778a1a9ada4a148890f397422"
+    },
+    "raw_deliverable_native/02_SBB_研究報告.md": {
+      "bytes": 108364,
+      "sha256": "e60a683bedbd83390ecc8bd50b45a0b60cbbc040876bb76d8635b12d9551c4dd"
+    },
+    "raw_deliverable_native/03_反向審查與自驗收報告.md": {
+      "bytes": 16526,
+      "sha256": "a65e31310158d707a53083b7df81a5d0cc9d8e3fbd701bf09e49e16491d92be2"
+    },
+    "raw_deliverable_native/04_需求覆蓋矩陣.csv": {
+      "bytes": 13158,
+      "sha256": "924fda05bade47e4a00e3e10bb83d4f35606b07cb230f9cb74b2092d9b505a00"
+    },
+    "raw_deliverable_native/05_證據索引_全量帳本.md": {
+      "bytes": 90284,
+      "sha256": "92eb9a6a12f9447979f6b015f77e311fde594c3fe8b68890d4e43b20a29a4ef8"
+    },
+    "raw_deliverable_native/06_來源清單.csv": {
+      "bytes": 9020,
+      "sha256": "d6218776729a17f5e14e6f98e4304d9582694441507d1faad24215a8c0ebe8da"
+    },
+    "raw_deliverable_native/07_原始意圖原文摘錄.md": {
+      "bytes": 13246,
+      "sha256": "2c098a3dcf334f4b483d03e1f23b7025eafcd8dbd0b507643408f0ce34ffce20"
+    }
+  },
+  "source_audit_revision": 2,
+  "sanitization": "Public package excludes raw corpus, full session JSONL, full deliverable text, credentials/tokens, and machine absolute paths. Local relative evidence paths remain in private workspace only."
+}
