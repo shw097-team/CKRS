@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scope_id": "polaris-office-docs-2026-12",
+  "allowed_base": "<AUTHORIZED_CORPUS_ROOT>",
+  "roots": [
+    {
+      "root_id": "polaris_office_docs",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "Explicitly authorized local folder in current user request",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "Current user request: inspect polaris-office-docs-2026-12",
+      "path": ".",
+      "kind": "directory"
+    }
+  ]
+}

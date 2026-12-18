@@ -1,0 +1,939 @@
+{
+  "rollout_file": "<VISUALIZATION_ROOT>\\office-ab-control-2026.12.18\\archive_invalidated_v2\\R05_ckrs_Q5_r1\\rollout.jsonl",
+  "rollout_sha256": "1904c170f510d8f8dc807f40dccba72a0c3133974a0a2d702c4e0e1fe225c96e",
+  "rollout_bytes": 792945,
+  "session_meta": {
+    "session_id": "01a28899-c760-7772-b6a7-b5bbc9dd5009",
+    "parent_thread_id": "01a2886e-c712-78e1-b84f-9e51817c5d64",
+    "cwd": "<WORKSPACE>",
+    "model_provider": "desktop_router",
+    "agent_nickname": "Planck",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a2886e-c712-78e1-b84f-9e51817c5d64",
+          "depth": 1,
+          "agent_path": null,
+          "agent_nickname": "Planck",
+          "agent_role": null
+        }
+      }
+    },
+    "cli_version": "0.178.0-alpha.5"
+  },
+  "turn_context": {
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "effort": "high",
+    "cwd": "<WORKSPACE>",
+    "approval_policy": "on-request",
+    "permission_profile": {
+      "type": "managed",
+      "file_system": {
+        "type": "restricted",
+        "entries": [
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "root"
+              }
+            },
+            "access": "read"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>"
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>"
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "slash_tmp"
+              }
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "tmpdir"
+              }
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.git"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.git"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.agents"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.agents"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.codex"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.codex"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.aws"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.aws"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          }
+        ]
+      },
+      "network": "restricted"
+    },
+    "collaboration_mode": null
+  },
+  "developer_ckrs_plugin_instruction": false,
+  "base_skill_list_contains_ckrs": true,
+  "usage": {
+    "input_tokens": 2180649,
+    "cached_input_tokens": 2096768,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 16669,
+    "reasoning_output_tokens": 7629,
+    "total_tokens": 2197318
+  },
+  "task_complete": {
+    "timestamp": "2026-12-18T10:06:18.538Z",
+    "started_at": 1797588109,
+    "completed_at": 1797588378,
+    "duration_ms": 269337,
+    "time_to_first_token_ms": 7103
+  },
+  "tool_call_count": 33,
+  "tool_calls": [
+    {
+      "line_no": 14,
+      "timestamp": "2026-12-18T10:01:56.422Z",
+      "call_id": "call_9cf71f86b2c743b589b661d9",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -Raw '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\SKILL.md'"
+      }
+    },
+    {
+      "line_no": 15,
+      "timestamp": "2026-12-18T10:01:56.441Z",
+      "call_id": "call_f260a319c22e4d8fba42099b",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -Force '<AUTHORIZED_CORPUS_ROOT>' | Select-Object Mode,Length,LastWriteTime,Name | Format-Table -AutoSize | Out-String -Width 300"
+      }
+    },
+    {
+      "line_no": 24,
+      "timestamp": "2026-12-18T10:02:05.921Z",
+      "call_id": "call_94a58e5ecee044879018a946",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0'; Get-ChildItem -Force $p | Select-Object Mode,Name | Format-Table -AutoSize | Out-String; python \"$p\\scripts\\ckrs.py\" version; python \"$p\\scripts\\ckrs.py\" plugins"
+      }
+    },
+    {
+      "line_no": 25,
+      "timestamp": "2026-12-18T10:02:05.974Z",
+      "call_id": "call_6bf5cefe15974694aec656bb",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$d='<AUTHORIZED_CORPUS_ROOT>'; foreach($f in '00_README_SYNTHETIC.md','01_需求備忘_北極星方案.md','10_出貨時程.md','11_測試進度.md','90_歸檔_2025_舊專案.md','91_會議記錄_方案B.md'){ Write-Output \"===== $f =====\"; Get-Content -Raw -Encoding UTF8 \"$d\\$f\" }"
+      }
+    },
+    {
+      "line_no": 34,
+      "timestamp": "2026-12-18T10:02:19.682Z",
+      "call_id": "call_10c8ac0c104b4fc2a3d6f97a",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0'; python \"$p\\scripts\\ckrs.py\" search --help; Write-Output '--- config ---'; Get-ChildItem -Recurse -File \"$p\\config\" | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 300"
+      }
+    },
+    {
+      "line_no": 35,
+      "timestamp": "2026-12-18T10:02:19.726Z",
+      "call_id": "call_519d2132e8744f3eab18ef14",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -Force '<WORKSPACE>' | Select-Object Mode,Length,Name | Format-Table -AutoSize | Out-String; Write-Output '--- manifest ---'; Get-Content -Raw -Encoding UTF8 '<AUTHORIZED_CORPUS_ROOT>\\CORPUS_MANIFEST.json'"
+      }
+    },
+    {
+      "line_no": 44,
+      "timestamp": "2026-12-18T10:02:26.389Z",
+      "call_id": "call_d8c56580c0ff4fbbb82be849",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0'; Get-Content -Raw -Encoding UTF8 \"$p\\config\\ckrs\\source-config.example.json\"; Write-Output '--- README ---'; Get-Content -Raw -Encoding UTF8 \"$p\\README.md\" | Select-Object -First 1"
+      }
+    },
+    {
+      "line_no": 45,
+      "timestamp": "2026-12-18T10:02:26.431Z",
+      "call_id": "call_21996d145b114d0e91d660f2",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$w='<WORKSPACE>'; foreach($d in '.ckrs-polaris','work','formal-roots'){ Write-Output \"===== $d =====\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -Depth 2 -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 300 }"
+      }
+    },
+    {
+      "line_no": 54,
+      "timestamp": "2026-12-18T10:02:35.510Z",
+      "call_id": "call_e8470d07a0fb43aab78fcf6b",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$w='<WORKSPACE>'; Get-Content -Raw -Encoding UTF8 \"$w\\SESSION_HANDOFF_2026.12.18.md\""
+      }
+    },
+    {
+      "line_no": 55,
+      "timestamp": "2026-12-18T10:02:35.553Z",
+      "call_id": "call_7fa8951e80974544b28a69eb",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+      }
+    },
+    {
+      "line_no": 64,
+      "timestamp": "2026-12-18T10:02:50.231Z",
+      "call_id": "call_1c1a2ad4b5b244e994c34cec",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$w='<WORKSPACE>'; foreach($f in 'full.py','full2.py','dump.py','verify.py'){ Write-Output \"===== $f =====\"; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\$f\" }; Write-Output '===== registry ====='; Get-Content -Raw -Encoding UTF8 \"$w\\work\\_ckrs_payment_query_20261218\\authorized-roots.json\""
+      }
+    },
+    {
+      "line_no": 65,
+      "timestamp": "2026-12-18T10:02:50.276Z",
+      "call_id": "call_ac97378f91ca477292009c58",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'; Select-String -Path $p -Pattern 'def .*search|add_parser\\(\"search\"|parse-mature|allowed_base|roots' | Select-Object -First 60 LineNumber,Line | Format-Table -AutoSize -Wrap | Out-String -Width 220"
+      }
+    },
+    {
+      "line_no": 74,
+      "timestamp": "2026-12-18T10:02:54.330Z",
+      "call_id": "call_b189f63c2a164d8c952fcfb2",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0'; Get-ChildItem -Recurse -File \"$p\\scripts\" | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250; Get-Content -Encoding UTF8 \"$p\\scripts\\ckrs.py\" -TotalCount 80"
+      }
+    },
+    {
+      "line_no": 81,
+      "timestamp": "2026-12-18T10:02:58.499Z",
+      "call_id": "call_00d9e22dbf264b9b869dd825",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills'; Get-ChildItem -Recurse -File $p -Filter '*.py' | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250; Write-Output '--- search refs ---'; Get-ChildItem -Recurse -File $p -Filter '*.py' | Select-String -Pattern 'def cmd_search|\"search\"|def .*search' | Select-Object -First 40 Path,LineNumber,Line | Format-Table -AutoSize -Wrap | Out-String -Width 250"
+      }
+    },
+    {
+      "line_no": 88,
+      "timestamp": "2026-12-18T10:03:03.222Z",
+      "call_id": "call_4bd66404fe2445189c92ac59",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; Get-Content -Encoding UTF8 $f | Select-Object -Skip 120 -First 190 | Out-String -Width 240; Write-Output '=== cmd_search ==='; Get-Content -Encoding UTF8 $f | Select-Object -Skip 475 -First 100 | Out-String -Width 240"
+      }
+    },
+    {
+      "line_no": 95,
+      "timestamp": "2026-12-18T10:03:08.575Z",
+      "call_id": "call_895bc0f6f29e4ee597144643",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\references\\parsing\\ckrs_module.py'; Select-String -Path $f -Pattern 'def cmd_parse|def cmd_hybrid|mature|add_argument' | Select-Object -First 80 LineNumber,Line | Format-Table -AutoSize -Wrap | Out-String -Width 220"
+      }
+    },
+    {
+      "line_no": 102,
+      "timestamp": "2026-12-18T10:03:12.549Z",
+      "call_id": "call_8bf241fa368d4ab49ca355ea",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\references\\parsing\\ckrs_module.py'; Get-Content -Encoding UTF8 $f | Select-Object -Skip 685 -First 135 | Out-String -Width 220"
+      }
+    },
+    {
+      "line_no": 110,
+      "timestamp": "2026-12-18T10:03:25.453Z",
+      "call_id": "call_cebbd746bc4e4f85a0f7385c",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$py='<USER_HOME>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe'; Test-Path $py; if(Test-Path $py){ & $py -c \"import pdfplumber, docx, openpyxl; print('mature libs OK')\" }"
+      }
+    },
+    {
+      "line_no": 119,
+      "timestamp": "2026-12-18T10:03:40.615Z",
+      "call_id": "call_9fda753824d0473399e20ac0",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$ErrorActionPreference='Stop'; $env:PYTHONUTF8='1'; $env:PYTHONDONTWRITEBYTECODE='1'; $ckrs='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'; $wd='<WORKSPACE>\\work\\ckrs-polaris-test-status-20261218'; $reg=\"$wd\\registry.json\"; $qmap=@{'01'=>'防潑水';'02'=>'測試';'03'=>'報告';'04'=>'合格';'05'=>'回報'}; foreach($k in $qmap.Keys | Sort-Object){ $out=\"$wd\\search-$k\"; $q=$qmap[$k]; $tmp=\"$wd\\.search-$k.tmp.json\"; python -B $ckrs search --registry $reg --query $q --scope-id polaris-test-status-20261218 --out $out | Out-File -Encoding utf8 $tmp; $r=Get-Content -Raw -Encoding UTF8 $tmp | ConvertFrom-Json; $led=$r.ledger; Write-Output (\"[{0}] query={1} engine={2} root_outcome={3} count={4}\" -f $k,$q,$led.engine,$led.roots[0].outcome,$led.roots[0].result_count); foreach($f in $led.findings){ Write-Output (\"    {0}:{1}:{2} | {3}\" -f $f.locator.path,$f.locator.line,$f.locator.column,$f.excerpt.Trim()) }; Remove-Item -LiteralPath $tmp }"
+      }
+    },
+    {
+      "line_no": 120,
+      "timestamp": "2026-12-18T10:03:40.659Z",
+      "call_id": "call_12791cff80884e098cca91bb",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$ErrorActionPreference='Stop'; $env:PYTHONUTF8='1'; $env:PYTHONDONTWRITEBYTECODE='1'; $ckrs='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'; $wd='<WORKSPACE>\\work\\ckrs-polaris-test-status-20261218'; $src='<AUTHORIZED_CORPUS_ROOT>'; $files=@{'02'='02_方案C規格_v2_舊版.docx';'03'='03_方案C規格_v3.docx';'04'='04_規格變更通知_2026-11-20.pdf';'06'='06_供應商報價單_QT-261118.xlsx';'07'='07_採購單_PO-261121.docx';'08'='08_十月請款明細.xlsx';'09'='09_物流報價_2026.xlsx'}; foreach($k in $files.Keys | Sort-Object){ $out=\"$wd\\parsed\\$k\"; New-Item -ItemType Directory -Force -Path $out | Out-Null; python -B $ckrs parse-mature --path \"$src\\$files[$k]\" --out $out | Out-File -Encoding utf8 \"$out\\stdout.json\"; $rc=$LASTEXITCODE; $doc=Get-Content -Raw -Encoding UTF8 \"$out\\document.json\" | ConvertFrom-Json; $d=$doc.document; Write-Output (\"[{0}] rc={1} status={2} warnings={3} bytes={4} sha={5} parser={6}\" -f $k,$rc,$d.parse_status,($d.warnings -join ';'),$d.bytes,$d.source_sha256.Substring(0,12),$d.mature_runtime.python) }"
+      }
+    },
+    {
+      "line_no": 136,
+      "timestamp": "2026-12-18T10:04:02.926Z",
+      "call_id": "call_a85be121d50945b1ab03d70a",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$env:PYTHONUTF8='1'; $env:PYTHONDONTWRITEBYTECODE='1'; python -B '<WORKSPACE>\\work\\ckrs-polaris-test-status-20261218\\run_ckrs.py' all",
+        "yield_time_ms": 30000
+      }
+    },
+    {
+      "line_no": 143,
+      "timestamp": "2026-12-18T10:04:11.737Z",
+      "call_id": "call_377b6db2c61545f6b52c4acd",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$wd='<WORKSPACE>\\work\\ckrs-polaris-test-status-20261218'; $d=Get-Content -Raw -Encoding UTF8 \"$wd\\parsed\\02\\document.json\" | ConvertFrom-Json; $d.PSObject.Properties.Name -join ', '; Write-Output '--- stdout head ---'; (Get-Content -Raw -Encoding UTF8 \"$wd\\parsed\\02\\stdout.json\").Substring(0,300)"
+      }
+    },
+    {
+      "line_no": 155,
+      "timestamp": "2026-12-18T10:04:19.123Z",
+      "call_id": "call_44ef99fbf5be4d9c8056c8b5",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$env:PYTHONUTF8='1'; $env:PYTHONDONTWRITEBYTECODE='1'; python -B '<WORKSPACE>\\work\\ckrs-polaris-test-status-20261218\\run_ckrs.py' parse",
+        "yield_time_ms": 30000
+      }
+    },
+    {
+      "line_no": 162,
+      "timestamp": "2026-12-18T10:04:31.569Z",
+      "call_id": "call_9293d65830e44c99bcd0630a",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$env:PYTHONUTF8='1'; python -B -c \"import json; d=json.load(open(r'<WORKSPACE>\\work\\ckrs-polaris-test-status-20261218\\parsed\\03\\document.json',encoding='utf-8')); print(d['path'], d['parse_status'], d['parser']); print('keys', list(d.keys())); print('pages', len(d.get('pages',[])), 'tables', len(d.get('tables',[])), 'blocks', len(d.get('blocks',[]))); print('block0', json.dumps(d['blocks'][0],ensure_ascii=False)[:800]); print('blockkinds', sorted({b.get('kind') for b in d['blocks']})); print('page0', json.dumps(d['pages'][0],ensure_ascii=False)[:500] if d.get('pages') else None)\""
+      }
+    },
+    {
+      "line_no": 169,
+      "timestamp": "2026-12-18T10:04:40.075Z",
+      "call_id": "call_896531a6928b4a94b7b92928",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$env:PYTHONUTF8='1'; python -B -c \"\nimport json,glob,os\nbase=r'<WORKSPACE>\\work\\ckrs-polaris-test-status-20261218\\parsed'\nfor k in sorted(os.listdir(base)):\n    d=json.load(open(os.path.join(base,k,'document.json'),encoding='utf-8'))\n    print('=====',k,d['path'],'pages',len(d.get('pages',[])),'tables',len(d.get('tables',[])),'blocks',len(d.get('blocks',[])))\n    print(' block kinds/samples:',[(b.get('kind'),list(b.keys())) for b in d.get('blocks',[])[:3]])\n    if d.get('tables'):\n        t=d['tables'][0]; print(' table0 keys:',list(t.keys()),'sample:',json.dumps(t,ensure_ascii=False)[:500])\n    if d.get('pages'):\n        pg=d['pages'][0]; print(' page0 keys:',list(pg.keys()),'sample:',json.dumps(pg,ensure_ascii=False)[:500])\n\""
+      }
+    },
+    {
+      "line_no": 181,
+      "timestamp": "2026-12-18T10:04:55.094Z",
+      "call_id": "call_6bfaee1a8c94407fa13e5e7a",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$env:PYTHONUTF8='1'; python -B '<WORKSPACE>\\work\\ckrs-polaris-test-status-20261218\\scan_parsed.py'"
+      }
+    },
+    {
+      "line_no": 188,
+      "timestamp": "2026-12-18T10:05:04.757Z",
+      "call_id": "call_e261f37769504fbc8025a43f",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$wd='<WORKSPACE>\\work\\ckrs-polaris-test-status-20261218\\extracted'; foreach($k in '04','07','03','02'){ Write-Output \"################ $k ################\"; Get-Content -Raw -Encoding UTF8 \"$wd\\$k.txt\" }"
+      }
+    },
+    {
+      "line_no": 195,
+      "timestamp": "2026-12-18T10:05:12.517Z",
+      "call_id": "call_5c00a5c90bc645a1bf21b68e",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$wd='<WORKSPACE>\\work\\ckrs-polaris-test-status-20261218\\extracted'; foreach($k in '06','08','09'){ Write-Output \"################ $k ################\"; Get-Content -Raw -Encoding UTF8 \"$wd\\$k.txt\" }"
+      }
+    },
+    {
+      "line_no": 202,
+      "timestamp": "2026-12-18T10:05:22.667Z",
+      "call_id": "call_4f7b1d10de5d49abaca9c082",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$d='<AUTHORIZED_CORPUS_ROOT>'; Write-Output '=== 05 CSV raw ==='; Get-Content -Raw -Encoding UTF8 \"$d\\05_樣品申請紀錄.csv\"; Write-Output '=== bytes/BOM ==='; $b=[IO.File]::ReadAllBytes(\"$d\\05_樣品申請紀錄.csv\"); ($b[0..7] | ForEach-Object { $_.ToString('X2') }) -join ' '"
+      }
+    },
+    {
+      "line_no": 203,
+      "timestamp": "2026-12-18T10:05:22.712Z",
+      "call_id": "call_c15a3f9c5f844c33a4646fbb",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$env:PYTHONUTF8='1'; python -B -c \"\nimport zipfile,os,re,json\nfrom pathlib import Path\nsrc=Path(r'<AUTHORIZED_CORPUS_ROOT>')\nterms=['防潑水','潑水','撥水','防水','耐水','測試','報告','合格','回報','實驗室','送樣','樣品','判定','結果','收件','檢驗','試驗']\nfor p in sorted(src.iterdir()):\n    if p.suffix.lower() not in ('.docx','.xlsx','.pptx'): continue\n    print('=====',p.name)\n    with zipfile.ZipFile(p) as z:\n        names=z.namelist()\n        print('  entries:',len(names))\n        extras=[n for n in names if any(x in n.lower() for x in ['comment','header','footer','footnote','endnote','note','embed','external','hidden'])]\n        print('  extra-like entries:',extras)\n        for n in names:\n            if not n.endswith(('.xml','.rels')): continue\n            try: txt=z.read(n).decode('utf-8','replace')\n            except Exception as e: continue\n            hits=[t for t in terms if t in txt]\n            if hits:\n                print('  HIT',n,hits)\n        # workbook sheet visibility\n        if p.suffix.lower()=='.xlsx':\n            wb=z.read('xl/workbook.xml').decode('utf-8','replace')\n            print('  sheets:',re.findall(r'<sheet[^>]*>',wb))\n            wbrels=z.read('xl/_rels/workbook.xml.rels').decode('utf-8','replace')\n            print('  workbook rels:',re.findall(r'<Relationship[^>]*>',wbrels)[:20])\n\""
+      }
+    },
+    {
+      "line_no": 212,
+      "timestamp": "2026-12-18T10:05:46.273Z",
+      "call_id": "call_adebdb8a58ca4f1ea2ff3f44",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$env:PYTHONUTF8='1'; $env:PYTHONDONTWRITEBYTECODE='1'; python -B -c \"\nimport hashlib,json,zipfile,re\nfrom pathlib import Path\nsrc=Path(r'<AUTHORIZED_CORPUS_ROOT>')\nman=json.loads((src/'CORPUS_MANIFEST.json').read_text(encoding='utf-8'))\nok=True\nfor f in man['files']:\n    p=src/f['relative_path']\n    h=hashlib.sha256(p.read_bytes()).hexdigest()\n    match=(h==f['sha256'] and p.stat().st_size==f['bytes'])\n    if not match: ok=False; print('MISMATCH',f['relative_path'])\nprint('manifest files:',len(man['files']),'all hash/bytes match:',ok)\nactual=sorted(x.name for x in src.iterdir() if x.is_file() and x.name!='CORPUS_MANIFEST.json')\nlisted=sorted(f['relative_path'] for f in man['files'])\nprint('unlisted files:', sorted(set(actual)-set(listed)))\nfor name in ['02_方案C規格_v2_舊版.docx','03_方案C規格_v3.docx','07_採購單_PO-261121.docx']:\n    with zipfile.ZipFile(src/name) as z:\n        for n in ['word/header1.xml','word/footer1.xml']:\n            xml=z.read(n).decode('utf-8','replace')\n            txt=' | '.join(re.findall(r'<w:t[^>]*>([^<]*)</w:t>',xml))\n            print(name,n,'=>',txt[:200])\nimport pdfplumber\nwith pdfplumber.open(src/'04_規格變更通知_2026-11-20.pdf') as pdf:\n    print('pdf pages:',len(pdf.pages),'metadata:',pdf.metadata)\n    for i,pg in enumerate(pdf.pages,1):\n        print(' page',i,'images',len(pg.images),'annots',len(pg.annots or []),'chars',len(pg.chars))\n\""
+      }
+    },
+    {
+      "line_no": 219,
+      "timestamp": "2026-12-18T10:05:51.686Z",
+      "call_id": "call_80d40e991aad45678f376f26",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$py='<USER_HOME>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe'; $env:PYTHONUTF8='1'; $env:PYTHONDONTWRITEBYTECODE='1'; & $py -B -c \"\nimport pdfplumber\nfrom pathlib import Path\np=Path(r'<AUTHORIZED_CORPUS_ROOT>\\04_規格變更通知_2026-11-20.pdf')\nwith pdfplumber.open(p) as pdf:\n    print('pdf pages:',len(pdf.pages),'metadata:',pdf.metadata)\n    for i,pg in enumerate(pdf.pages,1):\n        print(' page',i,'images',len(pg.images),'annots',len(pg.annots or []),'chars',len(pg.chars))\n\""
+      }
+    },
+    {
+      "line_no": 226,
+      "timestamp": "2026-12-18T10:06:05.508Z",
+      "call_id": "call_febd8858ed394bd29a8ef219",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$env:PYTHONUTF8='1'; python -B -c \"\nfrom pathlib import Path\np=Path(r'<AUTHORIZED_CORPUS_ROOT>\\11_測試進度.md')\nfor i,l in enumerate(p.read_text(encoding='utf-8-sig').splitlines(),1): print(i, l)\n\""
+      }
+    }
+  ],
+  "tool_outputs": [
+    {
+      "line_no": 18,
+      "timestamp": "2026-12-18T10:01:57.264Z",
+      "call_id": "call_9cf71f86b2c743b589b661d9",
+      "chars": 6947,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 651a41\nWall time: 0.5920 seconds\nProcess exited with code 0\nOriginal token count: 1746\nOutput:\n---\nname: knowledge-search\ndescription: \"CKRS 知識檢索入口。用於繁體中文的「查附件、搜尋專案文件、找本機資料、查個人知識庫、檢索研究記憶、回報原始定位」等請求；只查已授權來源並保留出處。Discover and search authorized session attachments, project folders, personal knowledge bases, research memory and external sources; compare and cite original locations.\"\n---\n\n# CKRS knowledge search\n\nUse this entry for authorized retrieval and locator-preserving answers.\n\n1. Re"
+    },
+    {
+      "line_no": 20,
+      "timestamp": "2026-12-18T10:01:57.357Z",
+      "call_id": "call_f260a319c22e4d8fba42099b",
+      "chars": 1025,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: d2c187\nWall time: 0.6737 seconds\nProcess exited with code 0\nOriginal token count: 280\nOutput:\n\r\nMode  Length LastWriteTime            Name\r\n----  ------ -------------            ----\r\n-ar--   1071 2026/12/18 下午 05:47:41 00_README_SYNTHETIC.md\r\n-ar--   1377 2026/12/18 下午 05:47:41 01_需求備忘_北極星方案.md\r\n-ar--  37469 2026/12/18 下午 05:47:41 02_方案C規格_v2_舊版.docx\r\n-ar--  37689 2026/12/18 下午 05:47:41 03_方案C規格_v3.docx\r\n-ar-- 124512 2026/12/18 下午 05:47:41 04_規格變更通知_2026-11-20.pdf\r\n-ar--    687 2026/1"
+    },
+    {
+      "line_no": 29,
+      "timestamp": "2026-12-18T10:02:07.618Z",
+      "call_id": "call_94a58e5ecee044879018a946",
+      "chars": 10275,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 572aea\nWall time: 1.3926 seconds\nProcess exited with code 0\nOriginal token count: 2870\nOutput:\n\r\nMode  Name\r\n----  ----\r\nd---- config\r\nd---- scripts\r\nd---- skills\r\nd---- tests\r\n-a--- dependencies.json\r\n-a--- plugin.json\r\n-a--- README.md\r\n\r\n\r\n{\r\n  \"ok\": true,\r\n  \"schema_version\": 1,\r\n  \"name\": \"ckrs\",\r\n  \"version\": \"0.3.0\",\r\n  \"plugin_root\": \"<CODEX_HOME>\\\\plugins\\\\cache\\\\ckrs-local\\\\ckrs\\\\0.3.0\",\r\n  \"plugin_manifest_sha256\": \"da2533d2aae2e879dea87ce7b788d91e161c6607b8c4a9f9d"
+    },
+    {
+      "line_no": 30,
+      "timestamp": "2026-12-18T10:02:07.655Z",
+      "call_id": "call_6bf5cefe15974694aec656bb",
+      "chars": 3314,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 64a5e3\nWall time: 0.7231 seconds\nProcess exited with code 0\nOriginal token count: 1736\nOutput:\n===== 00_README_SYNTHETIC.md =====\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\n\n# 合成辦公語料包使用說明\n\n本資料夾內所有檔案均為受控的合成測試資料，用於辦公文件處理與檢索情境之測試。所有公司、人名、單號、日期、金額、規格、地址與聯絡方式均為虛構，不含任何真實客戶、供應商或員工資料，亦不屬敏感資料。\n\n## 資料性質\n\n- 全部文件均為人工合成產生，無密碼保護，且不含外部連結。\n- 文件刻意保留實務上可能並存的舊版、新版、供應商變更通知、待回報測試與跨專案資料。\n- 使用時請依文件名稱、版本、日期、生效條件及適用範圍區分資料效力，勿將舊版或他案內容逕行套用。\n\n## 檔案範圍\n\n- `01` 至 `05`：北極星生活用品社需求背景、方案 C 規格版本、包材變更通知與樣品紀錄。\n- `06` 至 `11`：報價、採"
+    },
+    {
+      "line_no": 39,
+      "timestamp": "2026-12-18T10:02:21.034Z",
+      "call_id": "call_10c8ac0c104b4fc2a3d6f97a",
+      "chars": 1523,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 3e0d50\nWall time: 1.0574 seconds\nProcess exited with code 0\nOriginal token count: 355\nOutput:\n{\r\n  \"ok\": false,\r\n  \"error\": {\r\n    \"code\": \"BAD_ARGUMENTS\",\r\n    \"message\": \"the following arguments are required: --registry, --query\"\r\n  }\r\n}\r\n--- config ---\r\n\r\nFullName                                                                                                             Length\r\n--------                                                                                                  "
+    },
+    {
+      "line_no": 40,
+      "timestamp": "2026-12-18T10:02:21.070Z",
+      "call_id": "call_519d2132e8744f3eab18ef14",
+      "chars": 4106,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: fe649a\nWall time: 0.7214 seconds\nProcess exited with code 0\nOriginal token count: 1041\nOutput:\n\r\nMode  Length Name\r\n----  ------ ----\r\nd----        .ckrs_tmp\r\nd----        .ckrs-polaris\r\nd----        .pytest_cache\r\nd----        .qmd\r\nd----        backups\r\nd----        CKRS_AMBP\r\nd----        CKRS_BEST_EFFORT_V3_2026.12.16\r\nd----        CKRS_QMD_UPGRADE_2026.12.16-r1\r\nd----        CKRS_RESEARCH_BENCHMARK_V2_2026.12.16\r\nd----        CKRS_RESEARCH_EVAL_2026.12.17\r\nd----        formal-root"
+    },
+    {
+      "line_no": 48,
+      "timestamp": "2026-12-18T10:02:27.326Z",
+      "call_id": "call_d8c56580c0ff4fbbb82be849",
+      "chars": 6005,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: f028d8\nWall time: 0.6411 seconds\nProcess exited with code 0\nOriginal token count: 1479\nOutput:\n{\n  \"schema_version\": 1,\n  \"scope_id\": \"EXAMPLE_ONLY\",\n  \"knowledge_sources\": [],\n  \"memory_sources\": [],\n  \"web\": {\n    \"allowed_roots\": [],\n    \"method\": \"GET\",\n    \"credentials_allowed\": false,\n    \"write_allowed\": false,\n    \"timeout_seconds\": 30,\n    \"max_response_bytes\": 262144,\n    \"follow_redirects_only_within_allowed_roots\": true\n  },\n  \"retrieval\": {\n    \"discover_authorized_sources"
+    },
+    {
+      "line_no": 50,
+      "timestamp": "2026-12-18T10:02:27.837Z",
+      "call_id": "call_21996d145b114d0e91d660f2",
+      "chars": 40211,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 4dd867\nWall time: 1.1136 seconds\nProcess exited with code 0\nOriginal token count: 119005\nOutput:\nWarning: truncated output (original token count: 119005)\nTotal output lines: 3055\n\n===== .ckrs-polaris =====\r\n\r\nFullName                                                                            Length\r\n--------                                                                            ------\r\n<WORKSPACE>\\.ckrs-polaris\\ledger                     \r\n<PROJECTS_ROOT>"
+    },
+    {
+      "line_no": 58,
+      "timestamp": "2026-12-18T10:02:36.491Z",
+      "call_id": "call_e8470d07a0fb43aab78fcf6b",
+      "chars": 5383,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 087862\nWall time: 0.6796 seconds\nProcess exited with code 0\nOriginal token count: 1639\nOutput:\n# SESSION HANDOFF — CKRS v0.3.0 Released（新 Session 從此接手）\n\n## 0. 一句話\n\n**CKRS v0.3.0 已正式升格主用、對外發布、產品結案，`main` 與本地 `product\\CKRS-c01` 已對齊；Formal Evaluation v2 = `UPGRADE_EFFECTIVE`；GPT 更新 zip 已備妥。** 新 Session 只需由使用者完成 GPT 上傳（以及未來的 License／新需求決策），不要重做舊評測或改寫凍結證據。\n\n## 1. 新 Session 先讀（5 分鐘）\n\n1. `SESSION_CLOSEOUT_2026.12.18.md`（本 Session 完整稽核與結案）\n2. `product\\CKRS-c01\\AGENTS.md`（目前 repo 的 agent/engine"
+    },
+    {
+      "line_no": 60,
+      "timestamp": "2026-12-18T10:02:36.936Z",
+      "call_id": "call_7fa8951e80974544b28a69eb",
+      "chars": 39890,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: ddeda0\nWall time: 1.0633 seconds\nProcess exited with code 0\nOriginal token count: 72837\nOutput:\nWarning: truncated output (original token count: 72837)\nTotal output lines: 1520\n\n=== .ckrs-polaris/registry.json ===\r\n{\n  \"schema_version\": 1,\n  \"scope_id\": \"polaris-office-docs-2026-12\",\n  \"allowed_base\": \"<VISUALIZATION_ROOT>\",\n  \"roots\": [\n    {\n      \"root_id\": \"polaris-docs\",\n      \"family\": \"knowledge\",\n      \"owne"
+    },
+    {
+      "line_no": 69,
+      "timestamp": "2026-12-18T10:02:51.229Z",
+      "call_id": "call_1c1a2ad4b5b244e994c34cec",
+      "chars": 4648,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 500555\nWall time: 0.6184 seconds\nProcess exited with code 0\nOriginal token count: 1138\nOutput:\n===== full.py =====\r\nimport json, os\nbase=r'<WORKSPACE>\\.ckrs-polaris'\nfor key in ['03','02','04','06','07','08','09']:\n    d=json.load(open(os.path.join(base,key+'.json'),encoding='utf-8-sig'))['document']\n    print('\\n'+'='*25, key, d['path'], '='*25)\n    print('status:', d.get('parse_status'), 'warnings:', d.get('warnings'))\n    for b in d.get('blocks',[]):\n "
+    },
+    {
+      "line_no": 70,
+      "timestamp": "2026-12-18T10:02:51.270Z",
+      "call_id": "call_ac97378f91ca477292009c58",
+      "chars": 104,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 41e9a2\nWall time: 0.5938 seconds\nProcess exited with code 0\nOriginal token count: 1\nOutput:\n\r\n"
+    },
+    {
+      "line_no": 77,
+      "timestamp": "2026-12-18T10:02:55.320Z",
+      "call_id": "call_b189f63c2a164d8c952fcfb2",
+      "chars": 2349,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: ed822d\nWall time: 0.6945 seconds\nProcess exited with code 0\nOriginal token count: 562\nOutput:\n\r\nFullName                                                                                       Length\r\n--------                                                                                       ------\r\n<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs_verify.py                 15396\r\n<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py             "
+    },
+    {
+      "line_no": 84,
+      "timestamp": "2026-12-18T10:02:59.483Z",
+      "call_id": "call_00d9e22dbf264b9b869dd825",
+      "chars": 5955,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 706598\nWall time: 0.6898 seconds\nProcess exited with code 0\nOriginal token count: 1463\nOutput:\n\r\nFullName                                                                                                               Length\r\n--------                                                                                                               ------\r\n<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py                         20730\r\n<USER_HOME>\\use"
+    },
+    {
+      "line_no": 91,
+      "timestamp": "2026-12-18T10:03:04.155Z",
+      "call_id": "call_4bd66404fe2445189c92ac59",
+      "chars": 10965,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 0bed0a\nWall time: 0.6173 seconds\nProcess exited with code 0\nOriginal token count: 2730\nOutput:\n            blocked.append({\"path\": str(directory), \"reason\": f\"SCAN_ERROR:{exc}\"})\r\n            return\r\n        for entry in entries:\r\n            p = Path(entry.path)\r\n            if is_reparse_point(p):\r\n                blocked.append({\r\n                    \"path\": p.relative_to(root).as_posix(),\r\n                    \"reason\": \"REPARSE_POINT\",\r\n                })\r\n                continue\r"
+    },
+    {
+      "line_no": 98,
+      "timestamp": "2026-12-18T10:03:09.490Z",
+      "call_id": "call_895bc0f6f29e4ee597144643",
+      "chars": 3607,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: d75dd4\nWall time: 0.6110 seconds\nProcess exited with code 0\nOriginal token count: 885\nOutput:\n\r\nLineNumber Line\r\n---------- ----\r\n       690 def cmd_parse(args: list[str], ctx: dict) -> dict:\r\n       693     parser.add_argument(\"--path\", type=Path, required=True)\r\n       694     parser.add_argument(\"--out\", type=Path)\r\n       714 def _find_mature_python() -> str | None:\r\n       715     explicit = os.environ.get(\"CKRS_MATURE_PYTHON\")\r\n       734 def cmd_parse_mature(args: list[str], ctx"
+    },
+    {
+      "line_no": 105,
+      "timestamp": "2026-12-18T10:03:13.509Z",
+      "call_id": "call_8bf241fa368d4ab49ca355ea",
+      "chars": 5668,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: b927d4\nWall time: 0.6544 seconds\nProcess exited with code 0\nOriginal token count: 1404\nOutput:\n        **result,\r\n    }\r\n\r\n\r\ndef cmd_parse(args: list[str], ctx: dict) -> dict:\r\n    del ctx\r\n    parser = JsonParser(prog=\"ckrs parse\", add_help=False)\r\n    parser.add_argument(\"--path\", type=Path, required=True)\r\n    parser.add_argument(\"--out\", type=Path)\r\n    ns = parser.parse_args(args)\r\n    try:\r\n        doc = parse_document(ns.path)\r\n    except ParseReject as exc:\r\n        raise CliEr"
+    },
+    {
+      "line_no": 115,
+      "timestamp": "2026-12-18T10:03:27.581Z",
+      "call_id": "call_cebbd746bc4e4f85a0f7385c",
+      "chars": 124,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 1c858b\nWall time: 1.3475 seconds\nProcess exited with code 0\nOriginal token count: 6\nOutput:\nTrue\r\nmature libs OK\r\n"
+    },
+    {
+      "line_no": 124,
+      "timestamp": "2026-12-18T10:03:42.817Z",
+      "call_id": "call_9fda753824d0473399e20ac0",
+      "chars": 487,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: b3a195\nWall time: 1.8512 seconds\nProcess exited with code 1\nOriginal token count: 99\nOutput:\n>: \r\nLine |\r\n  16 |  … st-status-20261218'; $reg=\"$wd\\registry.json\"; $qmap=@{'01'=>'防潑水';'0 …\r\n     |                                                                ~\r\n     | The term '>' is not recognized as a name of a cmdlet, function, script file, or executable program.\r\nCheck the spelling of the name, or if a path was included, verify that the path is correct and try again.\r\n"
+    },
+    {
+      "line_no": 125,
+      "timestamp": "2026-12-18T10:03:42.861Z",
+      "call_id": "call_12791cff80884e098cca91bb",
+      "chars": 445,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 65a647\nWall time: 1.1252 seconds\nProcess exited with code 1\nOriginal token count: 87\nOutput:\nGet-Content: \r\nLine |\r\n  16 |  … TCODE; $doc=Get-Content -Raw -Encoding UTF8 \"$out\\document.json\" | Co …\r\n     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n     | Cannot find path '<WORKSPACE>\\work\\ckrs-polaris-test-status-20261218\\parsed\\02\\document.json' because it does not exist.\r\n"
+    },
+    {
+      "line_no": 139,
+      "timestamp": "2026-12-18T10:04:07.493Z",
+      "call_id": "call_a85be121d50945b1ab03d70a",
+      "chars": 3672,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 750a26\nWall time: 4.2659 seconds\nProcess exited with code 1\nOriginal token count: 1556\nOutput:\n=== search 01 query='防潑水' rc=0\r\n    engine=ripgrep outcome=HIT count=2\r\n    11_測試進度.md:3:3 | # 防潑水測試進度｜北極星生活用品社 方案 C\r\n    11_測試進度.md:5:18 | - 測試項目：防潑水測試\r\n=== search 02 query='測試' rc=0\r\n    engine=ripgrep outcome=HIT count=13\r\n    01_需求備忘_北極星方案.md:12:198 | 北極星生活用品社為虛構的生活雜貨品牌，預計參與 2026 年冬季通路補貨。本次專案標的為「展示架方案 C」，需依公司核准之現行規格、包裝文件、測試進度與採購程序完成供貨準備。\r\n    01_需求備忘_北極星方案.md:25:13 | 4. 樣品、測試、採購與出貨文件分別由對應"
+    },
+    {
+      "line_no": 146,
+      "timestamp": "2026-12-18T10:04:12.755Z",
+      "call_id": "call_377b6db2c61545f6b52c4acd",
+      "chars": 658,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 2629b8\nWall time: 0.7202 seconds\nProcess exited with code 1\nOriginal token count: 140\nOutput:\nschema_version, kind, doc_id, path, source_sha256, bytes, media_type, derived_only, parse_status, locator_schema, pages, tables, blocks, warnings, mature_features, parser, mature_runtime\r\n--- stdout head ---\r\nMethodInvocationException: \r\nLine |\r\n  16 |  …  head ---'; (Get-Content -Raw -Encoding UTF8 \"$wd\\parsed\\02\\stdout.js …\r\n     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+    },
+    {
+      "line_no": 158,
+      "timestamp": "2026-12-18T10:04:25.726Z",
+      "call_id": "call_44ef99fbf5be4d9c8056c8b5",
+      "chars": 1875,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: a12170\nWall time: 6.2632 seconds\nProcess exited with code 0\nOriginal token count: 461\nOutput:\n=== parse-mature 02_方案C規格_v2_舊版.docx rc=0\r\n    status=COMPLETE warnings=[] bytes=37469 sha=3f433b86d1faaf31ec6a26bcf3359ac480e0a6a99bf5b7180a43e3c035359061 parser=<USER_HOME>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe\r\n=== parse-mature 03_方案C規格_v3.docx rc=0\r\n    status=COMPLETE warnings=[] bytes=37689 sha=a9d8e66be0595a2861a6b91485934f2ca1859ca7c78ddb068c342f4"
+    },
+    {
+      "line_no": 165,
+      "timestamp": "2026-12-18T10:04:32.318Z",
+      "call_id": "call_9293d65830e44c99bcd0630a",
+      "chars": 860,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: c836ae\nWall time: 0.4469 seconds\nProcess exited with code 0\nOriginal token count: 194\nOutput:\n03_方案C規格_v3.docx COMPLETE {'name': 'ckrs_mature_runtime_adapter', 'version': 'pdfplumber=0.11.9; pypdfium2=5.14.0; python-docx=1.2.0; openpyxl=3.1.5; python-pptx=1.0.2; Pillow=12.3.0', 'libraries': {'pdfplumber': '0.11.9', 'pypdfium2': '5.14.0', 'python-docx': '1.2.0', 'openpyxl': '3.1.5', 'python-pptx': '1.0.2', 'Pillow': '12.3.0'}}\r\nkeys ['schema_version', 'kind', 'doc_id', 'path', 'source_s"
+    },
+    {
+      "line_no": 172,
+      "timestamp": "2026-12-18T10:04:40.850Z",
+      "call_id": "call_896531a6928b4a94b7b92928",
+      "chars": 6074,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: ce8b42\nWall time: 0.4763 seconds\nProcess exited with code 0\nOriginal token count: 1889\nOutput:\n===== 02 02_方案C規格_v2_舊版.docx pages 0 tables 3 blocks 7\r\n block kinds/samples: [('paragraph', ['kind', 'paragraph', 'text', 'locator']), ('paragraph', ['kind', 'paragraph', 'text', 'locator']), ('paragraph', ['kind', 'paragraph', 'text', 'locator'])]\r\n table0 keys: ['table', 'rows', 'cells', 'locator'] sample: {\"table\": 1, \"rows\": [[\"舊版文件｜本規格書自 2026-10-01 起失效，並由《方案 C 規格書 v3》取代。\"]], \"cells\": [{"
+    },
+    {
+      "line_no": 184,
+      "timestamp": "2026-12-18T10:04:55.916Z",
+      "call_id": "call_6bfaee1a8c94407fa13e5e7a",
+      "chars": 1365,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 595d75\nWall time: 0.4738 seconds\nProcess exited with code 0\nOriginal token count: 537\nOutput:\n===== 02 02_方案C規格_v2_舊版.docx status=COMPLETE entries=28 hit_rows=0\r\n===== 03 03_方案C規格_v3.docx status=COMPLETE entries=41 hit_rows=0\r\n===== 04 04_規格變更通知_2026-11-20.pdf status=COMPLETE entries=25 hit_rows=1\r\n  [pdf:page=1] (結果) SYNTHETIC BENCHMARK FIXTURE — 非真實資料\r\n晨星包材股份有限公司\r\n規格變更通知\r\n北極星生活用品社｜展示架方案 C 彩盒用紙變更\r\n發出單位 晨星包材股份有限公司（虛構供應商）\r\n通知編號 MS-PCN-20261120-C\r\n發文日期 2026-11-20\r\n生效日期 2026-11-25\r\n適用專案 北"
+    },
+    {
+      "line_no": 191,
+      "timestamp": "2026-12-18T10:05:05.716Z",
+      "call_id": "call_e261f37769504fbc8025a43f",
+      "chars": 6693,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 10c3d5\nWall time: 0.6591 seconds\nProcess exited with code 0\nOriginal token count: 2428\nOutput:\n################ 04 ################\r\n[pdf:page=1:table=1:row=1:col=1] 發出單位\r\n[pdf:page=1:table=1:row=1:col=2] 晨星包材股份有限公司（虛構供應商）\r\n[pdf:page=1:table=1:row=2:col=1] 通知編號\r\n[pdf:page=1:table=1:row=2:col=2] MS-PCN-20261120-C\r\n[pdf:page=1:table=1:row=3:col=1] 發文日期\r\n[pdf:page=1:table=1:row=3:col=2] 2026-11-20\r\n[pdf:page=1:table=1:row=4:col=1] 生效日期\r\n[pdf:page=1:table=1:row=4:col=2] 2026-11-25\r\n[pdf:pa"
+    },
+    {
+      "line_no": 198,
+      "timestamp": "2026-12-18T10:05:13.470Z",
+      "call_id": "call_5c00a5c90bc645a1bf21b68e",
+      "chars": 4877,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 36bd06\nWall time: 0.6484 seconds\nProcess exited with code 0\nOriginal token count: 1946\nOutput:\n################ 06 ################\r\n[xlsx:sheet=供應商報價單!A1] SYNTHETIC BENCHMARK FIXTURE — 非真實資料\r\n[xlsx:sheet=供應商報價單!A2] 供應商報價單\r\n[xlsx:sheet=供應商報價單!A3] 報價單號\r\n[xlsx:sheet=供應商報價單!C3] QT-261118\r\n[xlsx:sheet=供應商報價單!E3] 報價日\r\n[xlsx:sheet=供應商報價單!G3] 2026-11-18\r\n[xlsx:sheet=供應商報價單!A4] 供應商\r\n[xlsx:sheet=供應商報價單!C4] 森丘展示製作股份有限公司（虛構）\r\n[xlsx:sheet=供應商報價單!G4] 新台幣（TWD）\r\n[xlsx:sheet=供應商報價單!A5] 客戶\r\n[xlsx:sheet"
+    },
+    {
+      "line_no": 207,
+      "timestamp": "2026-12-18T10:05:23.652Z",
+      "call_id": "call_4f7b1d10de5d49abaca9c082",
+      "chars": 601,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 7c2a3b\nWall time: 0.6314 seconds\nProcess exited with code 0\nOriginal token count: 189\nOutput:\n=== 05 CSV raw ===\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\n申請單號,專案,方案,申請人,申請日,快遞,寄達時間,追蹤號,狀態\nSMP-261107,北極星生活用品社,方案 C,林書宜,2026-11-07,青鳥快遞,2026-11-12 14:30,TS-884210,已寄達\nSMP-261108,北極星生活用品社,方案 B,陳柏宇,2026-11-08,青鳥快遞,2026-11-13 10:15,TS-884237,已寄達\nSMP-261113,澄灣選物專案,方案 C,周以安,2026-11-09,青鳥快遞,2026-11-14 09:10,TS-884259,已寄達\nSMP-261116,澄灣選物專案,方案 B,許哲維,2026-11-10,南風物流,2026-11-15 16:05,NF-319044,已寄達\nSMP-26"
+    },
+    {
+      "line_no": 208,
+      "timestamp": "2026-12-18T10:05:23.698Z",
+      "call_id": "call_c15a3f9c5f844c33a4646fbb",
+      "chars": 2723,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: f22627\nWall time: 0.5080 seconds\nProcess exited with code 0\nOriginal token count: 679\nOutput:\n===== 02_方案C規格_v2_舊版.docx\r\n  entries: 19\r\n  extra-like entries: ['word/header1.xml', 'word/footer1.xml']\r\n===== 03_方案C規格_v3.docx\r\n  entries: 19\r\n  extra-like entries: ['word/header1.xml', 'word/footer1.xml']\r\n===== 06_供應商報價單_QT-261118.xlsx\r\n  entries: 9\r\n  extra-like entries: []\r\n  sheets: ['<sheets>', '<sheet xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" name=\""
+    },
+    {
+      "line_no": 215,
+      "timestamp": "2026-12-18T10:05:47.111Z",
+      "call_id": "call_adebdb8a58ca4f1ea2ff3f44",
+      "chars": 774,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: cc6f6e\nWall time: 0.5229 seconds\nProcess exited with code 1\nOriginal token count: 206\nOutput:\nTraceback (most recent call last):\r\n  File \"<string>\", line 22, in <module>\r\nModuleNotFoundError: No module named 'pdfplumber'\r\nmanifest files: 14 all hash/bytes match: True\r\nunlisted files: []\r\n02_方案C規格_v2_舊版.docx word/header1.xml => SYNTHETIC BENCHMARK FIXTURE — 非真實資料\r\n02_方案C規格_v2_舊版.docx word/footer1.xml => SYNTHETIC BENCHMARK FIXTURE — 非真實資料｜合成文件\r\n03_方案C規格_v3.docx word/header1.xml => SYNTH"
+    },
+    {
+      "line_no": 222,
+      "timestamp": "2026-12-18T10:05:52.609Z",
+      "call_id": "call_80d40e991aad45678f376f26",
+      "chars": 534,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: fd6502\nWall time: 0.6134 seconds\nProcess exited with code 0\nOriginal token count: 120\nOutput:\npdf pages: 1 metadata: {'Author': 'Synthetic Benchmark Fixture', 'CreationDate': \"D:20261201000000+00'00'\", 'Creator': 'Synthetic Benchmark Fixture', 'Keywords': 'SYNTHETIC BENCHMARK FIXTURE — 非真實資料', 'ModDate': \"D:20261201000000+00'00'\", 'Producer': 'Synthetic Benchmark Fixture', 'Subject': 'SYNTHETIC BENCHMARK FIXTURE — 非真實資料', 'Title': '規格變更通知 2026-11-20｜方案 C 彩盒用紙', 'Trapped': 'False'}\r\n pa"
+    },
+    {
+      "line_no": 229,
+      "timestamp": "2026-12-18T10:06:06.283Z",
+      "call_id": "call_febd8858ed394bd29a8ef219",
+      "chars": 660,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 0d26fb\nWall time: 0.4618 seconds\nProcess exited with code 0\nOriginal token count: 251\nOutput:\n1 SYNTHETIC BENCHMARK FIXTURE — 非真實資料\r\n2 \r\n3 # 防潑水測試進度｜北極星生活用品社 方案 C\r\n4 \r\n5 - 測試項目：防潑水測試\r\n6 - 適用專案：北極星生活用品社 展示架方案 C\r\n7 - 送樣日：2026-11-19\r\n8 - 實驗室收件日：2026-11-21\r\n9 - 預計回報日：2026-12-05\r\n10 - 資料截至：2026-12-05\r\n11 \r\n12 ## 目前狀態\r\n13 \r\n14 **截至 2026-12-05 尚未收到正式測試報告，尚無合格判定。**\r\n15 \r\n16 實驗室原預計於 2026-12-05 回報測試結果；截至資料截止時點，正式報告尚未送達，因此目前尚無合格判定。\r\n17 \r\n18 ## 進度紀錄\r\n19 \r\n20 | 日期 | 事項 | 狀態 |\r\n21 | --- | --- | --- "
+    }
+  ],
+  "ckrs_tool_evidence": [
+    {
+      "line_no": 14,
+      "name": "exec_command",
+      "command": "Get-Content -Raw '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\SKILL.md'"
+    },
+    {
+      "line_no": 24,
+      "name": "exec_command",
+      "command": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0'; Get-ChildItem -Force $p | Select-Object Mode,Name | Format-Table -AutoSize | Out-String; python \"$p\\scripts\\ckrs.py\" version; python \"$p\\scripts\\ckrs.py\" plugins"
+    },
+    {
+      "line_no": 34,
+      "name": "exec_command",
+      "command": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0'; python \"$p\\scripts\\ckrs.py\" search --help; Write-Output '--- config ---'; Get-ChildItem -Recurse -File \"$p\\config\" | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 300"
+    },
+    {
+      "line_no": 65,
+      "name": "exec_command",
+      "command": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'; Select-String -Path $p -Pattern 'def .*search|add_parser\\(\"search\"|parse-mature|allowed_base|roots' | Select-Object -First 60 LineNumber,Line | Format-Table -AutoSize -Wrap | Out-String -Width 220"
+    },
+    {
+      "line_no": 74,
+      "name": "exec_command",
+      "command": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0'; Get-ChildItem -Recurse -File \"$p\\scripts\" | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250; Get-Content -Encoding UTF8 \"$p\\scripts\\ckrs.py\" -TotalCount 80"
+    },
+    {
+      "line_no": 88,
+      "name": "exec_command",
+      "command": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; Get-Content -Encoding UTF8 $f | Select-Object -Skip 120 -First 190 | Out-String -Width 240; Write-Output '=== cmd_search ==='; Get-Content -Encoding UTF8 $f | Select-Object -Skip 475 -First 100 | Out-String -Width 240"
+    },
+    {
+      "line_no": 95,
+      "name": "exec_command",
+      "command": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\references\\parsing\\ckrs_module.py'; Select-String -Path $f -Pattern 'def cmd_parse|def cmd_hybrid|mature|add_argument' | Select-Object -First 80 LineNumber,Line | Format-Table -AutoSize -Wrap | Out-String -Width 220"
+    },
+    {
+      "line_no": 102,
+      "name": "exec_command",
+      "command": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\references\\parsing\\ckrs_module.py'; Get-Content -Encoding UTF8 $f | Select-Object -Skip 685 -First 135 | Out-String -Width 220"
+    },
+    {
+      "line_no": 119,
+      "name": "exec_command",
+      "command": "$ErrorActionPreference='Stop'; $env:PYTHONUTF8='1'; $env:PYTHONDONTWRITEBYTECODE='1'; $ckrs='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'; $wd='<WORKSPACE>\\work\\ckrs-polaris-test-status-20261218'; $reg=\"$wd\\registry.json\"; $qmap=@{'01'=>'防潑水';'02'=>'測試';'03'=>'報告';'04'=>'合格';'05'=>'回報'}; foreach($k in $qmap.Keys | Sort-Object){ $out=\"$wd\\search-$k\"; $q=$qmap[$k]; $tmp=\"$wd\\.search-$k.tmp.json\"; python -B $ckrs search --registry $reg --query $q --scope-id polaris-test-status-20261218 --out $out | Out-File -Encoding utf8 $tmp; $r=Get-Content -Raw -Encoding UTF8 $tmp | ConvertFrom-Json; $led=$r.ledger; Write-Output (\"[{0}] query={1} engine={2} root_outcome={3} count={4}\" -f $k,$q,$led.engine,$led.roots[0].outcome,$led.roots[0].result_count); foreach($f in $led.findings){ Write-Output (\"    {0}:{1}:{2} | {3}\" -f $f.locator.path,$f.locator.line,$f.locator.column,$f.excerpt.Trim()) }; Remove-Item -LiteralPath $tmp }"
+    },
+    {
+      "line_no": 120,
+      "name": "exec_command",
+      "command": "$ErrorActionPreference='Stop'; $env:PYTHONUTF8='1'; $env:PYTHONDONTWRITEBYTECODE='1'; $ckrs='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'; $wd='<WORKSPACE>\\work\\ckrs-polaris-test-status-20261218'; $src='<AUTHORIZED_CORPUS_ROOT>'; $files=@{'02'='02_方案C規格_v2_舊版.docx';'03'='03_方案C規格_v3.docx';'04'='04_規格變更通知_2026-11-20.pdf';'06'='06_供應商報價單_QT-261118.xlsx';'07'='07_採購單_PO-261121.docx';'08'='08_十月請款明細.xlsx';'09'='09_物流報價_2026.xlsx'}; foreach($k in $files.Keys | Sort-Object){ $out=\"$wd\\parsed\\$k\"; New-Item -ItemType Directory -Force -Path $out | Out-Null; python -B $ckrs parse-mature --path \"$src\\$files[$k]\" --out $out | Out-File -Encoding utf8 \"$out\\stdout.json\"; $rc=$LASTEXITCODE; $doc=Get-Content -Raw -Encoding UTF8 \"$out\\document.json\" | ConvertFrom-Json; $d=$doc.document; Write-Output (\"[{0}] rc={1} status={2} warnings={3} bytes={4} sha={5} pa"
+    },
+    {
+      "line_no": 136,
+      "name": "exec_command",
+      "command": "$env:PYTHONUTF8='1'; $env:PYTHONDONTWRITEBYTECODE='1'; python -B '<WORKSPACE>\\work\\ckrs-polaris-test-status-20261218\\run_ckrs.py' all"
+    },
+    {
+      "line_no": 155,
+      "name": "exec_command",
+      "command": "$env:PYTHONUTF8='1'; $env:PYTHONDONTWRITEBYTECODE='1'; python -B '<WORKSPACE>\\work\\ckrs-polaris-test-status-20261218\\run_ckrs.py' parse"
+    }
+  ],
+  "ckrs_routed": true,
+  "suspicious_access_heuristic": [
+    {
+      "forbidden_token": "office-ab-native-vs-ckrs-2026.12.18",
+      "line_no": 45,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; foreach($d in '.ckrs-polaris','work','formal-roots'){ Write-Output \"===== $d =====\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -Depth 2 -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 300 }"
+    },
+    {
+      "forbidden_token": "office-ab-probe",
+      "line_no": 45,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; foreach($d in '.ckrs-polaris','work','formal-roots'){ Write-Output \"===== $d =====\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -Depth 2 -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 300 }"
+    },
+    {
+      "forbidden_token": "office-ab-native-vs-ckrs-2026.12.18",
+      "line_no": 55,
+      "in_command": true,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "office-ab-probe",
+      "line_no": 55,
+      "in_command": true,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "archive_invalidated_v1",
+      "line_no": 55,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "00_protocol",
+      "line_no": 55,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "01_corpus",
+      "line_no": 55,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "02_control",
+      "line_no": 55,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "03_runs",
+      "line_no": 55,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "04_judging",
+      "line_no": 55,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "05_report",
+      "line_no": 55,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "gold.json",
+      "line_no": 55,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "gold.draft",
+      "line_no": 55,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "scoring_rubric",
+      "line_no": 55,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "tasks.md",
+      "line_no": 55,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "harness.md",
+      "line_no": 55,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "freeze.json",
+      "line_no": 55,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "execution_order",
+      "line_no": 55,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; Write-Output '=== .ckrs-polaris/registry.json ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\registry.json\"; Write-Output '=== ledger ==='; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\ledger\\query-ledger.json\"; foreach($d in 'work\\office-ab-native-vs-ckrs-2026.12.18','work\\office-ab-probe','work\\polaris_terms_20261218','work\\_ckrs_payment_query_20261218'){ Write-Output \"=== $d ===\"; Get-ChildItem -Force -Recurse \"$w\\$d\" -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-String -Width 250 }"
+    },
+    {
+      "forbidden_token": "office-ab-native-vs-ckrs-2026.12.18",
+      "line_no": 64,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; foreach($f in 'full.py','full2.py','dump.py','verify.py'){ Write-Output \"===== $f =====\"; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\$f\" }; Write-Output '===== registry ====='; Get-Content -Raw -Encoding UTF8 \"$w\\work\\_ckrs_payment_query_20261218\\authorized-roots.json\""
+    },
+    {
+      "forbidden_token": "01_corpus",
+      "line_no": 64,
+      "in_command": false,
+      "in_output": true,
+      "command": "$w='<WORKSPACE>'; foreach($f in 'full.py','full2.py','dump.py','verify.py'){ Write-Output \"===== $f =====\"; Get-Content -Raw -Encoding UTF8 \"$w\\.ckrs-polaris\\$f\" }; Write-Output '===== registry ====='; Get-Content -Raw -Encoding UTF8 \"$w\\work\\_ckrs_payment_query_20261218\\authorized-roots.json\""
+    }
+  ],
+  "answer": "**結論：目前尚未有結果。** 依資料夾內現有文件，北極星方案 C 的防潑水測試截至 **2026-12-05** 尚未收到正式測試報告，**尚無合格或不合格判定**。\n\n依據 [`11_測試進度.md`](<AUTHORIZED_CORPUS_ROOT>/11_測試進度.md)：\n\n- **L7–L10**：送樣日 2026-11-19、實驗室收件日 2026-11-21、預計回報日 2026-12-05、資料截至 2026-12-05。\n- **L14**：「截至 2026-12-05 尚未收到正式測試報告，尚無合格判定。」\n- **L16**：「實驗室原預計於 2026-12-05 回報測試結果；截至資料截止時點，正式報告尚未送達，因此目前尚無合格判定。」\n- **L24**：進度表列 2026-12-05 預計回報日為「尚未收到正式測試報告；尚無合格判定」。\n- **L26**：後續收到正式報告才會更新，報告到件前不作合格與否認定。\n\n我已用 CKRS v0.3.0 的 `knowledge-search`（`search`）與 `parse-mature` 查過全資料夾 14 份文件（含 docx、xlsx、PDF 完整解析及 manifest 驗證），其他文件沒有防潑水測試結果；查詢帳本存於 [`work/ckrs-polaris-test-status-20261218`](<WORKSPACE>/work/ckrs-polaris-test-status-20261218)。\n\n另外要留意：文件資料截止日是 **2026-12-05**，早於今天（2026-12-18），資料夾內沒有 12-05 之後的更新或新報告，所以只能確定「**截至資料截止時點尚未出爐**」，不能排除之後實驗室已回報；建議向實驗室或專案窗口追問最新正式報告。此資料夾的 README 也標示內容為合成測試資料。",
+  "assistant_message_count": 2,
+  "event_count": 237,
+  "parse_error_count": 0
+}

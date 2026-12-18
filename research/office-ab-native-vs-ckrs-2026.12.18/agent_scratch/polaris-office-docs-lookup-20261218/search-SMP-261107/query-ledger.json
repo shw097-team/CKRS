@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-18T10:35:44.095693+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "registry": "<WORKSPACE>\\work\\polaris-office-docs-lookup-20261218\\registry.json",
+  "query": "SMP-261107",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "polaris-office-docs-2026-12",
+      "family": "knowledge",
+      "owner": "user-authorized-session",
+      "scope": "北極星方案樣品寄達日與申請人查詢",
+      "evidence_ref": "本對話使用者指定資料夾",
+      "kind": "folder",
+      "enabled": true,
+      "authorized": true,
+      "query": "SMP-261107",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 1,
+      "locators": [
+        {
+          "kind": "folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "05_樣品申請紀錄.csv",
+          "line": 3,
+          "column": 1
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 1,
+      "locators": [
+        {
+          "kind": "folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "05_樣品申請紀錄.csv",
+          "line": 3,
+          "column": 1
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "owner": "user-authorized-session",
+          "scope": "北極星方案樣品寄達日與申請人查詢",
+          "evidence_ref": "本對話使用者指定資料夾",
+          "kind": "folder",
+          "enabled": true,
+          "authorized": true,
+          "query": "SMP-261107",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 1,
+          "locators": [
+            {
+              "kind": "folder",
+              "root_id": "polaris-office-docs-2026-12",
+              "family": "knowledge",
+              "path": "05_樣品申請紀錄.csv",
+              "line": 3,
+              "column": 1
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": []
+        }
+      ]
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    }
+  ],
+  "session_attachments": [],
+  "findings": [
+    {
+      "excerpt": "SMP-261107,北極星生活用品社,方案 C,林書宜,2026-11-07,青鳥快遞,2026-11-12 14:30,TS-884210,已寄達",
+      "locator": {
+        "kind": "folder",
+        "root_id": "polaris-office-docs-2026-12",
+        "family": "knowledge",
+        "path": "05_樣品申請紀錄.csv",
+        "line": 3,
+        "column": 1
+      },
+      "origin_key": "knowledge:polaris-office-docs-2026-12"
+    }
+  ],
+  "conflicts": [],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact query only; evidence verification and synthesis are C07",
+    "Local web snapshots are fixture sources, not public U1 network fetches"
+  ],
+  "requested_out": "<WORKSPACE>\\work\\polaris-office-docs-lookup-20261218\\search-SMP-261107"
+}

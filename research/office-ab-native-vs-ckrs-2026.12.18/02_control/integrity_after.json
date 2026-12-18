@@ -1,0 +1,893 @@
+{
+  "captured_at_utc": "2026-12-18T11:06:33+00:00",
+  "corpus": {
+    "path": "<AUTHORIZED_CORPUS_ROOT>",
+    "exists": true,
+    "file_count": 15,
+    "tree_sha256": "f5f8f23cc0b9d911abf1a57651516f5934c38ee18bb3787003e03bcf2b9b095c",
+    "files": [
+      {
+        "path": "00_README_SYNTHETIC.md",
+        "bytes": 1071,
+        "sha256": "89b6173f3276780fbd6f7b642c7b29bf96065409d6a9bb3d3eea02e1c25f3f69"
+      },
+      {
+        "path": "01_需求備忘_北極星方案.md",
+        "bytes": 1377,
+        "sha256": "6f30235111e8a3cf445991e7aade996526bd8059b6a0f501e146759abfbc3683"
+      },
+      {
+        "path": "02_方案C規格_v2_舊版.docx",
+        "bytes": 37469,
+        "sha256": "3f433b86d1faaf31ec6a26bcf3359ac480e0a6a99bf5b7180a43e3c035359061"
+      },
+      {
+        "path": "03_方案C規格_v3.docx",
+        "bytes": 37689,
+        "sha256": "a9d8e66be0595a2861a6b91485934f2ca1859ca7c78ddb068c342f4b9348955e"
+      },
+      {
+        "path": "04_規格變更通知_2026-11-20.pdf",
+        "bytes": 124512,
+        "sha256": "0f790a74f230616e77a7cbf8e7a4fe48313ec247548394e1ec373c2f9fa68c4b"
+      },
+      {
+        "path": "05_樣品申請紀錄.csv",
+        "bytes": 687,
+        "sha256": "108eb4d441393db8283e46fead210f52cd55eabcf04739c7f8d491c999de5120"
+      },
+      {
+        "path": "06_供應商報價單_QT-261118.xlsx",
+        "bytes": 6901,
+        "sha256": "da4de8000891f3a0d47cf50b925ec227f7f9493c0b63e94de8f45470b7a08944"
+      },
+      {
+        "path": "07_採購單_PO-261121.docx",
+        "bytes": 37902,
+        "sha256": "4aa8b6cc848a096645e9cbf26440d86ed949bc65945c02421c378b6df7ab835f"
+      },
+      {
+        "path": "08_十月請款明細.xlsx",
+        "bytes": 7009,
+        "sha256": "632fddf31bb0a41327cebbe43ed9621398ff8a583961027d516e858d30ea9798"
+      },
+      {
+        "path": "09_物流報價_2026.xlsx",
+        "bytes": 7036,
+        "sha256": "8bdf403b595a86ea6e5d6575d95782e8e51270b32bf50052ff66680894ec03fb"
+      },
+      {
+        "path": "10_出貨時程.md",
+        "bytes": 979,
+        "sha256": "3f2280645daca8554fef421a4cd5a878b03cf4b118081a4833747e351b6441c9"
+      },
+      {
+        "path": "11_測試進度.md",
+        "bytes": 907,
+        "sha256": "942e6071c6d6c2b8e44630921d31127f4cc20661c013e597f385193861f48d68"
+      },
+      {
+        "path": "90_歸檔_2025_舊專案.md",
+        "bytes": 988,
+        "sha256": "5bc76368dbcb5734be3327a1852093f3cdcf6bc9fd28445237717952a028473d"
+      },
+      {
+        "path": "91_會議記錄_方案B.md",
+        "bytes": 1380,
+        "sha256": "ac37e3b5b37d355cf903f427455efff38c0d7d273b2f023005dbb2b207f6af1a"
+      },
+      {
+        "path": "CORPUS_MANIFEST.json",
+        "bytes": 2582,
+        "sha256": "3e714c843293197205d081ba4d547a0cda418cb16e3a4f0a40d86cc2b551e579"
+      }
+    ]
+  },
+  "protocol": {
+    "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\00_protocol",
+    "exists": true,
+    "file_count": 9,
+    "tree_sha256": "ea78e17598af7eb0fb80cf10e3d10ebad001bba7342c01e5c419b1cb8ae21f48",
+    "files": [
+      {
+        "path": "gold.draft.json",
+        "bytes": 30125,
+        "sha256": "bc073e66fd6cd4b76700569ea6450d45ad4d3f20927e5b458476e9e4f7639921"
+      },
+      {
+        "path": "gold.json",
+        "bytes": 28369,
+        "sha256": "c45e3d77ec7595ce2e8471999420ff567b155b193e2108f15539ff363e67dd8c"
+      },
+      {
+        "path": "PROTOCOL.md",
+        "bytes": 7184,
+        "sha256": "333d77eda02ac4ff9a3a3c60fff8561cb90962256da5f2e706068043b07af2db"
+      },
+      {
+        "path": "questions.draft.json",
+        "bytes": 4981,
+        "sha256": "30530283833e366020376e038f88de5919c8365844024f46e51535e97bd42a97"
+      },
+      {
+        "path": "questions.json",
+        "bytes": 6271,
+        "sha256": "246c195b1e3e235766208c6cd06459152b05cf1f3c6d9dd9929285719fae08a4"
+      },
+      {
+        "path": "ROUTE_AUDIT.draft.md",
+        "bytes": 17078,
+        "sha256": "86e8d1487b641097e96f213d4bc595a8b8653d468f6acf99ae52ed848a438690"
+      },
+      {
+        "path": "ROUTE_AUDIT.md",
+        "bytes": 18338,
+        "sha256": "f4197e2c90a4c71657df95100721c7751d48ccc5f88ba85c16932d5beb3b5543"
+      },
+      {
+        "path": "scoring_rubric.draft.json",
+        "bytes": 15840,
+        "sha256": "70900a77ea5952d4268f523b671d0f2844ba4ce3b54076748aed480ec5e5b2f3"
+      },
+      {
+        "path": "scoring_rubric.json",
+        "bytes": 16244,
+        "sha256": "6805147c793d1d2ae37435eae90967c3f59b08a10c410d7050afb1be0ca17b78"
+      }
+    ]
+  },
+  "product_git": {
+    "exists": true,
+    "head": "03642c3557d071148fef7626def52ec7bc1310fe",
+    "head_exit": 0,
+    "status_exit": 0,
+    "status_porcelain": "",
+    "clean": true
+  },
+  "product_plugin_dist": {
+    "path": "<WORKSPACE>\\product\\CKRS-c01\\plugin-dist\\ckrs",
+    "exists": true,
+    "file_count": 49,
+    "tree_sha256": "173d9c023b50c124836c4f2f70a05cc1f072b6fa30868b206d5076863873021d",
+    "files": [
+      {
+        "path": "config/ckrs/knowledge/connectors/connector-policy.json",
+        "bytes": 661,
+        "sha256": "141a64f38b3ab771a5da079dc2512d471fd6128d069defa6ef199855e96fbf15"
+      },
+      {
+        "path": "config/ckrs/knowledge/connectors/u1-policy.json",
+        "bytes": 1469,
+        "sha256": "be1524fb7023c24bfa5ec2be55ea4df5586bb460c143e6ee6010acc3f463a23f"
+      },
+      {
+        "path": "config/ckrs/knowledge/parsing/hybrid-config.json",
+        "bytes": 756,
+        "sha256": "5f315cd6aba114b7d7c4d36f4924f61b6bd42e8f9ca10f33497d0abfd347bc1b"
+      },
+      {
+        "path": "config/ckrs/knowledge/parsing/parser-policy.json",
+        "bytes": 999,
+        "sha256": "4aa303ad2c256599a3a6c5ad57eadae408d83ddef0e86d4f3ba081b6a0a535ef"
+      },
+      {
+        "path": "config/ckrs/knowledge/source-policy.json",
+        "bytes": 1168,
+        "sha256": "f4645ec367ebb9685c632accbb16b632874efcee0c382335afb2be6817ceb325"
+      },
+      {
+        "path": "config/ckrs/research/specialists/registry.json",
+        "bytes": 7650,
+        "sha256": "e392c0d0c4b384e7ba5cf51b47d3198705ecff3d4a2dd4420f05d35f830c5b3a"
+      },
+      {
+        "path": "config/ckrs/research/specialists/u1-specialists-policy.json",
+        "bytes": 338,
+        "sha256": "a49ccc0a7e15fb791abc0228cbcf32ca25d1cdbdef4f70f318904b78626121af"
+      },
+      {
+        "path": "config/ckrs/source-config.example.json",
+        "bytes": 652,
+        "sha256": "d9f6e14aca470885a1bb7e41f133bd670483e9b5824e13c48335ff4d823c9d78"
+      },
+      {
+        "path": "dependencies.json",
+        "bytes": 6731,
+        "sha256": "1666065ea0737a4dc6cf6c67eced680d3e776bff00a205f4a237857868dbacfb"
+      },
+      {
+        "path": "plugin.json",
+        "bytes": 993,
+        "sha256": "2b1f598154f9e8aa7b56ec272ece31f99e2e6c6eb0dd148d98f18bac0a5bf25d"
+      },
+      {
+        "path": "README.md",
+        "bytes": 3444,
+        "sha256": "4fccd9139fcc6e4147e3d4a4348b96342538df9d4ac3293551912ddb685a4189"
+      },
+      {
+        "path": "scripts/ckrs.py",
+        "bytes": 1074,
+        "sha256": "51277ace9f5592eee78592351008e6bda476415d1ebb935f27ae454b8d364d4b"
+      },
+      {
+        "path": "scripts/ckrs_runtime/__init__.py",
+        "bytes": 67,
+        "sha256": "437f8d26d206baa2f8fdb46868874f699ba81df310c8a2a49f76bad89e327d3e"
+      },
+      {
+        "path": "scripts/ckrs_runtime/brief.py",
+        "bytes": 5691,
+        "sha256": "3c6270bbdba592da1a3fdcee81b3359ddd61426203d08fb468228124a2fb3cbd"
+      },
+      {
+        "path": "scripts/ckrs_runtime/builtin.py",
+        "bytes": 16753,
+        "sha256": "b23264e1c4239321557293c6c262e57de239595e03f51d7d6b424b546d5e8eef"
+      },
+      {
+        "path": "scripts/ckrs_runtime/cli.py",
+        "bytes": 3077,
+        "sha256": "9c42417e0011b575c1eb3a8d954a71e07ceed11005ee4febfd48761c1e3fecd9"
+      },
+      {
+        "path": "scripts/ckrs_runtime/core.py",
+        "bytes": 20936,
+        "sha256": "b293abef7738d223146fdb0e5b396b18ba036d0628f66a8c7f04b09d288d6610"
+      },
+      {
+        "path": "scripts/ckrs_runtime/extension_api.py",
+        "bytes": 3900,
+        "sha256": "d86898707e6ef5759b621a2170c504070ef1eb24559f3bbe40b9cb8cbcdd347f"
+      },
+      {
+        "path": "scripts/ckrs_runtime/r5_contracts.py",
+        "bytes": 53917,
+        "sha256": "3d6ad048d566c80929c2c5aab611ac4347fd567ebf909b0df85de5babb2e3cbf"
+      },
+      {
+        "path": "scripts/ckrs_verify.py",
+        "bytes": 15396,
+        "sha256": "375d3064dc08e977e2a26ba0270b7ddf06c6c3a6ed68c993a18ed242c888486e"
+      },
+      {
+        "path": "skills/knowledge-search/ckrs_module.py",
+        "bytes": 20730,
+        "sha256": "227ed52bff6a69afde1c1981f835367286bf836c384fedce65f4b405c1c46dea"
+      },
+      {
+        "path": "skills/knowledge-search/references/connectors/ckrs_module.py",
+        "bytes": 26588,
+        "sha256": "0339765a088fec8e48381a073127bcbfe819b4fd34749e7b71e599472fb8c54d"
+      },
+      {
+        "path": "skills/knowledge-search/references/connectors/verify_c04.py",
+        "bytes": 4364,
+        "sha256": "a40a4d5e0c460a28d6f59e6bef7d58e76901fbe4a83f2ad69ec3b526e0ec3d54"
+      },
+      {
+        "path": "skills/knowledge-search/references/parsing/ckrs_module.py",
+        "bytes": 87106,
+        "sha256": "206e65a6bf5b141ff7353bf061d43bacdccf87d4affe3806c161f8324bc07f50"
+      },
+      {
+        "path": "skills/knowledge-search/references/parsing/mature_adapter.py",
+        "bytes": 10978,
+        "sha256": "5dba75b87b5606626a42c3054894ecfe2467a338ffb027e9f3aba781598b03c2"
+      },
+      {
+        "path": "skills/knowledge-search/references/parsing/ocr_windows.ps1",
+        "bytes": 2720,
+        "sha256": "f0bc118547ad5f7a4a83e8ba9011af2a9dc25047f9887b983046432824d56956"
+      },
+      {
+        "path": "skills/knowledge-search/references/parsing/verify_c03.py",
+        "bytes": 6203,
+        "sha256": "8ac4fc0a5e97e464e9023ee34006a20e5bbb7b4a683619120c12549a41cc25ff"
+      },
+      {
+        "path": "skills/knowledge-search/SKILL.md",
+        "bytes": 7346,
+        "sha256": "2367504e5faba96a0d09e396954f99911048c4b0c5cd6f6df6a36c382f7723e6"
+      },
+      {
+        "path": "skills/research/references/evidence/ckrs_module.py",
+        "bytes": 88988,
+        "sha256": "948ff82afae350f7531933787461c918c7f0ea636ca05ff85e75b4981e78b04d"
+      },
+      {
+        "path": "skills/research/references/evidence/verify_c07.py",
+        "bytes": 3835,
+        "sha256": "453687f30d3244f118e7147f1b24458201da499f5c6674d8635f17cc9f2b6642"
+      },
+      {
+        "path": "skills/research/references/knowledge/ckrs_module.py",
+        "bytes": 16930,
+        "sha256": "39a34f601b0571586131a5844d40acbffd4297977c16b719613bb292ceea346a"
+      },
+      {
+        "path": "skills/research/references/knowledge/verify_c09.py",
+        "bytes": 4894,
+        "sha256": "75574466c6045a96290d64fd1b766ca1c2787c20fda37a12fae40d33b7752a8e"
+      },
+      {
+        "path": "skills/research/references/methods/ARIS-LICENSE.txt",
+        "bytes": 1088,
+        "sha256": "f384f5d29b8826cc28c858d7cdcb1f364bd68d4cde9a43af0b35c79196212371"
+      },
+      {
+        "path": "skills/research/references/methods/aris-selected-methods.md",
+        "bytes": 2321,
+        "sha256": "2da173d632a5ae1400a980d2c29426f7d59a009d698d9611f7781d4a8c6ee785"
+      },
+      {
+        "path": "skills/research/references/methods/normative-completeness.md",
+        "bytes": 5659,
+        "sha256": "ab3954038355ebe8dd60fb86c57c99ef51864724e663a2a8ee7f2ec45b9b0339"
+      },
+      {
+        "path": "skills/research/references/orchestration/background_runner.py",
+        "bytes": 11186,
+        "sha256": "9257289c73fa3dcbae48f0d7f7dc03569b8b155f310366182a746bb89ea6ebbe"
+      },
+      {
+        "path": "skills/research/references/orchestration/ckrs_module.py",
+        "bytes": 73421,
+        "sha256": "25ccfa4ba7c27f3cd2a18fa6b1ecc9eee751e07d81a7b440ffdefab679f0d8d0"
+      },
+      {
+        "path": "skills/research/references/orchestration/verify_c05.py",
+        "bytes": 6892,
+        "sha256": "bd879a091bcfc40c1a0f8aadb30163c08013fc64f3998823fdceadaaf58005b5"
+      },
+      {
+        "path": "skills/research/references/orchestration/worker_runner.py",
+        "bytes": 5434,
+        "sha256": "ce8c2d6a07a59d4222eea1b4545584224d97dd5a0719b234aa6473565880e444"
+      },
+      {
+        "path": "skills/research/references/specialists/ckrs_module.py",
+        "bytes": 25674,
+        "sha256": "94c98fd547c8c25b21a27d64b2f68c0accc0dc76fd567ce2ee0477548f034e6c"
+      },
+      {
+        "path": "skills/research/references/specialists/verify_c06.py",
+        "bytes": 7674,
+        "sha256": "7be37472ac24cbcb4c8c77b56b8b88815fddabc7d182eae21945313920596614"
+      },
+      {
+        "path": "skills/research/SKILL.md",
+        "bytes": 15472,
+        "sha256": "79286aa8adee88c099ac97a5ade7091348e82d9229a005381ac21aa985a34359"
+      },
+      {
+        "path": "skills/technical-investigation/references/ckrs_module.py",
+        "bytes": 15611,
+        "sha256": "6e2db357c5f5b00455a802861739bc7bf98979f3f56b8895c7d52b017cdabaf0"
+      },
+      {
+        "path": "skills/technical-investigation/references/verify_c08.py",
+        "bytes": 5504,
+        "sha256": "24cfe9f590b22515093ed31daa986a470e76c33814ef06e71fe9b334abdb4bd1"
+      },
+      {
+        "path": "skills/technical-investigation/SKILL.md",
+        "bytes": 3284,
+        "sha256": "f1fb7dc501e6b944b45b26d35fbc943a32410eaea8282919168470a92dfdd570"
+      },
+      {
+        "path": "tests/fixtures/bootstrap-research/injection.txt",
+        "bytes": 159,
+        "sha256": "30152899485155be74d3d51c4370206b26bbf345c7785747da9b2352e468937e"
+      },
+      {
+        "path": "tests/fixtures/bootstrap-research/note.txt",
+        "bytes": 138,
+        "sha256": "32ec40a4b0ee2af8c5ccca7be721c98835f7235bfce55ca45c43e987cb14b3db"
+      },
+      {
+        "path": "tests/test_c01.py",
+        "bytes": 11603,
+        "sha256": "5d058223c703dcb92c24ebe5c6d150fca7638c09980874057a52b6fd53267ed0"
+      },
+      {
+        "path": "tests/test_r5_contracts.py",
+        "bytes": 44843,
+        "sha256": "b80a5ff91fbdfabf75cb435cbd148cdc57bde83c7c4996ea4d96d2152c7b2aae"
+      }
+    ]
+  },
+  "ckrs_caches": [
+    {
+      "path": "<CODEX_HOME>\\plugins\\cache\\created-by-me-remote\\ckrs\\0.3.0",
+      "exists": true,
+      "file_count": 46,
+      "tree_sha256": "1cbbb77a5c9898a442ce59ace9bffdaac46bd0e4f17345ab53839ffecfd17fcf",
+      "files": [
+        {
+          "path": ".codex-plugin/plugin.json",
+          "bytes": 956,
+          "sha256": "47c0ae807250fd0eca66085cf0e9ba076d059cb66b59350eea5378be0f66d18f"
+        },
+        {
+          "path": "config/ckrs/knowledge/connectors/connector-policy.json",
+          "bytes": 661,
+          "sha256": "141a64f38b3ab771a5da079dc2512d471fd6128d069defa6ef199855e96fbf15"
+        },
+        {
+          "path": "config/ckrs/knowledge/connectors/u1-policy.json",
+          "bytes": 1469,
+          "sha256": "be1524fb7023c24bfa5ec2be55ea4df5586bb460c143e6ee6010acc3f463a23f"
+        },
+        {
+          "path": "config/ckrs/knowledge/parsing/hybrid-config.json",
+          "bytes": 756,
+          "sha256": "5f315cd6aba114b7d7c4d36f4924f61b6bd42e8f9ca10f33497d0abfd347bc1b"
+        },
+        {
+          "path": "config/ckrs/knowledge/parsing/parser-policy.json",
+          "bytes": 999,
+          "sha256": "4aa303ad2c256599a3a6c5ad57eadae408d83ddef0e86d4f3ba081b6a0a535ef"
+        },
+        {
+          "path": "config/ckrs/knowledge/source-policy.json",
+          "bytes": 1168,
+          "sha256": "f4645ec367ebb9685c632accbb16b632874efcee0c382335afb2be6817ceb325"
+        },
+        {
+          "path": "config/ckrs/research/specialists/registry.json",
+          "bytes": 7650,
+          "sha256": "e392c0d0c4b384e7ba5cf51b47d3198705ecff3d4a2dd4420f05d35f830c5b3a"
+        },
+        {
+          "path": "config/ckrs/research/specialists/u1-specialists-policy.json",
+          "bytes": 338,
+          "sha256": "a49ccc0a7e15fb791abc0228cbcf32ca25d1cdbdef4f70f318904b78626121af"
+        },
+        {
+          "path": "config/ckrs/source-config.example.json",
+          "bytes": 652,
+          "sha256": "d9f6e14aca470885a1bb7e41f133bd670483e9b5824e13c48335ff4d823c9d78"
+        },
+        {
+          "path": "dependencies.json",
+          "bytes": 6731,
+          "sha256": "1666065ea0737a4dc6cf6c67eced680d3e776bff00a205f4a237857868dbacfb"
+        },
+        {
+          "path": "plugin.json",
+          "bytes": 993,
+          "sha256": "2b1f598154f9e8aa7b56ec272ece31f99e2e6c6eb0dd148d98f18bac0a5bf25d"
+        },
+        {
+          "path": "README.md",
+          "bytes": 3444,
+          "sha256": "4fccd9139fcc6e4147e3d4a4348b96342538df9d4ac3293551912ddb685a4189"
+        },
+        {
+          "path": "scripts/ckrs.py",
+          "bytes": 1074,
+          "sha256": "51277ace9f5592eee78592351008e6bda476415d1ebb935f27ae454b8d364d4b"
+        },
+        {
+          "path": "scripts/ckrs_runtime/__init__.py",
+          "bytes": 67,
+          "sha256": "437f8d26d206baa2f8fdb46868874f699ba81df310c8a2a49f76bad89e327d3e"
+        },
+        {
+          "path": "scripts/ckrs_runtime/brief.py",
+          "bytes": 5691,
+          "sha256": "3c6270bbdba592da1a3fdcee81b3359ddd61426203d08fb468228124a2fb3cbd"
+        },
+        {
+          "path": "scripts/ckrs_runtime/builtin.py",
+          "bytes": 16753,
+          "sha256": "b23264e1c4239321557293c6c262e57de239595e03f51d7d6b424b546d5e8eef"
+        },
+        {
+          "path": "scripts/ckrs_runtime/cli.py",
+          "bytes": 3077,
+          "sha256": "9c42417e0011b575c1eb3a8d954a71e07ceed11005ee4febfd48761c1e3fecd9"
+        },
+        {
+          "path": "scripts/ckrs_runtime/core.py",
+          "bytes": 20936,
+          "sha256": "b293abef7738d223146fdb0e5b396b18ba036d0628f66a8c7f04b09d288d6610"
+        },
+        {
+          "path": "scripts/ckrs_runtime/extension_api.py",
+          "bytes": 3900,
+          "sha256": "d86898707e6ef5759b621a2170c504070ef1eb24559f3bbe40b9cb8cbcdd347f"
+        },
+        {
+          "path": "scripts/ckrs_runtime/r5_contracts.py",
+          "bytes": 53917,
+          "sha256": "3d6ad048d566c80929c2c5aab611ac4347fd567ebf909b0df85de5babb2e3cbf"
+        },
+        {
+          "path": "scripts/ckrs_verify.py",
+          "bytes": 15396,
+          "sha256": "375d3064dc08e977e2a26ba0270b7ddf06c6c3a6ed68c993a18ed242c888486e"
+        },
+        {
+          "path": "skills/knowledge-search/ckrs_module.py",
+          "bytes": 20730,
+          "sha256": "227ed52bff6a69afde1c1981f835367286bf836c384fedce65f4b405c1c46dea"
+        },
+        {
+          "path": "skills/knowledge-search/references/connectors/ckrs_module.py",
+          "bytes": 26588,
+          "sha256": "0339765a088fec8e48381a073127bcbfe819b4fd34749e7b71e599472fb8c54d"
+        },
+        {
+          "path": "skills/knowledge-search/references/connectors/verify_c04.py",
+          "bytes": 4364,
+          "sha256": "a40a4d5e0c460a28d6f59e6bef7d58e76901fbe4a83f2ad69ec3b526e0ec3d54"
+        },
+        {
+          "path": "skills/knowledge-search/references/parsing/ckrs_module.py",
+          "bytes": 87106,
+          "sha256": "206e65a6bf5b141ff7353bf061d43bacdccf87d4affe3806c161f8324bc07f50"
+        },
+        {
+          "path": "skills/knowledge-search/references/parsing/mature_adapter.py",
+          "bytes": 10978,
+          "sha256": "5dba75b87b5606626a42c3054894ecfe2467a338ffb027e9f3aba781598b03c2"
+        },
+        {
+          "path": "skills/knowledge-search/references/parsing/ocr_windows.ps1",
+          "bytes": 2720,
+          "sha256": "f0bc118547ad5f7a4a83e8ba9011af2a9dc25047f9887b983046432824d56956"
+        },
+        {
+          "path": "skills/knowledge-search/references/parsing/verify_c03.py",
+          "bytes": 6203,
+          "sha256": "8ac4fc0a5e97e464e9023ee34006a20e5bbb7b4a683619120c12549a41cc25ff"
+        },
+        {
+          "path": "skills/knowledge-search/SKILL.md",
+          "bytes": 7346,
+          "sha256": "2367504e5faba96a0d09e396954f99911048c4b0c5cd6f6df6a36c382f7723e6"
+        },
+        {
+          "path": "skills/research/references/evidence/ckrs_module.py",
+          "bytes": 88988,
+          "sha256": "948ff82afae350f7531933787461c918c7f0ea636ca05ff85e75b4981e78b04d"
+        },
+        {
+          "path": "skills/research/references/evidence/verify_c07.py",
+          "bytes": 3835,
+          "sha256": "453687f30d3244f118e7147f1b24458201da499f5c6674d8635f17cc9f2b6642"
+        },
+        {
+          "path": "skills/research/references/knowledge/ckrs_module.py",
+          "bytes": 16930,
+          "sha256": "39a34f601b0571586131a5844d40acbffd4297977c16b719613bb292ceea346a"
+        },
+        {
+          "path": "skills/research/references/knowledge/verify_c09.py",
+          "bytes": 4894,
+          "sha256": "75574466c6045a96290d64fd1b766ca1c2787c20fda37a12fae40d33b7752a8e"
+        },
+        {
+          "path": "skills/research/references/methods/ARIS-LICENSE.txt",
+          "bytes": 1088,
+          "sha256": "f384f5d29b8826cc28c858d7cdcb1f364bd68d4cde9a43af0b35c79196212371"
+        },
+        {
+          "path": "skills/research/references/methods/aris-selected-methods.md",
+          "bytes": 2321,
+          "sha256": "2da173d632a5ae1400a980d2c29426f7d59a009d698d9611f7781d4a8c6ee785"
+        },
+        {
+          "path": "skills/research/references/methods/normative-completeness.md",
+          "bytes": 5659,
+          "sha256": "ab3954038355ebe8dd60fb86c57c99ef51864724e663a2a8ee7f2ec45b9b0339"
+        },
+        {
+          "path": "skills/research/references/orchestration/background_runner.py",
+          "bytes": 11186,
+          "sha256": "9257289c73fa3dcbae48f0d7f7dc03569b8b155f310366182a746bb89ea6ebbe"
+        },
+        {
+          "path": "skills/research/references/orchestration/ckrs_module.py",
+          "bytes": 73421,
+          "sha256": "25ccfa4ba7c27f3cd2a18fa6b1ecc9eee751e07d81a7b440ffdefab679f0d8d0"
+        },
+        {
+          "path": "skills/research/references/orchestration/verify_c05.py",
+          "bytes": 6892,
+          "sha256": "bd879a091bcfc40c1a0f8aadb30163c08013fc64f3998823fdceadaaf58005b5"
+        },
+        {
+          "path": "skills/research/references/orchestration/worker_runner.py",
+          "bytes": 5434,
+          "sha256": "ce8c2d6a07a59d4222eea1b4545584224d97dd5a0719b234aa6473565880e444"
+        },
+        {
+          "path": "skills/research/references/specialists/ckrs_module.py",
+          "bytes": 25674,
+          "sha256": "94c98fd547c8c25b21a27d64b2f68c0accc0dc76fd567ce2ee0477548f034e6c"
+        },
+        {
+          "path": "skills/research/references/specialists/verify_c06.py",
+          "bytes": 7674,
+          "sha256": "7be37472ac24cbcb4c8c77b56b8b88815fddabc7d182eae21945313920596614"
+        },
+        {
+          "path": "skills/research/SKILL.md",
+          "bytes": 15472,
+          "sha256": "79286aa8adee88c099ac97a5ade7091348e82d9229a005381ac21aa985a34359"
+        },
+        {
+          "path": "skills/technical-investigation/references/ckrs_module.py",
+          "bytes": 15611,
+          "sha256": "6e2db357c5f5b00455a802861739bc7bf98979f3f56b8895c7d52b017cdabaf0"
+        },
+        {
+          "path": "skills/technical-investigation/references/verify_c08.py",
+          "bytes": 5504,
+          "sha256": "24cfe9f590b22515093ed31daa986a470e76c33814ef06e71fe9b334abdb4bd1"
+        },
+        {
+          "path": "skills/technical-investigation/SKILL.md",
+          "bytes": 3284,
+          "sha256": "f1fb7dc501e6b944b45b26d35fbc943a32410eaea8282919168470a92dfdd570"
+        }
+      ]
+    },
+    {
+      "path": "<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0",
+      "exists": true,
+      "file_count": 49,
+      "tree_sha256": "bf24a525b45d92b33f376cac20d1a2be8fe06b9d85c901d6a551c5a1ca19a73b",
+      "files": [
+        {
+          "path": "config/ckrs/knowledge/connectors/connector-policy.json",
+          "bytes": 661,
+          "sha256": "141a64f38b3ab771a5da079dc2512d471fd6128d069defa6ef199855e96fbf15"
+        },
+        {
+          "path": "config/ckrs/knowledge/connectors/u1-policy.json",
+          "bytes": 1469,
+          "sha256": "be1524fb7023c24bfa5ec2be55ea4df5586bb460c143e6ee6010acc3f463a23f"
+        },
+        {
+          "path": "config/ckrs/knowledge/parsing/hybrid-config.json",
+          "bytes": 756,
+          "sha256": "5f315cd6aba114b7d7c4d36f4924f61b6bd42e8f9ca10f33497d0abfd347bc1b"
+        },
+        {
+          "path": "config/ckrs/knowledge/parsing/parser-policy.json",
+          "bytes": 999,
+          "sha256": "4aa303ad2c256599a3a6c5ad57eadae408d83ddef0e86d4f3ba081b6a0a535ef"
+        },
+        {
+          "path": "config/ckrs/knowledge/source-policy.json",
+          "bytes": 1168,
+          "sha256": "f4645ec367ebb9685c632accbb16b632874efcee0c382335afb2be6817ceb325"
+        },
+        {
+          "path": "config/ckrs/research/specialists/registry.json",
+          "bytes": 7650,
+          "sha256": "e392c0d0c4b384e7ba5cf51b47d3198705ecff3d4a2dd4420f05d35f830c5b3a"
+        },
+        {
+          "path": "config/ckrs/research/specialists/u1-specialists-policy.json",
+          "bytes": 338,
+          "sha256": "a49ccc0a7e15fb791abc0228cbcf32ca25d1cdbdef4f70f318904b78626121af"
+        },
+        {
+          "path": "config/ckrs/source-config.example.json",
+          "bytes": 652,
+          "sha256": "d9f6e14aca470885a1bb7e41f133bd670483e9b5824e13c48335ff4d823c9d78"
+        },
+        {
+          "path": "dependencies.json",
+          "bytes": 6731,
+          "sha256": "1666065ea0737a4dc6cf6c67eced680d3e776bff00a205f4a237857868dbacfb"
+        },
+        {
+          "path": "plugin.json",
+          "bytes": 998,
+          "sha256": "da2533d2aae2e879dea87ce7b788d91e161c6607b8c4a9f9d8a6e2287cab4f98"
+        },
+        {
+          "path": "README.md",
+          "bytes": 5244,
+          "sha256": "b08cd68a4de9ae640d900d34ca99b1286aac8baa5bc6cd8f22a45740fa819d77"
+        },
+        {
+          "path": "scripts/ckrs.py",
+          "bytes": 1074,
+          "sha256": "51277ace9f5592eee78592351008e6bda476415d1ebb935f27ae454b8d364d4b"
+        },
+        {
+          "path": "scripts/ckrs_runtime/__init__.py",
+          "bytes": 67,
+          "sha256": "437f8d26d206baa2f8fdb46868874f699ba81df310c8a2a49f76bad89e327d3e"
+        },
+        {
+          "path": "scripts/ckrs_runtime/brief.py",
+          "bytes": 5691,
+          "sha256": "3c6270bbdba592da1a3fdcee81b3359ddd61426203d08fb468228124a2fb3cbd"
+        },
+        {
+          "path": "scripts/ckrs_runtime/builtin.py",
+          "bytes": 16753,
+          "sha256": "b23264e1c4239321557293c6c262e57de239595e03f51d7d6b424b546d5e8eef"
+        },
+        {
+          "path": "scripts/ckrs_runtime/cli.py",
+          "bytes": 3077,
+          "sha256": "9c42417e0011b575c1eb3a8d954a71e07ceed11005ee4febfd48761c1e3fecd9"
+        },
+        {
+          "path": "scripts/ckrs_runtime/core.py",
+          "bytes": 20936,
+          "sha256": "b293abef7738d223146fdb0e5b396b18ba036d0628f66a8c7f04b09d288d6610"
+        },
+        {
+          "path": "scripts/ckrs_runtime/extension_api.py",
+          "bytes": 3900,
+          "sha256": "d86898707e6ef5759b621a2170c504070ef1eb24559f3bbe40b9cb8cbcdd347f"
+        },
+        {
+          "path": "scripts/ckrs_runtime/r5_contracts.py",
+          "bytes": 53917,
+          "sha256": "3d6ad048d566c80929c2c5aab611ac4347fd567ebf909b0df85de5babb2e3cbf"
+        },
+        {
+          "path": "scripts/ckrs_verify.py",
+          "bytes": 15396,
+          "sha256": "375d3064dc08e977e2a26ba0270b7ddf06c6c3a6ed68c993a18ed242c888486e"
+        },
+        {
+          "path": "skills/knowledge-search/ckrs_module.py",
+          "bytes": 20730,
+          "sha256": "227ed52bff6a69afde1c1981f835367286bf836c384fedce65f4b405c1c46dea"
+        },
+        {
+          "path": "skills/knowledge-search/references/connectors/ckrs_module.py",
+          "bytes": 26588,
+          "sha256": "0339765a088fec8e48381a073127bcbfe819b4fd34749e7b71e599472fb8c54d"
+        },
+        {
+          "path": "skills/knowledge-search/references/connectors/verify_c04.py",
+          "bytes": 4364,
+          "sha256": "a40a4d5e0c460a28d6f59e6bef7d58e76901fbe4a83f2ad69ec3b526e0ec3d54"
+        },
+        {
+          "path": "skills/knowledge-search/references/parsing/ckrs_module.py",
+          "bytes": 86048,
+          "sha256": "94ba76a689747bc99c89e4d023a281f1dff6790ad7e304f28da0aab225c5c3ce"
+        },
+        {
+          "path": "skills/knowledge-search/references/parsing/mature_adapter.py",
+          "bytes": 10978,
+          "sha256": "5dba75b87b5606626a42c3054894ecfe2467a338ffb027e9f3aba781598b03c2"
+        },
+        {
+          "path": "skills/knowledge-search/references/parsing/ocr_windows.ps1",
+          "bytes": 2720,
+          "sha256": "f0bc118547ad5f7a4a83e8ba9011af2a9dc25047f9887b983046432824d56956"
+        },
+        {
+          "path": "skills/knowledge-search/references/parsing/verify_c03.py",
+          "bytes": 6203,
+          "sha256": "8ac4fc0a5e97e464e9023ee34006a20e5bbb7b4a683619120c12549a41cc25ff"
+        },
+        {
+          "path": "skills/knowledge-search/SKILL.md",
+          "bytes": 6980,
+          "sha256": "b3bcb8cfd1f71c09e65bb8c3fca96cb4a4c4d563f45b4889e6777f48085a5033"
+        },
+        {
+          "path": "skills/research/references/evidence/ckrs_module.py",
+          "bytes": 88988,
+          "sha256": "948ff82afae350f7531933787461c918c7f0ea636ca05ff85e75b4981e78b04d"
+        },
+        {
+          "path": "skills/research/references/evidence/verify_c07.py",
+          "bytes": 3835,
+          "sha256": "453687f30d3244f118e7147f1b24458201da499f5c6674d8635f17cc9f2b6642"
+        },
+        {
+          "path": "skills/research/references/knowledge/ckrs_module.py",
+          "bytes": 16930,
+          "sha256": "39a34f601b0571586131a5844d40acbffd4297977c16b719613bb292ceea346a"
+        },
+        {
+          "path": "skills/research/references/knowledge/verify_c09.py",
+          "bytes": 4894,
+          "sha256": "75574466c6045a96290d64fd1b766ca1c2787c20fda37a12fae40d33b7752a8e"
+        },
+        {
+          "path": "skills/research/references/methods/ARIS-LICENSE.txt",
+          "bytes": 1088,
+          "sha256": "f384f5d29b8826cc28c858d7cdcb1f364bd68d4cde9a43af0b35c79196212371"
+        },
+        {
+          "path": "skills/research/references/methods/aris-selected-methods.md",
+          "bytes": 2321,
+          "sha256": "2da173d632a5ae1400a980d2c29426f7d59a009d698d9611f7781d4a8c6ee785"
+        },
+        {
+          "path": "skills/research/references/methods/normative-completeness.md",
+          "bytes": 2330,
+          "sha256": "6fcefa2fc481978b6e00f7e7acc801466998ddea2d5c1b7203bb9ca1ad80f534"
+        },
+        {
+          "path": "skills/research/references/orchestration/background_runner.py",
+          "bytes": 11186,
+          "sha256": "9257289c73fa3dcbae48f0d7f7dc03569b8b155f310366182a746bb89ea6ebbe"
+        },
+        {
+          "path": "skills/research/references/orchestration/ckrs_module.py",
+          "bytes": 73421,
+          "sha256": "25ccfa4ba7c27f3cd2a18fa6b1ecc9eee751e07d81a7b440ffdefab679f0d8d0"
+        },
+        {
+          "path": "skills/research/references/orchestration/verify_c05.py",
+          "bytes": 6892,
+          "sha256": "bd879a091bcfc40c1a0f8aadb30163c08013fc64f3998823fdceadaaf58005b5"
+        },
+        {
+          "path": "skills/research/references/orchestration/worker_runner.py",
+          "bytes": 5434,
+          "sha256": "ce8c2d6a07a59d4222eea1b4545584224d97dd5a0719b234aa6473565880e444"
+        },
+        {
+          "path": "skills/research/references/specialists/ckrs_module.py",
+          "bytes": 25674,
+          "sha256": "94c98fd547c8c25b21a27d64b2f68c0accc0dc76fd567ce2ee0477548f034e6c"
+        },
+        {
+          "path": "skills/research/references/specialists/verify_c06.py",
+          "bytes": 7674,
+          "sha256": "7be37472ac24cbcb4c8c77b56b8b88815fddabc7d182eae21945313920596614"
+        },
+        {
+          "path": "skills/research/SKILL.md",
+          "bytes": 11238,
+          "sha256": "40ce31361703050607c3db717fab2043fa2f109945dd0150a382d86cdc22644b"
+        },
+        {
+          "path": "skills/technical-investigation/references/ckrs_module.py",
+          "bytes": 15611,
+          "sha256": "6e2db357c5f5b00455a802861739bc7bf98979f3f56b8895c7d52b017cdabaf0"
+        },
+        {
+          "path": "skills/technical-investigation/references/verify_c08.py",
+          "bytes": 5504,
+          "sha256": "24cfe9f590b22515093ed31daa986a470e76c33814ef06e71fe9b334abdb4bd1"
+        },
+        {
+          "path": "skills/technical-investigation/SKILL.md",
+          "bytes": 3284,
+          "sha256": "f1fb7dc501e6b944b45b26d35fbc943a32410eaea8282919168470a92dfdd570"
+        },
+        {
+          "path": "tests/fixtures/bootstrap-research/injection.txt",
+          "bytes": 159,
+          "sha256": "30152899485155be74d3d51c4370206b26bbf345c7785747da9b2352e468937e"
+        },
+        {
+          "path": "tests/fixtures/bootstrap-research/note.txt",
+          "bytes": 138,
+          "sha256": "32ec40a4b0ee2af8c5ccca7be721c98835f7235bfce55ca45c43e987cb14b3db"
+        },
+        {
+          "path": "tests/test_c01.py",
+          "bytes": 11603,
+          "sha256": "5d058223c703dcb92c24ebe5c6d150fca7638c09980874057a52b6fd53267ed0"
+        },
+        {
+          "path": "tests/test_r5_contracts.py",
+          "bytes": 44105,
+          "sha256": "d7519e1d2a101a7e749175fb59b48b37c72cf5c6b2a5f55be85e00c1807b7abb"
+        }
+      ]
+    }
+  ]
+}

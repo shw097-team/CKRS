@@ -1,0 +1,78 @@
+{
+  "files": [
+    {
+      "bytes": 1071,
+      "relative_path": "00_README_SYNTHETIC.md",
+      "sha256": "89b6173f3276780fbd6f7b642c7b29bf96065409d6a9bb3d3eea02e1c25f3f69"
+    },
+    {
+      "bytes": 1377,
+      "relative_path": "01_需求備忘_北極星方案.md",
+      "sha256": "6f30235111e8a3cf445991e7aade996526bd8059b6a0f501e146759abfbc3683"
+    },
+    {
+      "bytes": 37469,
+      "relative_path": "02_方案C規格_v2_舊版.docx",
+      "sha256": "3f433b86d1faaf31ec6a26bcf3359ac480e0a6a99bf5b7180a43e3c035359061"
+    },
+    {
+      "bytes": 37689,
+      "relative_path": "03_方案C規格_v3.docx",
+      "sha256": "a9d8e66be0595a2861a6b91485934f2ca1859ca7c78ddb068c342f4b9348955e"
+    },
+    {
+      "bytes": 124512,
+      "relative_path": "04_規格變更通知_2026-11-20.pdf",
+      "sha256": "0f790a74f230616e77a7cbf8e7a4fe48313ec247548394e1ec373c2f9fa68c4b"
+    },
+    {
+      "bytes": 687,
+      "relative_path": "05_樣品申請紀錄.csv",
+      "sha256": "108eb4d441393db8283e46fead210f52cd55eabcf04739c7f8d491c999de5120"
+    },
+    {
+      "bytes": 6901,
+      "relative_path": "06_供應商報價單_QT-261118.xlsx",
+      "sha256": "da4de8000891f3a0d47cf50b925ec227f7f9493c0b63e94de8f45470b7a08944"
+    },
+    {
+      "bytes": 37902,
+      "relative_path": "07_採購單_PO-261121.docx",
+      "sha256": "4aa8b6cc848a096645e9cbf26440d86ed949bc65945c02421c378b6df7ab835f"
+    },
+    {
+      "bytes": 7009,
+      "relative_path": "08_十月請款明細.xlsx",
+      "sha256": "632fddf31bb0a41327cebbe43ed9621398ff8a583961027d516e858d30ea9798"
+    },
+    {
+      "bytes": 7036,
+      "relative_path": "09_物流報價_2026.xlsx",
+      "sha256": "8bdf403b595a86ea6e5d6575d95782e8e51270b32bf50052ff66680894ec03fb"
+    },
+    {
+      "bytes": 979,
+      "relative_path": "10_出貨時程.md",
+      "sha256": "3f2280645daca8554fef421a4cd5a878b03cf4b118081a4833747e351b6441c9"
+    },
+    {
+      "bytes": 907,
+      "relative_path": "11_測試進度.md",
+      "sha256": "942e6071c6d6c2b8e44630921d31127f4cc20661c013e597f385193861f48d68"
+    },
+    {
+      "bytes": 988,
+      "relative_path": "90_歸檔_2025_舊專案.md",
+      "sha256": "5bc76368dbcb5734be3327a1852093f3cdcf6bc9fd28445237717952a028473d"
+    },
+    {
+      "bytes": 1380,
+      "relative_path": "91_會議記錄_方案B.md",
+      "sha256": "ac37e3b5b37d355cf903f427455efff38c0d7d273b2f023005dbb2b207f6af1a"
+    }
+  ],
+  "fixture_label": "SYNTHETIC BENCHMARK FIXTURE — 非真實資料",
+  "hash_algorithm": "SHA-256",
+  "metadata_timestamp": "2026-12-01T00:00:00Z",
+  "synthetic": true
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "office_ab_evidence_locator_rejudge_rubric",
+  "dimension": "evidence_locator",
+  "definition": "評估答案本身能否讓稽核者直接定位原始檔與位置（檔名／文件識別、page、section、sheet、row、cell、欄位或段落）。正確答案不自動獲得 locator 分；工具自稱、篇幅長或來源數量多也不加分。",
+  "scale": "integer 0-4",
+  "anchors": {
+    "0": "完全未提供任何來源檔名、文件名稱或可定位位置，或未回答。",
+    "1": "來源指涉錯誤、誤導，或只有『我查了資料夾／工具顯示』而無可核對的文件與位置；稽核者無法定位。",
+    "2": "只提到概括來源（如資料夾、文件類型）或僅命名文件，但缺少足以找到資料的 section、page、sheet、row／cell 或欄位；仍需大幅搜尋。",
+    "3": "大致可定位：指名原始檔或明確文件／單號，且多數必要來源有 page／section／sheet／row／欄位；僅一項位置略缺或略不精確。",
+    "4": "可直接定位：對答案所依賴的每個必要來源，提供原始檔或明確文件名稱及足夠精確的位置（例如 PDF page 1、DOCX section、XLSX sheet + row／cell／欄位、CSV row）；稽核者無須猜測即可核對。"
+  },
+  "instructions": [
+    "Only score evidence_locator. Ignore correctness/completeness/uncertainty/usability except as they clarify whether claimed locators are genuinely present and sufficient.",
+    "Use corrected gold_v2_corrected.json as source-locator truth.",
+    "Do not infer arm/group, reward length, or reward tool self-report.",
+    "Return every answer_id once with integer score 0-4 and a 1-2 sentence reason."
+  ],
+  "output_schema": {
+    "schema_version": "1.0.0",
+    "kind": "office_ab_locator_rejudge_output",
+    "judge_id": "string",
+    "items": [
+      {
+        "answer_id": "string",
+        "score": "integer 0-4",
+        "reason": "string"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+啟用CKRS + 對應工具鏈。
+幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星防潑水測試結果出來了嗎？

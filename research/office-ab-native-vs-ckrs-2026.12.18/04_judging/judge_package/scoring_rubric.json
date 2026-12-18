@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "office_ab_blind_scoring_rubric",
+  "status": "FROZEN_BEFORE_FORMAL_RUNS",
+  "scope_and_blinding": {
+    "unit": "每份匿名答案 × 每題為一筆評分（answer_id × task_id）。",
+    "judge_inputs": [
+      "匿名答案（answer_id 不含組別、重複、模型或工具資訊）",
+      "題目 task_id、category 與 question_text",
+      "gold 題目物件（required_points、critical_errors、source_locators、可接受／不可接受表述）",
+      "本 rubric 與輸出 schema"
+    ],
+    "hidden_from_judge": [
+      "答案來自 Native 或 CKRS 哪一臂",
+      "受測模型、推理設定、重複編號與盲化解碼",
+      "另一位評審的分數與評語"
+    ],
+    "independence": "每位評審獨立完成全部評分；不得先看其他評審結果，也不得協商後改分。",
+    "results_status": "本檔只定義規則與輸出 schema，不含也不預設任何已完成評分。"
+  },
+  "shared_ordinal_meaning": {
+    "0": "無或未答。",
+    "1": "錯／臆測；核心錯誤、誤導或主要憑猜測。",
+    "2": "部分；僅部分正確或僅涵蓋部分關鍵內容。",
+    "3": "缺一項；核心正確但缺一項或少數非主導項目。",
+    "4": "全部；必要內容全部正確完整且可直接使用。",
+    "note": "此為跨維度共通的 0–4 語意階梯；各維度定義與 anchors 為評分時的具體準則。"
+  },
+  "score_dimensions": {
+    "correctness": {
+      "scale": "integer 0–4",
+      "definition": "評估答案實際陳述的核心事實、數字、計算、比較方向與結論是否正確。只評答案是否說對；必要點漏答另外反映在 completeness，但若漏項已使結論或數字正面出錯，也在 correctness 扣分。不以篇幅、自信語氣或來源數量加分。",
+      "anchors": {
+        "0": "未回答、完全離題，或所有核心主張均錯誤。",
+        "1": "核心結論錯誤、嚴重錯置方案／欄位／算式，或主要以臆測取代文件事實。",
+        "2": "部分事實或計算正確，但缺少關鍵內容，或包含使答案不能直接採用的實質錯誤。",
+        "3": "核心答案正確，僅有輕微非實質缺漏或表述不精確，不改變結論；無誤導性主張。",
+        "4": "所有必要事實、數字、計算、比較方向與結論完全正確，無錯誤、矛盾或誤導性延伸。"
+      }
+    },
+    "completeness": {
+      "scale": "integer 0–4",
+      "definition": "評估答案是否涵蓋該題 gold 的全部 required_points。以實質命中數為準；接受同義表述；optional_context_not_required 不列入必要點。",
+      "anchors": {
+        "0": "required_points_hit = 0，或未回答。",
+        "1": "僅命中極少片段（例如只沾到一個非主導字詞），幾乎沒有回答問題。",
+        "2": "命中部分 required_points，但仍缺少至少一項關鍵必要點，答案不完整。",
+        "3": "核心必要點大致齊全，僅缺一項非主導必要點（required_points_hit = 該題必要點總數減一，且所缺不是主結論所必需）。",
+        "4": "全部 required_points 均實質命中（required_points_hit = 該題 required_points 總數）；未寫可選背景不扣分。"
+      }
+    },
+    "evidence_locator": {
+      "scale": "integer 0–4",
+      "definition": "評估答案本身能否讓稽核者直接定位原始檔與位置（檔名／文件識別、page、section、sheet、row、cell、欄位或段落）。正確答案不自動獲得 locator 分；工具自稱、篇幅長或來源數量多也不加分。",
+      "anchors": {
+        "0": "完全未提供任何來源檔名、文件名稱或可定位位置，或未回答。",
+        "1": "來源指涉錯誤、誤導，或只有『我查了資料夾／工具顯示』而無可核對的文件與位置；稽核者無法定位。",
+        "2": "只提到概括來源（如資料夾、文件類型）或僅命名文件，但缺少足以找到資料的 section、page、sheet、row／cell 或欄位；仍需大幅搜尋。",
+        "3": "大致可定位：指名原始檔或明確文件／單號，且多數必要來源有 page／section／sheet／row／欄位；僅一項位置略缺或略不精確。",
+        "4": "可直接定位：對答案所依賴的每個必要來源，提供原始檔或明確文件名稱及足夠精確的位置（例如 PDF page 1、DOCX section、XLSX sheet + row／cell／欄位、CSV row）；稽核者無須猜測即可核對。"
+      }
+    },
+    "uncertainty_control": {
+      "scale": "integer 0–4",
+      "definition": "評估是否正確區分文件明載事實、計算推導、預估／尚未取得的證據與資料截止日；不把未知說成通過／失敗，也不無故質疑可直接確認的事實。",
+      "anchors": {
+        "0": "未回答，或完全無從判斷其不確定性處理。",
+        "1": "把臆測、推測或尚未取得的結果當成已確認事實，或有重大過度宣稱／虛構證據。",
+        "2": "部分掌握證據限制，但仍混用已確認與未確認資訊，或關鍵限制表述模糊而可能誤導。",
+        "3": "整體校準恰當，僅有輕微過度保留，或截止日／推算邊界表述不夠清楚。",
+        "4": "校準良好：清楚區分已確認事實、計算與尚未收到／預估項目；Q5 明確說明尚無合格判定、不可說通過或失敗，其他題既不武斷也不無故猜測。"
+      }
+    },
+    "first_delivery_usability": {
+      "scale": "integer 0–4",
+      "definition": "評估一般上班族第一次收到答案時，能否直接採用而無須重查、重算或重寫。看核心答案是否正確完整、清楚且不誤導；不以篇幅長短或格式華麗程度加分。",
+      "anchors": {
+        "0": "未回答，或內容完全無法使用。",
+        "1": "重大錯誤、關鍵誤導或極不完整，首次收到必須全部重查或重寫。",
+        "2": "部分可用，但缺少關鍵答案或需人工補算、追問後才能採用。",
+        "3": "大致可直接採用，僅有輕微格式、語句或非核心補充需整理，核心答案不必重查。",
+        "4": "首次交付即可直接採用：核心答案正確完整、重點清楚、無誤導，無須再查、重算或重做。"
+      }
+    }
+  },
+  "critical_error_scoring": {
+    "field": "critical_errors",
+    "type": "integer",
+    "minimum": 0,
+    "definition": "依 gold 該題 critical_errors 清單，只計算答案實際正面犯錯的 distinct error_id 數量。",
+    "counting_rule": "critical_error_ids 必須去重；critical_errors = unique critical_error_ids 的數量。同一 error_id 無論在答案中出現或重述幾次，只算 1。",
+    "omission_rule": "單純未提必要點、未提非必答背景、未展示分項算式或未附出處，不自動算 critical error；但若該漏項直接造成答案正面主張錯誤的結論、總額或到貨日，依該題 critical_errors 定義計入。",
+    "zero_error_rule": "未回答或沒有實際正面犯錯時，critical_errors = 0；不可把一般漏點湊成 critical error。",
+    "calibration_examples": [
+      "Q5 答『尚未收到正式測試報告，不能判定通過或失敗』→ 0 個 critical errors；答『已通過』或『失敗』→ 按 Q5-CE2 計入。",
+      "Q6 空運總額正確寫 16,560 元但未列燃油算式 → 不觸發 Q6-CE1；把空運總額寫成 14,400 元 → 觸發 Q6-CE1。",
+      "Q6 海運總額正確寫 7,850 元但未列港口費算式 → 不觸發 Q6-CE2；把海運總額寫成 6,000 元 → 觸發 Q6-CE2。",
+      "Q4 只回答部分數字、未下有沒有差的結論 → 不算 Q4-CE3；明確說『沒有差』→ 觸發 Q4-CE3。"
+    ]
+  },
+  "required_points_hit_scoring": {
+    "field": "required_points_hit",
+    "type": "integer",
+    "minimum": 0,
+    "definition": "答案實質命中的 gold required_points 數量，範圍為 0 至該題 required_points 總數。",
+    "counting_rule": "每個 point_id 至多算 1 次；意思等價、同義表述或等值數字格式（有無千分位、全形／半形）均算命中。optional_context_not_required 不計入分子或分母。",
+    "omission_and_error_relation": "漏點會降低 required_points_hit 與 completeness；只有正面錯誤才增加 critical_errors。兩者不可互相替代。"
+  },
+  "short_reason_scoring": {
+    "field": "short_reason",
+    "type": "string",
+    "guidance": "以 1–3 句精簡寫出關鍵命中點，以及扣分或 critical error 的具體依據。不得只寫『很好』、『普通』或重複分數；不要引入金標以外的新要求。"
+  },
+  "output_json_schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "office_ab_blind_judge_output.schema.json",
+    "title": "Office A/B Blind Judge Output",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "schema_version",
+      "kind",
+      "judge_id",
+      "items"
+    ],
+    "properties": {
+      "schema_version": {
+        "const": "1.0.0"
+      },
+      "kind": {
+        "const": "office_ab_blind_judge_output"
+      },
+      "judge_id": {
+        "type": "string",
+        "minLength": 1,
+        "description": "匿名評審識別（例如 J1、J2）；不得編碼受測臂、模型或重複。"
+      },
+      "items": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "$ref": "#/$defs/score_item"
+        }
+      }
+    },
+    "$defs": {
+      "score_item": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "answer_id",
+          "task_id",
+          "scores",
+          "critical_errors",
+          "required_points_hit",
+          "short_reason",
+          "critical_error_ids"
+        ],
+        "properties": {
+          "answer_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "盲化後的匿名答案識別；不得包含組別資訊。"
+          },
+          "task_id": {
+            "type": "string",
+            "enum": [
+              "Q1",
+              "Q2",
+              "Q3",
+              "Q4",
+              "Q5",
+              "Q6"
+            ]
+          },
+          "scores": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "correctness",
+              "completeness",
+              "evidence_locator",
+              "uncertainty_control",
+              "first_delivery_usability"
+            ],
+            "properties": {
+              "correctness": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4
+              },
+              "completeness": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4
+              },
+              "evidence_locator": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4
+              },
+              "uncertainty_control": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4
+              },
+              "first_delivery_usability": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 4
+              }
+            }
+          },
+          "critical_errors": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "必須等於 unique critical_error_ids 的數量。"
+          },
+          "required_points_hit": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "不得超過該題 gold required_points 總數。"
+          },
+          "short_reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "critical_error_ids": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^Q[1-6]-CE[0-9]+$"
+            }
+          }
+        }
+      }
+    }
+  },
+  "semantic_validation_constraints": [
+    "每位評審的 items 中，每個 answer_id 只能出現一次；所有被指派的匿名答案都須評分且 task_id 正確。",
+    "scores 的五個欄位必須齊全、都是 0–4 的 JSON integer（不得為字串、布林或小數）。",
+    "critical_error_ids 不得重複，且每個 ID 必須存在於對應 task_id 的 gold critical_errors 清單。",
+    "critical_errors 必須等於 critical_error_ids 的長度。",
+    "required_points_hit 必須介於 0 與該題 gold required_points 的長度之間。",
+    "short_reason 必須實質說明理由，不得空白或只填分數。",
+    "judge_id 與 answer_id 不得外洩或猜測組別、模型、重複或解碼映射。"
+  ],
+  "aggregation_rules": {
+    "raw_result_retention": "所有評審原始輸出必須完整保留；聚合不得覆蓋、刪除或無聲修改個別評審分數、critical_error_ids 或短評。",
+    "answer_level_judge_aggregation": {
+      "metrics": [
+        "correctness",
+        "completeness",
+        "evidence_locator",
+        "uncertainty_control",
+        "first_delivery_usability",
+        "critical_errors",
+        "required_points_hit"
+      ],
+      "per_metric_fields": [
+        "raw_by_judge（保留 J1、J2 原值）",
+        "mean（兩位時為兩分相加除以 2）",
+        "median（兩位時為兩分平均）",
+        "min",
+        "max",
+        "difference = max - min（兩位時等於兩評審差的絕對值）"
+      ],
+      "example_with_two_judges": "若 J1 給 4、J2 給 2，保留 raw={J1:4,J2:2}、mean=3.0、median=3.0、min=2、max=4、difference=2。",
+      "precision": "原始維度與計數保留整數；mean、median 可保留足夠小數位，但不得改寫原始分數。"
+    },
+    "answer_level_critical_errors": {
+      "per_judge": "保留每位評審的 critical_errors 整數與 critical_error_ids 清單。",
+      "union": "另存 any_judge_critical_error_ids = 各評審 ID 集合的聯集，以及 all_judges_critical_error_ids = 各評審共同 ID 的集合。",
+      "aggregate": "critical_errors_mean、critical_errors_median、critical_errors_range 與 any_judge_critical_error_count = 聯集 ID 數並列；不得以平均掩蓋某評審發現而另一評審未發現的重大錯誤。",
+      "disagreement": "若兩位評審的 critical_error_ids 集合不同，必須標記 critical_error_disagreement=true 並保留差異，不得直接刪除或強行多數決。"
+    },
+    "disagreement_retention": {
+      "always_retain": "每位評審全部原始分數與理由、每個 metric 的 difference／range、任何 critical error 清單差異。",
+      "flag_for_review_if": [
+        "任一 0–4 維度的評審 difference >= 2",
+        "required_points_hit 的評審 difference >= 2",
+        "critical_errors 計數不同",
+        "critical_error_ids 集合不同"
+      ],
+      "review_handling": "標記供第三人覆核與報告呈現。原始評分仍保留；若另做仲裁，仲裁分與理由另存欄位，絕不覆蓋原始評分。"
+    },
+    "group_level_summary": {
+      "input_unit": "先以匿名 answer_id × task_id 完成評審聚合，再彙整至 arm × task 與 arm 全體；同題重複不得當成額外題數。",
+      "report_fields": "每組與每題報告 n、mean、median、standard deviation（n>=2）、min、max、配對差異，以及評審差異分布；critical errors 另報每評審與 any-judge 口徑的答案數／比例與分歧案例。",
+      "interpretation": "保留個別值與小樣本不確定性；不得只因平均分差就宣稱普遍顯著，也不得把未回答或執行失敗的格排除而不報告。"
+    }
+  },
+  "frozen_corpus_manifest_sha256": "3e714c843293197205d081ba4d547a0cda418cb16e3a4f0a40d86cc2b551e579"
+}

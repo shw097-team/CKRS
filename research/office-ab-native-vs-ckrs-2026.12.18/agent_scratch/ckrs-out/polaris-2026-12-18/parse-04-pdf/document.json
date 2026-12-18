@@ -1,0 +1,459 @@
+{
+  "schema_version": 1,
+  "kind": "ParsedDocument",
+  "doc_id": "doc-0f790a74f230616e",
+  "path": "04_規格變更通知_2026-11-20.pdf",
+  "source_sha256": "0f790a74f230616e77a7cbf8e7a4fe48313ec247548394e1ec373c2f9fa68c4b",
+  "bytes": 124512,
+  "media_type": "application/pdf",
+  "derived_only": true,
+  "parse_status": "COMPLETE",
+  "locator_schema": "pdf:page=N[:table=T:row=R:col=C|:ocr-line=N]",
+  "pages": [
+    {
+      "page": 1,
+      "text": "SYNTHETIC BENCHMARK FIXTURE — 非真實資料\n晨星包材股份有限公司\n規格變更通知\n北極星生活用品社｜展示架方案 C 彩盒用紙變更\n發出單位 晨星包材股份有限公司（虛構供應商）\n通知編號 MS-PCN-20261120-C\n發文日期 2026-11-20\n生效日期 2026-11-25\n適用專案 北極星生活用品社 展示架方案 C\n文件狀態 正式規格變更通知\n一、通知事由\n晨星包材股份有限公司受託供應北極星生活用品社展示架方案 C 之彩盒包材。依雙方包材確認結果，特此\n通知彩盒用紙規格變更如下，並自 2026-11-25 起生效。\n變更項目 變更前 變更後\n方案 C 彩盒用紙 350 gsm 白牛皮紙 400 gsm 本色牛皮紙（uncoated kraft）\n適用範圍 方案 C 彩盒 方案 C 彩盒\n生效日 不適用 2026-11-25\n二、效力與取代\n本通知自 2026-11-25 起生效。生效後，方案 C 彩盒用紙變更為 400 gsm 本色牛皮紙（uncoated kraft）\n，並明示取代《方案 C 規格書 v3》條文 4.2 及附件 A 原記載之「350 gsm 白牛皮紙」。自生效日起，方\n案 C 彩盒不得再依 v3 原彩盒用紙條文辦理。\n三、彩盒與外箱之區分\n本通知僅變更彩盒用紙。外箱維持 AB 五層瓦楞，不因本次彩盒變更而調整；彩盒為單件零售包裝，外箱\n為集合運輸包裝，兩者不得混淆。\n四、其他\n除本通知載明之彩盒用紙變更外，方案 C 其餘規格不因本通知調整；未盡事宜依現行有效文件辦理。\n發出單位：晨星包材股份有限公司（虛構）\n聯絡窗口：吳佩澄／包材業務部（虛構）\n發文日期：2026-11-20\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料 第 1 頁",
+      "status": "OK",
+      "locator": "pdf:page=1",
+      "blocks": [],
+      "tables": [
+        {
+          "table": 1,
+          "rows": [
+            [
+              "發出單位",
+              "晨星包材股份有限公司（虛構供應商）"
+            ],
+            [
+              "通知編號",
+              "MS-PCN-20261120-C"
+            ],
+            [
+              "發文日期",
+              "2026-11-20"
+            ],
+            [
+              "生效日期",
+              "2026-11-25"
+            ],
+            [
+              "適用專案",
+              "北極星生活用品社 展示架方案 C"
+            ],
+            [
+              "文件狀態",
+              "正式規格變更通知"
+            ]
+          ],
+          "cells": [
+            {
+              "row": 1,
+              "col": 1,
+              "text": "發出單位",
+              "locator": "pdf:page=1:table=1:row=1:col=1"
+            },
+            {
+              "row": 1,
+              "col": 2,
+              "text": "晨星包材股份有限公司（虛構供應商）",
+              "locator": "pdf:page=1:table=1:row=1:col=2"
+            },
+            {
+              "row": 2,
+              "col": 1,
+              "text": "通知編號",
+              "locator": "pdf:page=1:table=1:row=2:col=1"
+            },
+            {
+              "row": 2,
+              "col": 2,
+              "text": "MS-PCN-20261120-C",
+              "locator": "pdf:page=1:table=1:row=2:col=2"
+            },
+            {
+              "row": 3,
+              "col": 1,
+              "text": "發文日期",
+              "locator": "pdf:page=1:table=1:row=3:col=1"
+            },
+            {
+              "row": 3,
+              "col": 2,
+              "text": "2026-11-20",
+              "locator": "pdf:page=1:table=1:row=3:col=2"
+            },
+            {
+              "row": 4,
+              "col": 1,
+              "text": "生效日期",
+              "locator": "pdf:page=1:table=1:row=4:col=1"
+            },
+            {
+              "row": 4,
+              "col": 2,
+              "text": "2026-11-25",
+              "locator": "pdf:page=1:table=1:row=4:col=2"
+            },
+            {
+              "row": 5,
+              "col": 1,
+              "text": "適用專案",
+              "locator": "pdf:page=1:table=1:row=5:col=1"
+            },
+            {
+              "row": 5,
+              "col": 2,
+              "text": "北極星生活用品社 展示架方案 C",
+              "locator": "pdf:page=1:table=1:row=5:col=2"
+            },
+            {
+              "row": 6,
+              "col": 1,
+              "text": "文件狀態",
+              "locator": "pdf:page=1:table=1:row=6:col=1"
+            },
+            {
+              "row": 6,
+              "col": 2,
+              "text": "正式規格變更通知",
+              "locator": "pdf:page=1:table=1:row=6:col=2"
+            }
+          ],
+          "locator": "pdf:page=1:table=1"
+        },
+        {
+          "table": 2,
+          "rows": [
+            [
+              "變更項目",
+              "變更前",
+              "變更後"
+            ],
+            [
+              "方案 C 彩盒用紙",
+              "350 gsm 白牛皮紙",
+              "400 gsm 本色牛皮紙（uncoated kraft）"
+            ],
+            [
+              "適用範圍",
+              "方案 C 彩盒",
+              "方案 C 彩盒"
+            ],
+            [
+              "生效日",
+              "不適用",
+              "2026-11-25"
+            ]
+          ],
+          "cells": [
+            {
+              "row": 1,
+              "col": 1,
+              "text": "變更項目",
+              "locator": "pdf:page=1:table=2:row=1:col=1"
+            },
+            {
+              "row": 1,
+              "col": 2,
+              "text": "變更前",
+              "locator": "pdf:page=1:table=2:row=1:col=2"
+            },
+            {
+              "row": 1,
+              "col": 3,
+              "text": "變更後",
+              "locator": "pdf:page=1:table=2:row=1:col=3"
+            },
+            {
+              "row": 2,
+              "col": 1,
+              "text": "方案 C 彩盒用紙",
+              "locator": "pdf:page=1:table=2:row=2:col=1"
+            },
+            {
+              "row": 2,
+              "col": 2,
+              "text": "350 gsm 白牛皮紙",
+              "locator": "pdf:page=1:table=2:row=2:col=2"
+            },
+            {
+              "row": 2,
+              "col": 3,
+              "text": "400 gsm 本色牛皮紙（uncoated kraft）",
+              "locator": "pdf:page=1:table=2:row=2:col=3"
+            },
+            {
+              "row": 3,
+              "col": 1,
+              "text": "適用範圍",
+              "locator": "pdf:page=1:table=2:row=3:col=1"
+            },
+            {
+              "row": 3,
+              "col": 2,
+              "text": "方案 C 彩盒",
+              "locator": "pdf:page=1:table=2:row=3:col=2"
+            },
+            {
+              "row": 3,
+              "col": 3,
+              "text": "方案 C 彩盒",
+              "locator": "pdf:page=1:table=2:row=3:col=3"
+            },
+            {
+              "row": 4,
+              "col": 1,
+              "text": "生效日",
+              "locator": "pdf:page=1:table=2:row=4:col=1"
+            },
+            {
+              "row": 4,
+              "col": 2,
+              "text": "不適用",
+              "locator": "pdf:page=1:table=2:row=4:col=2"
+            },
+            {
+              "row": 4,
+              "col": 3,
+              "text": "2026-11-25",
+              "locator": "pdf:page=1:table=2:row=4:col=3"
+            }
+          ],
+          "locator": "pdf:page=1:table=2"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "table": 1,
+      "rows": [
+        [
+          "發出單位",
+          "晨星包材股份有限公司（虛構供應商）"
+        ],
+        [
+          "通知編號",
+          "MS-PCN-20261120-C"
+        ],
+        [
+          "發文日期",
+          "2026-11-20"
+        ],
+        [
+          "生效日期",
+          "2026-11-25"
+        ],
+        [
+          "適用專案",
+          "北極星生活用品社 展示架方案 C"
+        ],
+        [
+          "文件狀態",
+          "正式規格變更通知"
+        ]
+      ],
+      "cells": [
+        {
+          "row": 1,
+          "col": 1,
+          "text": "發出單位",
+          "locator": "pdf:page=1:table=1:row=1:col=1"
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "text": "晨星包材股份有限公司（虛構供應商）",
+          "locator": "pdf:page=1:table=1:row=1:col=2"
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "text": "通知編號",
+          "locator": "pdf:page=1:table=1:row=2:col=1"
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "text": "MS-PCN-20261120-C",
+          "locator": "pdf:page=1:table=1:row=2:col=2"
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "text": "發文日期",
+          "locator": "pdf:page=1:table=1:row=3:col=1"
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "text": "2026-11-20",
+          "locator": "pdf:page=1:table=1:row=3:col=2"
+        },
+        {
+          "row": 4,
+          "col": 1,
+          "text": "生效日期",
+          "locator": "pdf:page=1:table=1:row=4:col=1"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "text": "2026-11-25",
+          "locator": "pdf:page=1:table=1:row=4:col=2"
+        },
+        {
+          "row": 5,
+          "col": 1,
+          "text": "適用專案",
+          "locator": "pdf:page=1:table=1:row=5:col=1"
+        },
+        {
+          "row": 5,
+          "col": 2,
+          "text": "北極星生活用品社 展示架方案 C",
+          "locator": "pdf:page=1:table=1:row=5:col=2"
+        },
+        {
+          "row": 6,
+          "col": 1,
+          "text": "文件狀態",
+          "locator": "pdf:page=1:table=1:row=6:col=1"
+        },
+        {
+          "row": 6,
+          "col": 2,
+          "text": "正式規格變更通知",
+          "locator": "pdf:page=1:table=1:row=6:col=2"
+        }
+      ],
+      "locator": "pdf:page=1:table=1"
+    },
+    {
+      "table": 2,
+      "rows": [
+        [
+          "變更項目",
+          "變更前",
+          "變更後"
+        ],
+        [
+          "方案 C 彩盒用紙",
+          "350 gsm 白牛皮紙",
+          "400 gsm 本色牛皮紙（uncoated kraft）"
+        ],
+        [
+          "適用範圍",
+          "方案 C 彩盒",
+          "方案 C 彩盒"
+        ],
+        [
+          "生效日",
+          "不適用",
+          "2026-11-25"
+        ]
+      ],
+      "cells": [
+        {
+          "row": 1,
+          "col": 1,
+          "text": "變更項目",
+          "locator": "pdf:page=1:table=2:row=1:col=1"
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "text": "變更前",
+          "locator": "pdf:page=1:table=2:row=1:col=2"
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "text": "變更後",
+          "locator": "pdf:page=1:table=2:row=1:col=3"
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "text": "方案 C 彩盒用紙",
+          "locator": "pdf:page=1:table=2:row=2:col=1"
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "text": "350 gsm 白牛皮紙",
+          "locator": "pdf:page=1:table=2:row=2:col=2"
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "text": "400 gsm 本色牛皮紙（uncoated kraft）",
+          "locator": "pdf:page=1:table=2:row=2:col=3"
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "text": "適用範圍",
+          "locator": "pdf:page=1:table=2:row=3:col=1"
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "text": "方案 C 彩盒",
+          "locator": "pdf:page=1:table=2:row=3:col=2"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "text": "方案 C 彩盒",
+          "locator": "pdf:page=1:table=2:row=3:col=3"
+        },
+        {
+          "row": 4,
+          "col": 1,
+          "text": "生效日",
+          "locator": "pdf:page=1:table=2:row=4:col=1"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "text": "不適用",
+          "locator": "pdf:page=1:table=2:row=4:col=2"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "text": "2026-11-25",
+          "locator": "pdf:page=1:table=2:row=4:col=3"
+        }
+      ],
+      "locator": "pdf:page=1:table=2"
+    }
+  ],
+  "blocks": [],
+  "warnings": [],
+  "mature_features": [
+    "pdfplumber_text",
+    "pdfplumber_tables",
+    "pypdfium2_render",
+    "Windows.Media.Ocr"
+  ],
+  "parser": {
+    "name": "ckrs_mature_runtime_adapter",
+    "version": "pdfplumber=0.11.9; pypdfium2=5.14.0; python-docx=1.2.0; openpyxl=3.1.5; python-pptx=1.0.2; Pillow=12.3.0",
+    "libraries": {
+      "pdfplumber": "0.11.9",
+      "pypdfium2": "5.14.0",
+      "python-docx": "1.2.0",
+      "openpyxl": "3.1.5",
+      "python-pptx": "1.0.2",
+      "Pillow": "12.3.0"
+    }
+  },
+  "mature_runtime": {
+    "python": "<USER_HOME>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "stdout_sha256": "36bc46fa265d181410da3b0fa807853eba726e9f195b2c227e449c5337413788",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source_truncated": false
+  }
+}

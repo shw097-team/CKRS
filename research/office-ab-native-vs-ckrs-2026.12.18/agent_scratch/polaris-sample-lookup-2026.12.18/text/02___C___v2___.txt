@@ -1,0 +1,32 @@
+### 02_方案C規格_v2_舊版.docx | doc_id=doc-3f433b86d1faaf31 | sha256=3f433b86d1faaf31ec6a26bcf3359ac480e0a6a99bf5b7180a43e3c035359061 | status=COMPLETE
+[block 0 loc="docx:paragraph=1"] SYNTHETIC BENCHMARK FIXTURE — 非真實資料
+[block 1 loc="docx:paragraph=2"] 北極星生活用品社｜展示架方案 C
+[block 2 loc="docx:paragraph=3"] 規格書 v2（舊版，已失效）
+[block 3 loc="docx:paragraph=5"] 1. 適用狀態
+[block 4 loc="docx:paragraph=6"] 本文件為舊版 v2，僅供版本追溯與歷史歸檔查閱，不得作為採購、生產、包裝或驗收依據。自 2026-10-01 起，本文件全部內容失效，並由《方案 C 規格書 v3》取代。
+[block 5 loc="docx:paragraph=7"] 2. 舊版主要規格（已失效）
+[block 6 loc="docx:paragraph=8"] 本頁所列數值均屬已失效 v2 內容，不得與現行 v3 或後續有效變更通知混用。
+[table 0 loc=docx:table=1]
+  docx:table=1:row=1:col=1 = 舊版文件｜本規格書自 2026-10-01 起失效，並由《方案 C 規格書 v3》取代。
+[table 1 loc=docx:table=2]
+  docx:table=2:row=1:col=1 = 文件名稱
+  docx:table=2:row=1:col=2 = 方案 C 展示架規格書
+  docx:table=2:row=2:col=1 = 版本
+  docx:table=2:row=2:col=2 = v2（舊版，已失效）
+  docx:table=2:row=3:col=1 = 適用專案
+  docx:table=2:row=3:col=2 = 北極星生活用品社
+  docx:table=2:row=4:col=1 = 發行日
+  docx:table=2:row=4:col=2 = 2026-08-15
+  docx:table=2:row=5:col=1 = 失效日
+  docx:table=2:row=5:col=2 = 2026-10-01
+  docx:table=2:row=6:col=1 = 版本關係
+  docx:table=2:row=6:col=2 = 自 2026-10-01 起失效，由《方案 C 規格書 v3》取代
+[table 2 loc=docx:table=3]
+  docx:table=3:row=1:col=1 = 項目
+  docx:table=3:row=1:col=2 = 舊版 v2 內容
+  docx:table=3:row=2:col=1 = 高度
+  docx:table=3:row=2:col=2 = 110 cm
+  docx:table=3:row=3:col=1 = 層板
+  docx:table=3:row=3:col=2 = 2 片
+  docx:table=3:row=4:col=1 = 彩盒用紙
+  docx:table=3:row=4:col=2 = 350 gsm 白牛皮紙

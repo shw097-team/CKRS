@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-18T10:31:17.835676+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "registry": "<WORKSPACE>\\work\\polaris-2026-12-18\\registry.json",
+  "query": "合格",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "polaris-office-docs-2026-12",
+      "family": "knowledge",
+      "owner": "user-session",
+      "scope": "session-authorized local documents folder requested by user",
+      "evidence_ref": "user message 2026-12-18: inspect polaris-office-docs-2026-12 folder",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "合格",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 4,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 14,
+          "column": 60
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 16,
+          "column": 127
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 24,
+          "column": 73
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 26,
+          "column": 88
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 4,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 14,
+          "column": 60
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 16,
+          "column": 127
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 24,
+          "column": 73
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 26,
+          "column": 88
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "owner": "user-session",
+          "scope": "session-authorized local documents folder requested by user",
+          "evidence_ref": "user message 2026-12-18: inspect polaris-office-docs-2026-12 folder",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "合格",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 4,
+          "locators": [
+            {
+              "kind": "directory",
+              "root_id": "polaris-office-docs-2026-12",
+              "family": "knowledge",
+              "path": "11_測試進度.md",
+              "line": 14,
+              "column": 60
+            },
+            {
+              "kind": "directory",
+              "root_id": "polaris-office-docs-2026-12",
+              "family": "knowledge",
+              "path": "11_測試進度.md",
+              "line": 16,
+              "column": 127
+            },
+            {
+              "kind": "directory",
+              "root_id": "polaris-office-docs-2026-12",
+              "family": "knowledge",
+              "path": "11_測試進度.md",
+              "line": 24,
+              "column": 73
+            },
+            {
+              "kind": "directory",
+              "root_id": "polaris-office-docs-2026-12",
+              "family": "knowledge",
+              "path": "11_測試進度.md",
+              "line": 26,
+              "column": 88
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": []
+        }
+      ]
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    }
+  ],
+  "session_attachments": [],
+  "findings": [
+    {
+      "excerpt": "**截至 2026-12-05 尚未收到正式測試報告，尚無合格判定。**",
+      "locator": {
+        "kind": "directory",
+        "root_id": "polaris-office-docs-2026-12",
+        "family": "knowledge",
+        "path": "11_測試進度.md",
+        "line": 14,
+        "column": 60
+      },
+      "origin_key": "knowledge:polaris-office-docs-2026-12"
+    },
+    {
+      "excerpt": "實驗室原預計於 2026-12-05 回報測試結果；截至資料截止時點，正式報告尚未送達，因此目前尚無合格判定。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "polaris-office-docs-2026-12",
+        "family": "knowledge",
+        "path": "11_測試進度.md",
+        "line": 16,
+        "column": 127
+      },
+      "origin_key": "knowledge:polaris-office-docs-2026-12"
+    },
+    {
+      "excerpt": "| 2026-12-05 | 預計回報日 | 尚未收到正式測試報告；尚無合格判定 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "polaris-office-docs-2026-12",
+        "family": "knowledge",
+        "path": "11_測試進度.md",
+        "line": 24,
+        "column": 73
+      },
+      "origin_key": "knowledge:polaris-office-docs-2026-12"
+    },
+    {
+      "excerpt": "後續將於收到正式測試報告後更新本頁；在正式報告到件前，不作合格與否之認定。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "polaris-office-docs-2026-12",
+        "family": "knowledge",
+        "path": "11_測試進度.md",
+        "line": 26,
+        "column": 88
+      },
+      "origin_key": "knowledge:polaris-office-docs-2026-12"
+    }
+  ],
+  "conflicts": [],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact query only; evidence verification and synthesis are C07",
+    "Local web snapshots are fixture sources, not public U1 network fetches"
+  ],
+  "requested_out": "<WORKSPACE>\\work\\polaris-2026-12-18\\ledger-6e1d7753"
+}

@@ -1,0 +1,109 @@
+{
+  "attachments": [
+    {
+      "id": "00_README_SYNTHETIC",
+      "name": "00_README_SYNTHETIC.md",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\00_README_SYNTHETIC.md",
+      "mounted": true,
+      "has_bytes": true
+    },
+    {
+      "id": "01_需求備忘_北極星方案",
+      "name": "01_需求備忘_北極星方案.md",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\01_需求備忘_北極星方案.md",
+      "mounted": true,
+      "has_bytes": true
+    },
+    {
+      "id": "02_方案C規格_v2_舊版",
+      "name": "02_方案C規格_v2_舊版.docx",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\02_方案C規格_v2_舊版.docx",
+      "mounted": true,
+      "has_bytes": true
+    },
+    {
+      "id": "03_方案C規格_v3",
+      "name": "03_方案C規格_v3.docx",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\03_方案C規格_v3.docx",
+      "mounted": true,
+      "has_bytes": true
+    },
+    {
+      "id": "04_規格變更通知_2026-11-20",
+      "name": "04_規格變更通知_2026-11-20.pdf",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\04_規格變更通知_2026-11-20.pdf",
+      "mounted": true,
+      "has_bytes": true
+    },
+    {
+      "id": "05_樣品申請紀錄",
+      "name": "05_樣品申請紀錄.csv",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\05_樣品申請紀錄.csv",
+      "mounted": true,
+      "has_bytes": true
+    },
+    {
+      "id": "06_供應商報價單_QT-261118",
+      "name": "06_供應商報價單_QT-261118.xlsx",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\06_供應商報價單_QT-261118.xlsx",
+      "mounted": true,
+      "has_bytes": true
+    },
+    {
+      "id": "07_採購單_PO-261121",
+      "name": "07_採購單_PO-261121.docx",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\07_採購單_PO-261121.docx",
+      "mounted": true,
+      "has_bytes": true
+    },
+    {
+      "id": "08_十月請款明細",
+      "name": "08_十月請款明細.xlsx",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\08_十月請款明細.xlsx",
+      "mounted": true,
+      "has_bytes": true
+    },
+    {
+      "id": "09_物流報價_2026",
+      "name": "09_物流報價_2026.xlsx",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\09_物流報價_2026.xlsx",
+      "mounted": true,
+      "has_bytes": true
+    },
+    {
+      "id": "10_出貨時程",
+      "name": "10_出貨時程.md",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\10_出貨時程.md",
+      "mounted": true,
+      "has_bytes": true
+    },
+    {
+      "id": "11_測試進度",
+      "name": "11_測試進度.md",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\11_測試進度.md",
+      "mounted": true,
+      "has_bytes": true
+    },
+    {
+      "id": "90_歸檔_2025_舊專案",
+      "name": "90_歸檔_2025_舊專案.md",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\90_歸檔_2025_舊專案.md",
+      "mounted": true,
+      "has_bytes": true
+    },
+    {
+      "id": "91_會議記錄_方案B",
+      "name": "91_會議記錄_方案B.md",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\91_會議記錄_方案B.md",
+      "mounted": true,
+      "has_bytes": true
+    },
+    {
+      "id": "CORPUS_MANIFEST",
+      "name": "CORPUS_MANIFEST.json",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\CORPUS_MANIFEST.json",
+      "mounted": true,
+      "has_bytes": true
+    }
+  ]
+}

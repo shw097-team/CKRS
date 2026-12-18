@@ -1,0 +1,421 @@
+{
+  "ok": true,
+  "document": {
+    "schema_version": 1,
+    "kind": "ParsedDocument",
+    "doc_id": "doc-4aa8b6cc848a0966",
+    "path": "07_採購單_PO-261121.docx",
+    "source_sha256": "4aa8b6cc848a096645e9cbf26440d86ed949bc65945c02421c378b6df7ab835f",
+    "bytes": 37902,
+    "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "derived_only": true,
+    "parse_status": "COMPLETE",
+    "locator_schema": "docx:paragraph=N | docx:table=T:row=R:col=C",
+    "pages": [],
+    "tables": [
+      {
+        "table": 1,
+        "rows": [
+          [
+            "採購單號",
+            "PO-261121"
+          ],
+          [
+            "採購單日期",
+            "2026-11-21"
+          ],
+          [
+            "採購方",
+            "北極星生活用品社（虛構）"
+          ],
+          [
+            "供應方",
+            "森丘展示製作股份有限公司（虛構）"
+          ],
+          [
+            "參考報價單",
+            "QT-261118（報價日 2026-11-18）"
+          ],
+          [
+            "計價幣別",
+            "新台幣（TWD）"
+          ]
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "text": "採購單號",
+            "locator": "docx:table=1:row=1:col=1"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "text": "PO-261121",
+            "locator": "docx:table=1:row=1:col=2"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "text": "採購單日期",
+            "locator": "docx:table=1:row=2:col=1"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "text": "2026-11-21",
+            "locator": "docx:table=1:row=2:col=2"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "text": "採購方",
+            "locator": "docx:table=1:row=3:col=1"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "text": "北極星生活用品社（虛構）",
+            "locator": "docx:table=1:row=3:col=2"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "text": "供應方",
+            "locator": "docx:table=1:row=4:col=1"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "text": "森丘展示製作股份有限公司（虛構）",
+            "locator": "docx:table=1:row=4:col=2"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "text": "參考報價單",
+            "locator": "docx:table=1:row=5:col=1"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "text": "QT-261118（報價日 2026-11-18）",
+            "locator": "docx:table=1:row=5:col=2"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "text": "計價幣別",
+            "locator": "docx:table=1:row=6:col=1"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "text": "新台幣（TWD）",
+            "locator": "docx:table=1:row=6:col=2"
+          }
+        ],
+        "locator": "docx:table=1"
+      },
+      {
+        "table": 2,
+        "rows": [
+          [
+            "項次",
+            "品名",
+            "規格／說明",
+            "數量",
+            "單位",
+            "單價（新台幣）",
+            "金額（新台幣）"
+          ],
+          [
+            "1",
+            "方案 C 展示架",
+            "依現行方案 C 規格書及有效包裝變更通知供應",
+            "2,000",
+            "件",
+            "1,250",
+            "2,500,000"
+          ]
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "text": "項次",
+            "locator": "docx:table=2:row=1:col=1"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "text": "品名",
+            "locator": "docx:table=2:row=1:col=2"
+          },
+          {
+            "row": 1,
+            "col": 3,
+            "text": "規格／說明",
+            "locator": "docx:table=2:row=1:col=3"
+          },
+          {
+            "row": 1,
+            "col": 4,
+            "text": "數量",
+            "locator": "docx:table=2:row=1:col=4"
+          },
+          {
+            "row": 1,
+            "col": 5,
+            "text": "單位",
+            "locator": "docx:table=2:row=1:col=5"
+          },
+          {
+            "row": 1,
+            "col": 6,
+            "text": "單價（新台幣）",
+            "locator": "docx:table=2:row=1:col=6"
+          },
+          {
+            "row": 1,
+            "col": 7,
+            "text": "金額（新台幣）",
+            "locator": "docx:table=2:row=1:col=7"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "text": "1",
+            "locator": "docx:table=2:row=2:col=1"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "text": "方案 C 展示架",
+            "locator": "docx:table=2:row=2:col=2"
+          },
+          {
+            "row": 2,
+            "col": 3,
+            "text": "依現行方案 C 規格書及有效包裝變更通知供應",
+            "locator": "docx:table=2:row=2:col=3"
+          },
+          {
+            "row": 2,
+            "col": 4,
+            "text": "2,000",
+            "locator": "docx:table=2:row=2:col=4"
+          },
+          {
+            "row": 2,
+            "col": 5,
+            "text": "件",
+            "locator": "docx:table=2:row=2:col=5"
+          },
+          {
+            "row": 2,
+            "col": 6,
+            "text": "1,250",
+            "locator": "docx:table=2:row=2:col=6"
+          },
+          {
+            "row": 2,
+            "col": 7,
+            "text": "2,500,000",
+            "locator": "docx:table=2:row=2:col=7"
+          }
+        ],
+        "locator": "docx:table=2"
+      },
+      {
+        "table": 3,
+        "rows": [
+          [
+            "簽約後付 30% 訂金，驗收後付 70% 尾款"
+          ]
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "text": "簽約後付 30% 訂金，驗收後付 70% 尾款",
+            "locator": "docx:table=3:row=1:col=1"
+          }
+        ],
+        "locator": "docx:table=3"
+      },
+      {
+        "table": 4,
+        "rows": [
+          [
+            "採購方經辦",
+            "林書宜（虛構）"
+          ],
+          [
+            "採購方簽署日",
+            "2026-11-21"
+          ],
+          [
+            "供應方經辦",
+            "許哲維（虛構）"
+          ],
+          [
+            "供應方簽署日",
+            "＿＿＿＿＿＿"
+          ]
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "text": "採購方經辦",
+            "locator": "docx:table=4:row=1:col=1"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "text": "林書宜（虛構）",
+            "locator": "docx:table=4:row=1:col=2"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "text": "採購方簽署日",
+            "locator": "docx:table=4:row=2:col=1"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "text": "2026-11-21",
+            "locator": "docx:table=4:row=2:col=2"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "text": "供應方經辦",
+            "locator": "docx:table=4:row=3:col=1"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "text": "許哲維（虛構）",
+            "locator": "docx:table=4:row=3:col=2"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "text": "供應方簽署日",
+            "locator": "docx:table=4:row=4:col=1"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "text": "＿＿＿＿＿＿",
+            "locator": "docx:table=4:row=4:col=2"
+          }
+        ],
+        "locator": "docx:table=4"
+      }
+    ],
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "paragraph": 1,
+        "text": "SYNTHETIC BENCHMARK FIXTURE — 非真實資料",
+        "locator": "docx:paragraph=1"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 2,
+        "text": "北極星生活用品社",
+        "locator": "docx:paragraph=2"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 3,
+        "text": "採購單",
+        "locator": "docx:paragraph=3"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 4,
+        "text": "一、採購明細",
+        "locator": "docx:paragraph=4"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 5,
+        "text": "採購總額：新台幣 2,500,000 元（貳佰伍拾萬元整）。",
+        "locator": "docx:paragraph=5"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 6,
+        "text": "二、付款條件",
+        "locator": "docx:paragraph=6"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 8,
+        "text": "訂金為採購總額之 30%（新台幣 750,000 元），於簽約後支付；尾款為採購總額之 70%（新台幣 1,750,000 元），於驗收後支付。",
+        "locator": "docx:paragraph=8"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 9,
+        "text": "三、交貨與運輸",
+        "locator": "docx:paragraph=9"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 10,
+        "text": "本案目前選用空運。",
+        "locator": "docx:paragraph=10"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 11,
+        "text": "貨物可出運日、通路補貨上架日及預估到貨安排，依現行出貨時程與物流報價文件辦理；承運商、實際費用及到貨確認由物流安排另行作業。",
+        "locator": "docx:paragraph=11"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 12,
+        "text": "四、驗收與其他",
+        "locator": "docx:paragraph=12"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 13,
+        "text": "供應方應依現行有效規格、包裝通知及經確認樣品交付；驗收作業依採購方核定程序辦理。本採購單未載明事項，依雙方確認之一般採購條款辦理。",
+        "locator": "docx:paragraph=13"
+      }
+    ],
+    "warnings": [],
+    "mature_features": [
+      "python-docx_paragraphs",
+      "python-docx_tables"
+    ],
+    "parser": {
+      "name": "ckrs_mature_runtime_adapter",
+      "version": "pdfplumber=0.11.9; pypdfium2=5.14.0; python-docx=1.2.0; openpyxl=3.1.5; python-pptx=1.0.2; Pillow=12.3.0",
+      "libraries": {
+        "pdfplumber": "0.11.9",
+        "pypdfium2": "5.14.0",
+        "python-docx": "1.2.0",
+        "openpyxl": "3.1.5",
+        "python-pptx": "1.0.2",
+        "Pillow": "12.3.0"
+      }
+    },
+    "mature_runtime": {
+      "python": "<USER_HOME>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "stdout_sha256": "36bc46fa265d181410da3b0fa807853eba726e9f195b2c227e449c5337413788",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_truncated": false
+    }
+  },
+  "artifacts": [
+    "<WORKSPACE>\\work\\polaris-office-docs-2026-12-r1\\parsed\\07_採購單_PO-261121\\document.json"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-18T10:34:47.037192+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "query": "包材",
+  "roots": [
+    {
+      "root_id": "polaris_docs",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "user-authorized folder for question: 北極星包裝彩盒第三版要用什麼紙",
+      "evidence_ref": "user-request-2026-12-18 polaris-office-docs-2026-12",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "包材",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 1,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "polaris_docs",
+          "family": "knowledge",
+          "path": "00_README_SYNTHETIC.md",
+          "line": 15,
+          "column": 82
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ]
+}

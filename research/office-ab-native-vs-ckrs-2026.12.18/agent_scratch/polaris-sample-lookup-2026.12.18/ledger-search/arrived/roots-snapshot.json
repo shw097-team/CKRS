@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-18T10:19:17.423736+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "query": "寄達",
+  "roots": [
+    {
+      "root_id": "polaris-docs",
+      "family": "knowledge",
+      "owner": "Owner (explicit user authorization 2026-12-18)",
+      "scope": "polaris-office-docs-2026-12 (read-only lookup)",
+      "evidence_ref": "User request 2026-12-18: inspect polaris-office-docs-2026-12",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "寄達",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 6,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "05_樣品申請紀錄.csv",
+          "line": 2,
+          "column": 55
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "05_樣品申請紀錄.csv",
+          "line": 3,
+          "column": 110
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "05_樣品申請紀錄.csv",
+          "line": 4,
+          "column": 110
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "05_樣品申請紀錄.csv",
+          "line": 5,
+          "column": 104
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "05_樣品申請紀錄.csv",
+          "line": 6,
+          "column": 104
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "05_樣品申請紀錄.csv",
+          "line": 7,
+          "column": 77
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ]
+}

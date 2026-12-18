@@ -1,0 +1,694 @@
+{
+  "schema_version": 1,
+  "kind": "ParsedDocument",
+  "doc_id": "doc-8bdf403b595a86ea",
+  "path": "09_物流報價_2026.xlsx",
+  "source_sha256": "8bdf403b595a86ea6e5d6575d95782e8e51270b32bf50052ff66680894ec03fb",
+  "bytes": 7036,
+  "media_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "derived_only": true,
+  "parse_status": "COMPLETE",
+  "locator_schema": "xlsx:sheet=NAME!A1",
+  "pages": [],
+  "tables": [
+    {
+      "sheet": "物流報價",
+      "locator": "xlsx:sheet=物流報價",
+      "rows": 13,
+      "cols": 8,
+      "cells": [
+        {
+          "sheet": "物流報價",
+          "ref": "A1",
+          "row": 1,
+          "col": 1,
+          "text": "SYNTHETIC BENCHMARK FIXTURE — 非真實資料",
+          "locator": "xlsx:sheet=物流報價!A1"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "A2",
+          "row": 2,
+          "col": 1,
+          "text": "2026 年物流報價",
+          "locator": "xlsx:sheet=物流報價!A2"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "A3",
+          "row": 3,
+          "col": 1,
+          "text": "適用專案：北極星生活用品社 展示架方案 C",
+          "locator": "xlsx:sheet=物流報價!A3"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "D3",
+          "row": 3,
+          "col": 4,
+          "text": "報價年度：2026 年",
+          "locator": "xlsx:sheet=物流報價!D3"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "G3",
+          "row": 3,
+          "col": 7,
+          "text": "幣別：新台幣（TWD）",
+          "locator": "xlsx:sheet=物流報價!G3"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "A4",
+          "row": 4,
+          "col": 1,
+          "text": "總重量（kg）",
+          "locator": "xlsx:sheet=物流報價!A4"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "C4",
+          "row": 4,
+          "col": 3,
+          "text": "600",
+          "locator": "xlsx:sheet=物流報價!C4"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "D4",
+          "row": 4,
+          "col": 4,
+          "text": "計費重量（kg）",
+          "locator": "xlsx:sheet=物流報價!D4"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "F4",
+          "row": 4,
+          "col": 6,
+          "text": "600",
+          "locator": "xlsx:sheet=物流報價!F4"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "G4",
+          "row": 4,
+          "col": 7,
+          "text": "計費重量依單一方案全程計收",
+          "locator": "xlsx:sheet=物流報價!G4"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "A6",
+          "row": 6,
+          "col": 1,
+          "text": "運輸方式",
+          "locator": "xlsx:sheet=物流報價!A6"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "B6",
+          "row": 6,
+          "col": 2,
+          "text": "計費重量（kg）",
+          "locator": "xlsx:sheet=物流報價!B6"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "C6",
+          "row": 6,
+          "col": 3,
+          "text": "計費單價（新台幣/kg）",
+          "locator": "xlsx:sheet=物流報價!C6"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "D6",
+          "row": 6,
+          "col": 4,
+          "text": "最低收費（新台幣）",
+          "locator": "xlsx:sheet=物流報價!D6"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "E6",
+          "row": 6,
+          "col": 5,
+          "text": "燃油附加費率",
+          "locator": "xlsx:sheet=物流報價!E6"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "F6",
+          "row": 6,
+          "col": 6,
+          "text": "港口費用（新台幣）",
+          "locator": "xlsx:sheet=物流報價!F6"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "G6",
+          "row": 6,
+          "col": 7,
+          "text": "door-to-door 運輸日數",
+          "locator": "xlsx:sheet=物流報價!G6"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "H6",
+          "row": 6,
+          "col": 8,
+          "text": "計價規則",
+          "locator": "xlsx:sheet=物流報價!H6"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "A7",
+          "row": 7,
+          "col": 1,
+          "text": "空運",
+          "locator": "xlsx:sheet=物流報價!A7"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "B7",
+          "row": 7,
+          "col": 2,
+          "text": "600",
+          "locator": "xlsx:sheet=物流報價!B7"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "C7",
+          "row": 7,
+          "col": 3,
+          "text": "24",
+          "locator": "xlsx:sheet=物流報價!C7"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "D7",
+          "row": 7,
+          "col": 4,
+          "text": "無",
+          "locator": "xlsx:sheet=物流報價!D7"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "E7",
+          "row": 7,
+          "col": 5,
+          "text": "15%",
+          "locator": "xlsx:sheet=物流報價!E7"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "F7",
+          "row": 7,
+          "col": 6,
+          "text": "不適用",
+          "locator": "xlsx:sheet=物流報價!F7"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "G7",
+          "row": 7,
+          "col": 7,
+          "text": "6",
+          "locator": "xlsx:sheet=物流報價!G7"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "H7",
+          "row": 7,
+          "col": 8,
+          "text": "基本運費＝計費重量 × 24 元/kg；燃油附加費＝基本運費 × 15%；無最低收費、無港口費用。",
+          "locator": "xlsx:sheet=物流報價!H7"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "A8",
+          "row": 8,
+          "col": 1,
+          "text": "海運",
+          "locator": "xlsx:sheet=物流報價!A8"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "B8",
+          "row": 8,
+          "col": 2,
+          "text": "600",
+          "locator": "xlsx:sheet=物流報價!B8"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "C8",
+          "row": 8,
+          "col": 3,
+          "text": "9",
+          "locator": "xlsx:sheet=物流報價!C8"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "D8",
+          "row": 8,
+          "col": 4,
+          "text": "6000",
+          "locator": "xlsx:sheet=物流報價!D8"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "E8",
+          "row": 8,
+          "col": 5,
+          "text": "0%（不另計）",
+          "locator": "xlsx:sheet=物流報價!E8"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "F8",
+          "row": 8,
+          "col": 6,
+          "text": "1850",
+          "locator": "xlsx:sheet=物流報價!F8"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "G8",
+          "row": 8,
+          "col": 7,
+          "text": "25",
+          "locator": "xlsx:sheet=物流報價!G8"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "H8",
+          "row": 8,
+          "col": 8,
+          "text": "基本運費＝計費重量 × 9 元/kg；未達最低收費新台幣 6,000 元者以 6,000 元計；另加港口費用新台幣 1,850 元；不另計燃油附加費。",
+          "locator": "xlsx:sheet=物流報價!H8"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "A10",
+          "row": 10,
+          "col": 1,
+          "text": "計價通則：表列費率、最低收費與港口費用均以新台幣計價；計費重量為 600 kg。",
+          "locator": "xlsx:sheet=物流報價!A10"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "A11",
+          "row": 11,
+          "col": 1,
+          "text": "空運：費率 24 元/kg，燃油附加費按基本運費之 15% 另計，無最低收費，港口費用不適用，door-to-door 6 日。",
+          "locator": "xlsx:sheet=物流報價!A11"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "A12",
+          "row": 12,
+          "col": 1,
+          "text": "海運：費率 9 元/kg，最低收費門檻新台幣 6,000 元（未達門檻以 6,000 元計），另加港口費用新台幣 1,850 元，不另計燃油附加費，door-to-door 25 日。",
+          "locator": "xlsx:sheet=物流報價!A12"
+        },
+        {
+          "sheet": "物流報價",
+          "ref": "A13",
+          "row": 13,
+          "col": 1,
+          "text": "本報價表僅適用本頁所列方案；其他專案或方案之費率不適用。",
+          "locator": "xlsx:sheet=物流報價!A13"
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "A1",
+      "row": 1,
+      "col": 1,
+      "text": "SYNTHETIC BENCHMARK FIXTURE — 非真實資料",
+      "locator": "xlsx:sheet=物流報價!A1"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "A2",
+      "row": 2,
+      "col": 1,
+      "text": "2026 年物流報價",
+      "locator": "xlsx:sheet=物流報價!A2"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "A3",
+      "row": 3,
+      "col": 1,
+      "text": "適用專案：北極星生活用品社 展示架方案 C",
+      "locator": "xlsx:sheet=物流報價!A3"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "D3",
+      "row": 3,
+      "col": 4,
+      "text": "報價年度：2026 年",
+      "locator": "xlsx:sheet=物流報價!D3"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "G3",
+      "row": 3,
+      "col": 7,
+      "text": "幣別：新台幣（TWD）",
+      "locator": "xlsx:sheet=物流報價!G3"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "A4",
+      "row": 4,
+      "col": 1,
+      "text": "總重量（kg）",
+      "locator": "xlsx:sheet=物流報價!A4"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "C4",
+      "row": 4,
+      "col": 3,
+      "text": "600",
+      "locator": "xlsx:sheet=物流報價!C4"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "D4",
+      "row": 4,
+      "col": 4,
+      "text": "計費重量（kg）",
+      "locator": "xlsx:sheet=物流報價!D4"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "F4",
+      "row": 4,
+      "col": 6,
+      "text": "600",
+      "locator": "xlsx:sheet=物流報價!F4"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "G4",
+      "row": 4,
+      "col": 7,
+      "text": "計費重量依單一方案全程計收",
+      "locator": "xlsx:sheet=物流報價!G4"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "A6",
+      "row": 6,
+      "col": 1,
+      "text": "運輸方式",
+      "locator": "xlsx:sheet=物流報價!A6"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "B6",
+      "row": 6,
+      "col": 2,
+      "text": "計費重量（kg）",
+      "locator": "xlsx:sheet=物流報價!B6"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "C6",
+      "row": 6,
+      "col": 3,
+      "text": "計費單價（新台幣/kg）",
+      "locator": "xlsx:sheet=物流報價!C6"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "D6",
+      "row": 6,
+      "col": 4,
+      "text": "最低收費（新台幣）",
+      "locator": "xlsx:sheet=物流報價!D6"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "E6",
+      "row": 6,
+      "col": 5,
+      "text": "燃油附加費率",
+      "locator": "xlsx:sheet=物流報價!E6"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "F6",
+      "row": 6,
+      "col": 6,
+      "text": "港口費用（新台幣）",
+      "locator": "xlsx:sheet=物流報價!F6"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "G6",
+      "row": 6,
+      "col": 7,
+      "text": "door-to-door 運輸日數",
+      "locator": "xlsx:sheet=物流報價!G6"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "H6",
+      "row": 6,
+      "col": 8,
+      "text": "計價規則",
+      "locator": "xlsx:sheet=物流報價!H6"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "A7",
+      "row": 7,
+      "col": 1,
+      "text": "空運",
+      "locator": "xlsx:sheet=物流報價!A7"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "B7",
+      "row": 7,
+      "col": 2,
+      "text": "600",
+      "locator": "xlsx:sheet=物流報價!B7"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "C7",
+      "row": 7,
+      "col": 3,
+      "text": "24",
+      "locator": "xlsx:sheet=物流報價!C7"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "D7",
+      "row": 7,
+      "col": 4,
+      "text": "無",
+      "locator": "xlsx:sheet=物流報價!D7"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "E7",
+      "row": 7,
+      "col": 5,
+      "text": "15%",
+      "locator": "xlsx:sheet=物流報價!E7"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "F7",
+      "row": 7,
+      "col": 6,
+      "text": "不適用",
+      "locator": "xlsx:sheet=物流報價!F7"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "G7",
+      "row": 7,
+      "col": 7,
+      "text": "6",
+      "locator": "xlsx:sheet=物流報價!G7"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "H7",
+      "row": 7,
+      "col": 8,
+      "text": "基本運費＝計費重量 × 24 元/kg；燃油附加費＝基本運費 × 15%；無最低收費、無港口費用。",
+      "locator": "xlsx:sheet=物流報價!H7"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "A8",
+      "row": 8,
+      "col": 1,
+      "text": "海運",
+      "locator": "xlsx:sheet=物流報價!A8"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "B8",
+      "row": 8,
+      "col": 2,
+      "text": "600",
+      "locator": "xlsx:sheet=物流報價!B8"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "C8",
+      "row": 8,
+      "col": 3,
+      "text": "9",
+      "locator": "xlsx:sheet=物流報價!C8"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "D8",
+      "row": 8,
+      "col": 4,
+      "text": "6000",
+      "locator": "xlsx:sheet=物流報價!D8"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "E8",
+      "row": 8,
+      "col": 5,
+      "text": "0%（不另計）",
+      "locator": "xlsx:sheet=物流報價!E8"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "F8",
+      "row": 8,
+      "col": 6,
+      "text": "1850",
+      "locator": "xlsx:sheet=物流報價!F8"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "G8",
+      "row": 8,
+      "col": 7,
+      "text": "25",
+      "locator": "xlsx:sheet=物流報價!G8"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "H8",
+      "row": 8,
+      "col": 8,
+      "text": "基本運費＝計費重量 × 9 元/kg；未達最低收費新台幣 6,000 元者以 6,000 元計；另加港口費用新台幣 1,850 元；不另計燃油附加費。",
+      "locator": "xlsx:sheet=物流報價!H8"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "A10",
+      "row": 10,
+      "col": 1,
+      "text": "計價通則：表列費率、最低收費與港口費用均以新台幣計價；計費重量為 600 kg。",
+      "locator": "xlsx:sheet=物流報價!A10"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "A11",
+      "row": 11,
+      "col": 1,
+      "text": "空運：費率 24 元/kg，燃油附加費按基本運費之 15% 另計，無最低收費，港口費用不適用，door-to-door 6 日。",
+      "locator": "xlsx:sheet=物流報價!A11"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "A12",
+      "row": 12,
+      "col": 1,
+      "text": "海運：費率 9 元/kg，最低收費門檻新台幣 6,000 元（未達門檻以 6,000 元計），另加港口費用新台幣 1,850 元，不另計燃油附加費，door-to-door 25 日。",
+      "locator": "xlsx:sheet=物流報價!A12"
+    },
+    {
+      "kind": "cell",
+      "sheet": "物流報價",
+      "ref": "A13",
+      "row": 13,
+      "col": 1,
+      "text": "本報價表僅適用本頁所列方案；其他專案或方案之費率不適用。",
+      "locator": "xlsx:sheet=物流報價!A13"
+    }
+  ],
+  "warnings": [],
+  "mature_features": [
+    "openpyxl_workbook",
+    "openpyxl_cells"
+  ],
+  "parser": {
+    "name": "ckrs_mature_runtime_adapter",
+    "version": "pdfplumber=0.11.9; pypdfium2=5.14.0; python-docx=1.2.0; openpyxl=3.1.5; python-pptx=1.0.2; Pillow=12.3.0",
+    "libraries": {
+      "pdfplumber": "0.11.9",
+      "pypdfium2": "5.14.0",
+      "python-docx": "1.2.0",
+      "openpyxl": "3.1.5",
+      "python-pptx": "1.0.2",
+      "Pillow": "12.3.0"
+    }
+  },
+  "mature_runtime": {
+    "python": "<USER_HOME>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "stdout_sha256": "36bc46fa265d181410da3b0fa807853eba726e9f195b2c227e449c5337413788",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source_truncated": false
+  }
+}

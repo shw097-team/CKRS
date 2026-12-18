@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-18T10:19:18.247893+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "query": "林書宜",
+  "roots": [
+    {
+      "root_id": "polaris-docs",
+      "family": "knowledge",
+      "owner": "Owner (explicit user authorization 2026-12-18)",
+      "scope": "polaris-office-docs-2026-12 (read-only lookup)",
+      "evidence_ref": "User request 2026-12-18: inspect polaris-office-docs-2026-12",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "林書宜",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 2,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 7,
+          "column": 18
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "05_樣品申請紀錄.csv",
+          "line": 3,
+          "column": 46
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ]
+}

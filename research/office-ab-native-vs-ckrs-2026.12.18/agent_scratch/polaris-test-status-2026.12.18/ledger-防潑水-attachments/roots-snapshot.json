@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-18T10:15:48.106546+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "query": "防潑水",
+  "roots": [
+    {
+      "root_id": "polaris-folder",
+      "family": "knowledge",
+      "owner": "user-authorized-current-session",
+      "scope": "project",
+      "evidence_ref": "User request 2026-12-18: inspect polaris-office-docs-2026-12",
+      "kind": "project_files",
+      "enabled": true,
+      "authorized": true,
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 2,
+      "locators": [
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 3,
+          "column": 3
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 5,
+          "column": 18
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "ok": true,
+  "document": {
+    "schema_version": 1,
+    "kind": "ParsedDocument",
+    "doc_id": "doc-a9d8e66be0595a28",
+    "path": "03_方案C規格_v3.docx",
+    "source_sha256": "a9d8e66be0595a2861a6b91485934f2ca1859ca7c78ddb068c342f4b9348955e",
+    "bytes": 37689,
+    "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "derived_only": true,
+    "parse_status": "COMPLETE",
+    "locator_schema": "docx:paragraph=N | docx:table=T:row=R:col=C",
+    "pages": [],
+    "tables": [
+      {
+        "table": 1,
+        "rows": [
+          [
+            "文件名稱",
+            "方案 C 展示架規格書"
+          ],
+          [
+            "版本",
+            "v3（現行主規格）"
+          ],
+          [
+            "適用專案",
+            "北極星生活用品社"
+          ],
+          [
+            "發行日",
+            "2026-09-25"
+          ],
+          [
+            "生效日",
+            "2026-10-01"
+          ],
+          [
+            "版本關係",
+            "自 2026-10-01 起生效，取代《方案 C 規格書 v2》"
+          ]
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "text": "文件名稱",
+            "locator": "docx:table=1:row=1:col=1"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "text": "方案 C 展示架規格書",
+            "locator": "docx:table=1:row=1:col=2"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "text": "版本",
+            "locator": "docx:table=1:row=2:col=1"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "text": "v3（現行主規格）",
+            "locator": "docx:table=1:row=2:col=2"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "text": "適用專案",
+            "locator": "docx:table=1:row=3:col=1"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "text": "北極星生活用品社",
+            "locator": "docx:table=1:row=3:col=2"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "text": "發行日",
+            "locator": "docx:table=1:row=4:col=1"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "text": "2026-09-25",
+            "locator": "docx:table=1:row=4:col=2"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "text": "生效日",
+            "locator": "docx:table=1:row=5:col=1"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "text": "2026-10-01",
+            "locator": "docx:table=1:row=5:col=2"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "text": "版本關係",
+            "locator": "docx:table=1:row=6:col=1"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "text": "自 2026-10-01 起生效，取代《方案 C 規格書 v2》",
+            "locator": "docx:table=1:row=6:col=2"
+          }
+        ],
+        "locator": "docx:table=1"
+      },
+      {
+        "table": 2,
+        "rows": [
+          [
+            "項目",
+            "現行主規格"
+          ],
+          [
+            "高度",
+            "120 cm"
+          ],
+          [
+            "層板",
+            "3 片"
+          ],
+          [
+            "提把承重",
+            "8 kg"
+          ]
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "text": "項目",
+            "locator": "docx:table=2:row=1:col=1"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "text": "現行主規格",
+            "locator": "docx:table=2:row=1:col=2"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "text": "高度",
+            "locator": "docx:table=2:row=2:col=1"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "text": "120 cm",
+            "locator": "docx:table=2:row=2:col=2"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "text": "層板",
+            "locator": "docx:table=2:row=3:col=1"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "text": "3 片",
+            "locator": "docx:table=2:row=3:col=2"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "text": "提把承重",
+            "locator": "docx:table=2:row=4:col=1"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "text": "8 kg",
+            "locator": "docx:table=2:row=4:col=2"
+          }
+        ],
+        "locator": "docx:table=2"
+      },
+      {
+        "table": 3,
+        "rows": [
+          [
+            "包裝若有變更通知，以最新變更通知為準。"
+          ]
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "text": "包裝若有變更通知，以最新變更通知為準。",
+            "locator": "docx:table=3:row=1:col=1"
+          }
+        ],
+        "locator": "docx:table=3"
+      },
+      {
+        "table": 4,
+        "rows": [
+          [
+            "包裝項目",
+            "本規格書 v3 發行內容",
+            "說明"
+          ],
+          [
+            "彩盒",
+            "350 gsm 白牛皮紙",
+            "依第 4.2 節"
+          ],
+          [
+            "外箱",
+            "AB 五層瓦楞",
+            "外箱為運輸包裝"
+          ]
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "text": "包裝項目",
+            "locator": "docx:table=4:row=1:col=1"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "text": "本規格書 v3 發行內容",
+            "locator": "docx:table=4:row=1:col=2"
+          },
+          {
+            "row": 1,
+            "col": 3,
+            "text": "說明",
+            "locator": "docx:table=4:row=1:col=3"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "text": "彩盒",
+            "locator": "docx:table=4:row=2:col=1"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "text": "350 gsm 白牛皮紙",
+            "locator": "docx:table=4:row=2:col=2"
+          },
+          {
+            "row": 2,
+            "col": 3,
+            "text": "依第 4.2 節",
+            "locator": "docx:table=4:row=2:col=3"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "text": "外箱",
+            "locator": "docx:table=4:row=3:col=1"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "text": "AB 五層瓦楞",
+            "locator": "docx:table=4:row=3:col=2"
+          },
+          {
+            "row": 3,
+            "col": 3,
+            "text": "外箱為運輸包裝",
+            "locator": "docx:table=4:row=3:col=3"
+          }
+        ],
+        "locator": "docx:table=4"
+      }
+    ],
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "paragraph": 1,
+        "text": "SYNTHETIC BENCHMARK FIXTURE — 非真實資料",
+        "locator": "docx:paragraph=1"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 2,
+        "text": "北極星生活用品社｜展示架方案 C",
+        "locator": "docx:paragraph=2"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 3,
+        "text": "規格書 v3（現行主規格）",
+        "locator": "docx:paragraph=3"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 4,
+        "text": "1. 適用範圍",
+        "locator": "docx:paragraph=4"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 5,
+        "text": "本規格書適用於北極星生活用品社展示架方案 C 之展示架本體、層板、提把及包裝基準；本規格書自 2026-10-01 起生效，取代 v2。",
+        "locator": "docx:paragraph=5"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 6,
+        "text": "2. 主要規格",
+        "locator": "docx:paragraph=6"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 7,
+        "text": "4.2 彩盒",
+        "locator": "docx:paragraph=7"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 8,
+        "text": "4.2 彩盒：採用 350 gsm 白牛皮紙。",
+        "locator": "docx:paragraph=8"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 10,
+        "text": "前項原則同時適用於本規格書本文及附件 A；若最新有效變更通知之內容與本規格書本文或附件 A 不一致，依該最新有效變更通知辦理。",
+        "locator": "docx:paragraph=10"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 11,
+        "text": "附件 A｜包裝規格",
+        "locator": "docx:paragraph=11"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 12,
+        "text": "附件 A 亦適用前揭包裝變更原則：包裝若有變更通知，以最新變更通知為準。",
+        "locator": "docx:paragraph=12"
+      }
+    ],
+    "warnings": [],
+    "mature_features": [
+      "python-docx_paragraphs",
+      "python-docx_tables"
+    ],
+    "parser": {
+      "name": "ckrs_mature_runtime_adapter",
+      "version": "pdfplumber=0.11.9; pypdfium2=5.14.0; python-docx=1.2.0; openpyxl=3.1.5; python-pptx=1.0.2; Pillow=12.3.0",
+      "libraries": {
+        "pdfplumber": "0.11.9",
+        "pypdfium2": "5.14.0",
+        "python-docx": "1.2.0",
+        "openpyxl": "3.1.5",
+        "python-pptx": "1.0.2",
+        "Pillow": "12.3.0"
+      }
+    },
+    "mature_runtime": {
+      "python": "<USER_HOME>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "stdout_sha256": "36bc46fa265d181410da3b0fa807853eba726e9f195b2c227e449c5337413788",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_truncated": false
+    }
+  },
+  "artifacts": [
+    "<WORKSPACE>\\work\\polaris-office-docs-2026-12-r1\\parsed\\03_方案C規格_v3\\document.json"
+  ]
+}

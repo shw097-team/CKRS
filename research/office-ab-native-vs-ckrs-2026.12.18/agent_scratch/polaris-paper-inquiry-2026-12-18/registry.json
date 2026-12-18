@@ -1,0 +1,18 @@
+{
+  "scope_id": "polaris-paper-2026-12-18",
+  "allowed_base": "<AUTHORIZED_CORPUS_ROOT>",
+  "roots": [
+    {
+      "root_id": "polaris-office-docs",
+      "family": "knowledge",
+      "evidence_ref": "user request 2026-12-18",
+      "owner": "user",
+      "scope": "explicit user-authorized folder polaris-office-docs-2026-12",
+      "authorized": true,
+      "kind": "directory",
+      "path": ".",
+      "enabled": true
+    }
+  ],
+  "schema_version": 1
+}

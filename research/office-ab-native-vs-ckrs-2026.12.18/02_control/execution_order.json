@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "seed": "20261218-v2",
+  "wave_policy": "6 waves of 4; each wave has 2 tasks x 2 arms; repeats separated",
+  "runs": [
+    {
+      "run_id": "R01",
+      "qid": "Q6",
+      "arm": "native",
+      "repeat": 1,
+      "wave": 1
+    },
+    {
+      "run_id": "R02",
+      "qid": "Q3",
+      "arm": "native",
+      "repeat": 1,
+      "wave": 1
+    },
+    {
+      "run_id": "R03",
+      "qid": "Q6",
+      "arm": "ckrs",
+      "repeat": 1,
+      "wave": 1
+    },
+    {
+      "run_id": "R04",
+      "qid": "Q3",
+      "arm": "ckrs",
+      "repeat": 1,
+      "wave": 1
+    },
+    {
+      "run_id": "R05",
+      "qid": "Q5",
+      "arm": "ckrs",
+      "repeat": 1,
+      "wave": 2
+    },
+    {
+      "run_id": "R06",
+      "qid": "Q5",
+      "arm": "native",
+      "repeat": 1,
+      "wave": 2
+    },
+    {
+      "run_id": "R07",
+      "qid": "Q4",
+      "arm": "native",
+      "repeat": 1,
+      "wave": 2
+    },
+    {
+      "run_id": "R08",
+      "qid": "Q4",
+      "arm": "ckrs",
+      "repeat": 1,
+      "wave": 2
+    },
+    {
+      "run_id": "R09",
+      "qid": "Q2",
+      "arm": "native",
+      "repeat": 1,
+      "wave": 3
+    },
+    {
+      "run_id": "R10",
+      "qid": "Q2",
+      "arm": "ckrs",
+      "repeat": 1,
+      "wave": 3
+    },
+    {
+      "run_id": "R11",
+      "qid": "Q1",
+      "arm": "native",
+      "repeat": 1,
+      "wave": 3
+    },
+    {
+      "run_id": "R12",
+      "qid": "Q1",
+      "arm": "ckrs",
+      "repeat": 1,
+      "wave": 3
+    },
+    {
+      "run_id": "R13",
+      "qid": "Q6",
+      "arm": "ckrs",
+      "repeat": 2,
+      "wave": 4
+    },
+    {
+      "run_id": "R14",
+      "qid": "Q3",
+      "arm": "native",
+      "repeat": 2,
+      "wave": 4
+    },
+    {
+      "run_id": "R15",
+      "qid": "Q3",
+      "arm": "ckrs",
+      "repeat": 2,
+      "wave": 4
+    },
+    {
+      "run_id": "R16",
+      "qid": "Q6",
+      "arm": "native",
+      "repeat": 2,
+      "wave": 4
+    },
+    {
+      "run_id": "R17",
+      "qid": "Q4",
+      "arm": "native",
+      "repeat": 2,
+      "wave": 5
+    },
+    {
+      "run_id": "R18",
+      "qid": "Q5",
+      "arm": "native",
+      "repeat": 2,
+      "wave": 5
+    },
+    {
+      "run_id": "R19",
+      "qid": "Q5",
+      "arm": "ckrs",
+      "repeat": 2,
+      "wave": 5
+    },
+    {
+      "run_id": "R20",
+      "qid": "Q4",
+      "arm": "ckrs",
+      "repeat": 2,
+      "wave": 5
+    },
+    {
+      "run_id": "R21",
+      "qid": "Q2",
+      "arm": "ckrs",
+      "repeat": 2,
+      "wave": 6
+    },
+    {
+      "run_id": "R22",
+      "qid": "Q1",
+      "arm": "ckrs",
+      "repeat": 2,
+      "wave": 6
+    },
+    {
+      "run_id": "R23",
+      "qid": "Q1",
+      "arm": "native",
+      "repeat": 2,
+      "wave": 6
+    },
+    {
+      "run_id": "R24",
+      "qid": "Q2",
+      "arm": "native",
+      "repeat": 2,
+      "wave": 6
+    }
+  ]
+}

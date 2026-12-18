@@ -1,0 +1,99 @@
+{
+  "schema_version": 3,
+  "kind": "office_ab_freeze",
+  "status": "FROZEN_BEFORE_FORMAL_V2_CONTINUATION",
+  "frozen_at_utc": "2026-12-18T10:13:19+00:00",
+  "seed": "20261218-v2",
+  "control_root": "<VISUALIZATION_ROOT>\\office-ab-control-2026.12.18",
+  "authorized_data_root": "<AUTHORIZED_CORPUS_ROOT>",
+  "invalidated_archives": [
+    "archive_invalidated_v1",
+    "archive_invalidated_v2"
+  ],
+  "files": [
+    {
+      "path": "00_protocol/PROTOCOL.md",
+      "bytes": 7184,
+      "sha256": "333d77eda02ac4ff9a3a3c60fff8561cb90962256da5f2e706068043b07af2db"
+    },
+    {
+      "path": "00_protocol/questions.json",
+      "bytes": 6271,
+      "sha256": "246c195b1e3e235766208c6cd06459152b05cf1f3c6d9dd9929285719fae08a4"
+    },
+    {
+      "path": "00_protocol/gold.json",
+      "bytes": 28369,
+      "sha256": "c45e3d77ec7595ce2e8471999420ff567b155b193e2108f15539ff363e67dd8c"
+    },
+    {
+      "path": "00_protocol/scoring_rubric.json",
+      "bytes": 16244,
+      "sha256": "6805147c793d1d2ae37435eae90967c3f59b08a10c410d7050afb1be0ca17b78"
+    },
+    {
+      "path": "00_protocol/ROUTE_AUDIT.md",
+      "bytes": 18338,
+      "sha256": "f4197e2c90a4c71657df95100721c7751d48ccc5f88ba85c16932d5beb3b5543"
+    },
+    {
+      "path": "02_control/execution_order.json",
+      "bytes": 3014,
+      "sha256": "9e3b35d48461a3a8814bf71cfe1827d76bc5852eb25e25687923c8e37c438e99"
+    },
+    {
+      "path": "02_control/build_corpus.py",
+      "bytes": 59374,
+      "sha256": "881cf03069dc900193b495c8c580c7b5158b7310de3867d7193831d87b145eb2"
+    },
+    {
+      "path": "02_control/extract_rollout.py",
+      "bytes": 11245,
+      "sha256": "96ede6b45d7cc8ba4e3ab9d8db0fdaf3ad0f0a94be5097a228a11e032933c47b"
+    },
+    {
+      "path": "02_control/record_run.py",
+      "bytes": 3855,
+      "sha256": "68c6f4501f2f5a9cde466e05f9178ce50e4c08bb474203c6b9e5b86ed7a9149d"
+    },
+    {
+      "path": "02_control/make_blinded.py",
+      "bytes": 3875,
+      "sha256": "ee6cdafe8519769a83d0891ec2ab60212cf49cb0dc91fb94ec7aa2b0ecf14f8a"
+    },
+    {
+      "path": "02_control/integrity_snapshot.py",
+      "bytes": 3981,
+      "sha256": "02755c78772d5727ebae11d4efd377777eb94445d31e8a3dc708780749b1f9a8"
+    },
+    {
+      "path": "02_control/finalize_protocol.py",
+      "bytes": 5868,
+      "sha256": "151a833919ae8ef4c9a672a553ddab29a4c18896451173c37c17aa10b229d7bf"
+    },
+    {
+      "path": "02_control/make_order.py",
+      "bytes": 1050,
+      "sha256": "9301659883c8e436fd1b5b7a77f859e77c246dbe1bc202cb292213a824dc0926"
+    },
+    {
+      "path": "TASKS.md",
+      "bytes": 871,
+      "sha256": "cd49eea24e5e2fae8b2cd222c7f3dfde7bc0b67e7a42b81acb0d61e53488f148"
+    },
+    {
+      "path": "HARNESS.md",
+      "bytes": 519,
+      "sha256": "f957379d2c5d7c4ee871867a6808b00776d3b2bae863eff0cc13e15e7e6cb41f"
+    },
+    {
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\CORPUS_MANIFEST.json",
+      "bytes": 2582,
+      "sha256": "3e714c843293197205d081ba4d547a0cda418cb16e3a4f0a40d86cc2b551e579"
+    }
+  ],
+  "prompt_control": {
+    "native_prefix": "不可啟用CKRS，只可以用原生研究能力。",
+    "ckrs_prefix": "啟用CKRS + 對應工具鏈。"
+  }
+}

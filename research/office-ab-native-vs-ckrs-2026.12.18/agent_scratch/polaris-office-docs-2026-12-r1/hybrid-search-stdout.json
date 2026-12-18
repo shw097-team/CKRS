@@ -1,0 +1,219 @@
+{
+  "ok": true,
+  "schema_version": 1,
+  "kind": "HybridRetrievalResult",
+  "status": "HIT",
+  "mode": "local_hybrid_bm25_charvector_rerank",
+  "query": "方案 C 彩盒用紙 第三版 牛皮紙",
+  "expanded_query": "方案 C 彩盒用紙 第三版 牛皮紙 ",
+  "synonym_expansions": [],
+  "engine": {
+    "bm25": {
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "vector": "char_trigram_tfidf_cosine",
+    "rerank": "weighted_exact_synonym_rerank",
+    "qmd_installed": false,
+    "model_fingerprint": "ckrs-charvec-tfidf-v1"
+  },
+  "engine_limitations": [
+    "QMD is not installed; this is CKRS local hybrid, not QMD_HYBRID"
+  ],
+  "results": [
+    {
+      "doc_id": "doc-3f433b86d1faaf31",
+      "path": "02_方案C規格_v2_舊版.docx",
+      "root_id": "polaris_docs",
+      "chunk_id": "02_方案C規格_v2_舊版.docx#c27",
+      "score": 0.677802,
+      "bm25": 41.446498,
+      "vector": 0.365148,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "彩盒用紙",
+      "locator": {
+        "kind": "cell",
+        "path": "02_方案C規格_v2_舊版.docx",
+        "locator": "docx:table=3:row=4:col=1"
+      }
+    },
+    {
+      "doc_id": "doc-a9d8e66be0595a28",
+      "path": "03_方案C規格_v3.docx",
+      "root_id": "polaris_docs",
+      "chunk_id": "03_方案C規格_v3.docx#c8",
+      "score": 0.341918,
+      "bm25": 22.793861,
+      "vector": 0.112687,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "4.2 彩盒：採用 350 gsm 白牛皮紙。",
+      "locator": {
+        "kind": "paragraph",
+        "path": "03_方案C規格_v3.docx",
+        "locator": "docx:paragraph=8"
+      }
+    },
+    {
+      "doc_id": "doc-5bc76368dbcb5734",
+      "path": "90_歸檔_2025_舊專案.md",
+      "root_id": "polaris_docs",
+      "chunk_id": "90_歸檔_2025_舊專案.md#c9",
+      "score": 0.321287,
+      "bm25": 21.590164,
+      "vector": 0.099381,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "| 彩盒用紙 | 300 gsm 灰底白板紙 |\n| 採購數量 | 1,200 件 |\n| 單價 | 新台幣 980 元 |",
+      "locator": {
+        "kind": "text",
+        "path": "90_歸檔_2025_舊專案.md",
+        "line_start": 20,
+        "line_end": 22,
+        "locator": "file:90_歸檔_2025_舊專案.md:line=20"
+      }
+    },
+    {
+      "doc_id": "doc-3f433b86d1faaf31",
+      "path": "02_方案C規格_v2_舊版.docx",
+      "root_id": "polaris_docs",
+      "chunk_id": "02_方案C規格_v2_舊版.docx#c28",
+      "score": 0.280867,
+      "bm25": 19.01182,
+      "vector": 0.08165,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "350 gsm 白牛皮紙",
+      "locator": {
+        "kind": "cell",
+        "path": "02_方案C規格_v2_舊版.docx",
+        "locator": "docx:table=3:row=4:col=2"
+      }
+    },
+    {
+      "doc_id": "doc-a9d8e66be0595a28",
+      "path": "03_方案C規格_v3.docx",
+      "root_id": "polaris_docs",
+      "chunk_id": "03_方案C規格_v3.docx#c37",
+      "score": 0.280867,
+      "bm25": 19.01182,
+      "vector": 0.08165,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "350 gsm 白牛皮紙",
+      "locator": {
+        "kind": "cell",
+        "path": "03_方案C規格_v3.docx",
+        "locator": "docx:table=4:row=2:col=2"
+      }
+    },
+    {
+      "doc_id": "doc-ac37e3b5b37d355c",
+      "path": "91_會議記錄_方案B.md",
+      "root_id": "polaris_docs",
+      "chunk_id": "91_會議記錄_方案B.md#c7",
+      "score": 0.244001,
+      "bm25": 14.097369,
+      "vector": 0.16265,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "4. 方案 B 彩盒用紙暫定為 300 gsm 灰底白板紙。\n5. 上列規格僅為方案 B 備選內容，不適用於其他方案。",
+      "locator": {
+        "kind": "text",
+        "path": "91_會議記錄_方案B.md",
+        "line_start": 16,
+        "line_end": 18,
+        "locator": "file:91_會議記錄_方案B.md:line=16"
+      }
+    },
+    {
+      "doc_id": "doc-da4de8000891f3a0",
+      "path": "06_供應商報價單_QT-261118.xlsx",
+      "root_id": "polaris_docs",
+      "chunk_id": "06_供應商報價單_QT-261118.xlsx#c26",
+      "score": 0.21323,
+      "bm25": 7.727878,
+      "vector": 0.316228,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "方案 C 展示架",
+      "locator": {
+        "kind": "cell",
+        "path": "06_供應商報價單_QT-261118.xlsx",
+        "locator": "xlsx:sheet=供應商報價單!B9"
+      }
+    },
+    {
+      "doc_id": "doc-da4de8000891f3a0",
+      "path": "06_供應商報價單_QT-261118.xlsx",
+      "root_id": "polaris_docs",
+      "chunk_id": "06_供應商報價單_QT-261118.xlsx#c63",
+      "score": 0.21323,
+      "bm25": 7.727878,
+      "vector": 0.316228,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "方案 C 展示架",
+      "locator": {
+        "kind": "cell",
+        "path": "06_供應商報價單_QT-261118.xlsx",
+        "locator": "xlsx:sheet=供應商報價單!B9"
+      }
+    },
+    {
+      "doc_id": "doc-4aa8b6cc848a0966",
+      "path": "07_採購單_PO-261121.docx",
+      "root_id": "polaris_docs",
+      "chunk_id": "07_採購單_PO-261121.docx#c33",
+      "score": 0.21323,
+      "bm25": 7.727878,
+      "vector": 0.316228,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "方案 C 展示架",
+      "locator": {
+        "kind": "cell",
+        "path": "07_採購單_PO-261121.docx",
+        "locator": "docx:table=2:row=2:col=2"
+      }
+    },
+    {
+      "doc_id": "doc-3f433b86d1faaf31",
+      "path": "02_方案C規格_v2_舊版.docx",
+      "root_id": "polaris_docs",
+      "chunk_id": "02_方案C規格_v2_舊版.docx#c10",
+      "score": 0.172938,
+      "bm25": 6.222093,
+      "vector": 0.258199,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "方案 C 展示架規格書",
+      "locator": {
+        "kind": "cell",
+        "path": "02_方案C規格_v2_舊版.docx",
+        "locator": "docx:table=2:row=1:col=2"
+      }
+    }
+  ]
+}

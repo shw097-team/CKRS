@@ -1,0 +1,46 @@
+### 03_方案C規格_v3.docx | doc_id=doc-a9d8e66be0595a28 | sha256=a9d8e66be0595a2861a6b91485934f2ca1859ca7c78ddb068c342f4b9348955e | status=COMPLETE
+[block 0 loc="docx:paragraph=1"] SYNTHETIC BENCHMARK FIXTURE — 非真實資料
+[block 1 loc="docx:paragraph=2"] 北極星生活用品社｜展示架方案 C
+[block 2 loc="docx:paragraph=3"] 規格書 v3（現行主規格）
+[block 3 loc="docx:paragraph=4"] 1. 適用範圍
+[block 4 loc="docx:paragraph=5"] 本規格書適用於北極星生活用品社展示架方案 C 之展示架本體、層板、提把及包裝基準；本規格書自 2026-10-01 起生效，取代 v2。
+[block 5 loc="docx:paragraph=6"] 2. 主要規格
+[block 6 loc="docx:paragraph=7"] 4.2 彩盒
+[block 7 loc="docx:paragraph=8"] 4.2 彩盒：採用 350 gsm 白牛皮紙。
+[block 8 loc="docx:paragraph=10"] 前項原則同時適用於本規格書本文及附件 A；若最新有效變更通知之內容與本規格書本文或附件 A 不一致，依該最新有效變更通知辦理。
+[block 9 loc="docx:paragraph=11"] 附件 A｜包裝規格
+[block 10 loc="docx:paragraph=12"] 附件 A 亦適用前揭包裝變更原則：包裝若有變更通知，以最新變更通知為準。
+[table 0 loc=docx:table=1]
+  docx:table=1:row=1:col=1 = 文件名稱
+  docx:table=1:row=1:col=2 = 方案 C 展示架規格書
+  docx:table=1:row=2:col=1 = 版本
+  docx:table=1:row=2:col=2 = v3（現行主規格）
+  docx:table=1:row=3:col=1 = 適用專案
+  docx:table=1:row=3:col=2 = 北極星生活用品社
+  docx:table=1:row=4:col=1 = 發行日
+  docx:table=1:row=4:col=2 = 2026-09-25
+  docx:table=1:row=5:col=1 = 生效日
+  docx:table=1:row=5:col=2 = 2026-10-01
+  docx:table=1:row=6:col=1 = 版本關係
+  docx:table=1:row=6:col=2 = 自 2026-10-01 起生效，取代《方案 C 規格書 v2》
+[table 1 loc=docx:table=2]
+  docx:table=2:row=1:col=1 = 項目
+  docx:table=2:row=1:col=2 = 現行主規格
+  docx:table=2:row=2:col=1 = 高度
+  docx:table=2:row=2:col=2 = 120 cm
+  docx:table=2:row=3:col=1 = 層板
+  docx:table=2:row=3:col=2 = 3 片
+  docx:table=2:row=4:col=1 = 提把承重
+  docx:table=2:row=4:col=2 = 8 kg
+[table 2 loc=docx:table=3]
+  docx:table=3:row=1:col=1 = 包裝若有變更通知，以最新變更通知為準。
+[table 3 loc=docx:table=4]
+  docx:table=4:row=1:col=1 = 包裝項目
+  docx:table=4:row=1:col=2 = 本規格書 v3 發行內容
+  docx:table=4:row=1:col=3 = 說明
+  docx:table=4:row=2:col=1 = 彩盒
+  docx:table=4:row=2:col=2 = 350 gsm 白牛皮紙
+  docx:table=4:row=2:col=3 = 依第 4.2 節
+  docx:table=4:row=3:col=1 = 外箱
+  docx:table=4:row=3:col=2 = AB 五層瓦楞
+  docx:table=4:row=3:col=3 = 外箱為運輸包裝

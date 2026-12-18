@@ -1,0 +1,215 @@
+{
+  "ok": true,
+  "schema_version": 1,
+  "kind": "HybridRetrievalResult",
+  "status": "HIT",
+  "mode": "local_hybrid_bm25_charvector_rerank",
+  "query": "規格變更通知 400 gsm 本色牛皮紙 uncoated kraft 生效",
+  "expanded_query": "規格變更通知 400 gsm 本色牛皮紙 uncoated kraft 生效 ",
+  "synonym_expansions": [],
+  "engine": {
+    "bm25": {
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "vector": "char_trigram_tfidf_cosine",
+    "rerank": "weighted_exact_synonym_rerank",
+    "qmd_installed": false,
+    "model_fingerprint": "ckrs-charvec-tfidf-v1"
+  },
+  "engine_limitations": [
+    "QMD is not installed; this is CKRS local hybrid, not QMD_HYBRID"
+  ],
+  "results": [
+    {
+      "doc_id": "doc-3f433b86d1faaf31",
+      "path": "02_方案C規格_v2_舊版.docx",
+      "root_id": "polaris_docs",
+      "chunk_id": "02_方案C規格_v2_舊版.docx#c28",
+      "score": 0.642233,
+      "bm25": 24.355928,
+      "vector": 0.263523,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "350 gsm 白牛皮紙",
+      "locator": {
+        "kind": "cell",
+        "path": "02_方案C規格_v2_舊版.docx",
+        "locator": "docx:table=3:row=4:col=2"
+      }
+    },
+    {
+      "doc_id": "doc-a9d8e66be0595a28",
+      "path": "03_方案C規格_v3.docx",
+      "root_id": "polaris_docs",
+      "chunk_id": "03_方案C規格_v3.docx#c37",
+      "score": 0.642233,
+      "bm25": 24.355928,
+      "vector": 0.263523,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "350 gsm 白牛皮紙",
+      "locator": {
+        "kind": "cell",
+        "path": "03_方案C規格_v3.docx",
+        "locator": "docx:table=4:row=2:col=2"
+      }
+    },
+    {
+      "doc_id": "doc-0f790a74f230616e",
+      "path": "04_規格變更通知_2026-11-20.pdf",
+      "root_id": "polaris_docs",
+      "chunk_id": "04_規格變更通知_2026-11-20.pdf#c1",
+      "score": 0.639842,
+      "bm25": 23.930394,
+      "vector": 0.284146,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "£\u0015\u0016¤ 2026-11-25 ¥\u0019¦\u0019§ C \u001b\u0013\u0014¨ 400 gsm £©ª«¬uncoated kraft­ §®¯¡¢° C \u0011\u0012± v3²³ 4.2 ´µ A ¶·¸¹º350 gsm »ª«¼¦¤\u0019¥§  C ½¾¿À v3 ¶\u001b³ÁÂ¦",
+      "locator": {
+        "kind": "block",
+        "path": "04_規格變更通知_2026-11-20.pdf",
+        "locator": "pdf:page=1:line=1"
+      }
+    },
+    {
+      "doc_id": "doc-a9d8e66be0595a28",
+      "path": "03_方案C規格_v3.docx",
+      "root_id": "polaris_docs",
+      "chunk_id": "03_方案C規格_v3.docx#c32",
+      "score": 0.57243,
+      "bm25": 23.094411,
+      "vector": 0.145479,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "包裝若有變更通知，以最新變更通知為準。",
+      "locator": {
+        "kind": "cell",
+        "path": "03_方案C規格_v3.docx",
+        "locator": "docx:table=3:row=1:col=1"
+      }
+    },
+    {
+      "doc_id": "doc-a9d8e66be0595a28",
+      "path": "03_方案C規格_v3.docx",
+      "root_id": "polaris_docs",
+      "chunk_id": "03_方案C規格_v3.docx#c8",
+      "score": 0.538859,
+      "bm25": 21.044057,
+      "vector": 0.181848,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "4.2 彩盒：採用 350 gsm 白牛皮紙。",
+      "locator": {
+        "kind": "paragraph",
+        "path": "03_方案C規格_v3.docx",
+        "locator": "docx:paragraph=8"
+      }
+    },
+    {
+      "doc_id": "doc-0f790a74f230616e",
+      "path": "04_規格變更通知_2026-11-20.pdf",
+      "root_id": "polaris_docs",
+      "chunk_id": "04_規格變更通知_2026-11-20.pdf#c5",
+      "score": 0.537957,
+      "bm25": 21.282278,
+      "vector": 0.163901,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "\u0011\u0012\u0013\u0014\u0015\u0016 Ì§ÍÎ\u001e¯ C ÏÐ­·§º»¼ÑÒÓÔÕÖ\u000f£×¿ØÙ \u0007\b\t\n\u000b\f\r\u000e\u000f\u0010 \u0017\u0018\b\u0019\u001a\u001b\u001c\u001d\u001e\u001f C \u001b\u0013\u0014 \u0015\u0016  ¡¢ Ã ÄÅ¹ÆÇ ÈÉÊ  \t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019 \u0015\u0016 MS-PCN-20261120-C  2026-11-20 \u0019 2026-11-25 \u001b \u001a\u001b\n\u001c\u001d\u001e\u001f  C   \u0013\u0014 \u0013\u0014 \u0013\u0014  C \u001e 350 gsm ¤¥¦ 400 gsm §¨¥¦\u0013uncoated kraft\u0019 ©\u001eª«  C   C  \u001c£¬ ­©\u001e 2026-11-25 SYNTHETIC BENCHMARK FIXTURE \u0001 \u0002\u0003\u0004\u0005\u0006",
+      "locator": {
+        "kind": "block",
+        "path": "04_規格變更通知_2026-11-20.pdf",
+        "locator": "pdf:page=1:line=5"
+      }
+    },
+    {
+      "doc_id": "doc-a9d8e66be0595a28",
+      "path": "03_方案C規格_v3.docx",
+      "root_id": "polaris_docs",
+      "chunk_id": "03_方案C規格_v3.docx#c11",
+      "score": 0.433015,
+      "bm25": 17.49922,
+      "vector": 0.108148,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "附件 A 亦適用前揭包裝變更原則：包裝若有變更通知，以最新變更通知為準。",
+      "locator": {
+        "kind": "paragraph",
+        "path": "03_方案C規格_v3.docx",
+        "locator": "docx:paragraph=11"
+      }
+    },
+    {
+      "doc_id": "doc-da4de8000891f3a0",
+      "path": "06_供應商報價單_QT-261118.xlsx",
+      "root_id": "polaris_docs",
+      "chunk_id": "06_供應商報價單_QT-261118.xlsx#c27",
+      "score": 0.375532,
+      "bm25": 15.338267,
+      "vector": 0.083333,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "規格依現行主規格書及有效包裝變更通知",
+      "locator": {
+        "kind": "cell",
+        "path": "06_供應商報價單_QT-261118.xlsx",
+        "locator": "xlsx:sheet=供應商報價單!C9"
+      }
+    },
+    {
+      "doc_id": "doc-da4de8000891f3a0",
+      "path": "06_供應商報價單_QT-261118.xlsx",
+      "root_id": "polaris_docs",
+      "chunk_id": "06_供應商報價單_QT-261118.xlsx#c64",
+      "score": 0.375532,
+      "bm25": 15.338267,
+      "vector": 0.083333,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "規格依現行主規格書及有效包裝變更通知",
+      "locator": {
+        "kind": "cell",
+        "path": "06_供應商報價單_QT-261118.xlsx",
+        "locator": "xlsx:sheet=供應商報價單!C9"
+      }
+    },
+    {
+      "doc_id": "doc-4aa8b6cc848a0966",
+      "path": "07_採購單_PO-261121.docx",
+      "root_id": "polaris_docs",
+      "chunk_id": "07_採購單_PO-261121.docx#c34",
+      "score": 0.356086,
+      "bm25": 14.613477,
+      "vector": 0.074536,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "依現行方案 C 規格書及有效包裝變更通知供應",
+      "locator": {
+        "kind": "cell",
+        "path": "07_採購單_PO-261121.docx",
+        "locator": "docx:table=2:row=2:col=3"
+      }
+    }
+  ]
+}

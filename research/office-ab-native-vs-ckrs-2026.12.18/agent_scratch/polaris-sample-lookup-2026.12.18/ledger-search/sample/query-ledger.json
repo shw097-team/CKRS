@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-18T10:19:16.967255+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "registry": "<WORKSPACE>\\work\\polaris-sample-lookup-2026.12.18\\registry.json",
+  "query": "樣品",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "polaris-docs",
+      "family": "knowledge",
+      "owner": "Owner (explicit user authorization 2026-12-18)",
+      "scope": "polaris-office-docs-2026-12 (read-only lookup)",
+      "evidence_ref": "User request 2026-12-18: inspect polaris-office-docs-2026-12",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "樣品",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 4,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "00_README_SYNTHETIC.md",
+          "line": 15,
+          "column": 103
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 25,
+          "column": 4
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "CORPUS_MANIFEST.json",
+          "line": 30,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "90_歸檔_2025_舊專案.md",
+          "line": 26,
+          "column": 3
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 4,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "00_README_SYNTHETIC.md",
+          "line": 15,
+          "column": 103
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 25,
+          "column": 4
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "CORPUS_MANIFEST.json",
+          "line": 30,
+          "column": 28
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "90_歸檔_2025_舊專案.md",
+          "line": 26,
+          "column": 3
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "owner": "Owner (explicit user authorization 2026-12-18)",
+          "scope": "polaris-office-docs-2026-12 (read-only lookup)",
+          "evidence_ref": "User request 2026-12-18: inspect polaris-office-docs-2026-12",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "樣品",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 4,
+          "locators": [
+            {
+              "kind": "directory",
+              "root_id": "polaris-docs",
+              "family": "knowledge",
+              "path": "00_README_SYNTHETIC.md",
+              "line": 15,
+              "column": 103
+            },
+            {
+              "kind": "directory",
+              "root_id": "polaris-docs",
+              "family": "knowledge",
+              "path": "01_需求備忘_北極星方案.md",
+              "line": 25,
+              "column": 4
+            },
+            {
+              "kind": "directory",
+              "root_id": "polaris-docs",
+              "family": "knowledge",
+              "path": "CORPUS_MANIFEST.json",
+              "line": 30,
+              "column": 28
+            },
+            {
+              "kind": "directory",
+              "root_id": "polaris-docs",
+              "family": "knowledge",
+              "path": "90_歸檔_2025_舊專案.md",
+              "line": 26,
+              "column": 3
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": []
+        }
+      ]
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    }
+  ],
+  "session_attachments": [],
+  "findings": [
+    {
+      "excerpt": "- `01` 至 `05`：北極星生活用品社需求背景、方案 C 規格版本、包材變更通知與樣品紀錄。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "polaris-docs",
+        "family": "knowledge",
+        "path": "00_README_SYNTHETIC.md",
+        "line": 15,
+        "column": 103
+      },
+      "origin_key": "knowledge:polaris-docs"
+    },
+    {
+      "excerpt": "4. 樣品、測試、採購與出貨文件分別由對應權責單位維護，文件間如有版本差異，應依其生效日與適用範圍認定。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "polaris-docs",
+        "family": "knowledge",
+        "path": "01_需求備忘_北極星方案.md",
+        "line": 25,
+        "column": 4
+      },
+      "origin_key": "knowledge:polaris-docs"
+    },
+    {
+      "excerpt": "      \"relative_path\": \"05_樣品申請紀錄.csv\",",
+      "locator": {
+        "kind": "directory",
+        "root_id": "polaris-docs",
+        "family": "knowledge",
+        "path": "CORPUS_MANIFEST.json",
+        "line": 30,
+        "column": 28
+      },
+      "origin_key": "knowledge:polaris-docs"
+    },
+    {
+      "excerpt": "| 樣品單號 | SMP-250812 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "polaris-docs",
+        "family": "knowledge",
+        "path": "90_歸檔_2025_舊專案.md",
+        "line": 26,
+        "column": 3
+      },
+      "origin_key": "knowledge:polaris-docs"
+    }
+  ],
+  "conflicts": [],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact query only; evidence verification and synthesis are C07",
+    "Local web snapshots are fixture sources, not public U1 network fetches"
+  ],
+  "requested_out": "<WORKSPACE>\\work\\polaris-sample-lookup-2026.12.18\\ledger-search\\sample"
+}

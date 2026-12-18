@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scope_id": "polaris-office-docs-2026-12",
+  "allowed_base": "<AUTHORIZED_CORPUS_ROOT>",
+  "roots": [
+    {
+      "root_id": "polaris_docs",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "user-authorized folder for question: 北極星包裝彩盒第三版要用什麼紙",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "user-request-2026-12-18 polaris-office-docs-2026-12",
+      "kind": "directory",
+      "path": "."
+    }
+  ]
+}

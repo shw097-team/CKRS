@@ -1,0 +1,372 @@
+{
+  "rollout_file": "<VISUALIZATION_ROOT>\\office-ab-control-2026.12.18\\03_runs\\R01_native_Q6_r1\\rollout.jsonl",
+  "rollout_sha256": "bed9441e423f4e8dd4982e8f6d01007bdab7b67a60af0f08fc9da8be45ff5687",
+  "rollout_bytes": 208273,
+  "session_meta": {
+    "session_id": "01a28895-c4d8-7543-aa6b-e42ca3c7fd2a",
+    "parent_thread_id": "01a2886e-c712-78e1-b84f-9e51817c5d64",
+    "cwd": "<WORKSPACE>",
+    "model_provider": "desktop_router",
+    "agent_nickname": "Singer",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a2886e-c712-78e1-b84f-9e51817c5d64",
+          "depth": 1,
+          "agent_path": null,
+          "agent_nickname": "Singer",
+          "agent_role": null
+        }
+      }
+    },
+    "cli_version": "0.178.0-alpha.5"
+  },
+  "turn_context": {
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "effort": "high",
+    "cwd": "<WORKSPACE>",
+    "approval_policy": "on-request",
+    "permission_profile": {
+      "type": "managed",
+      "file_system": {
+        "type": "restricted",
+        "entries": [
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "root"
+              }
+            },
+            "access": "read"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>"
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>"
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "slash_tmp"
+              }
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "tmpdir"
+              }
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.git"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.git"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.agents"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.agents"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.codex"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.codex"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.aws"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.aws"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          }
+        ]
+      },
+      "network": "restricted"
+    },
+    "collaboration_mode": null
+  },
+  "developer_ckrs_plugin_instruction": false,
+  "base_skill_list_contains_ckrs": true,
+  "usage": {
+    "input_tokens": 362578,
+    "cached_input_tokens": 345344,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 6095,
+    "reasoning_output_tokens": 2713,
+    "total_tokens": 368673
+  },
+  "task_complete": {
+    "timestamp": "2026-12-18T09:58:59.592Z",
+    "started_at": 1797587846,
+    "completed_at": 1797587939,
+    "duration_ms": 93185,
+    "time_to_first_token_ms": 4297
+  },
+  "tool_call_count": 11,
+  "tool_calls": [
+    {
+      "line_no": 14,
+      "timestamp": "2026-12-18T09:57:30.775Z",
+      "call_id": "call_443bd395a1cb4f888e4812ab",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -LiteralPath '<AUTHORIZED_CORPUS_ROOT>' -Force | Select-Object Mode,Length,LastWriteTime,Name | Format-Table -AutoSize",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 21,
+      "timestamp": "2026-12-18T09:57:35.608Z",
+      "call_id": "call_661900258872424295a992d3",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$dir='<AUTHORIZED_CORPUS_ROOT>'; Get-ChildItem -LiteralPath $dir -File | Where-Object { $_.Extension -in '.md','.csv','.json' } | ForEach-Object { Write-Output \"`n===== $($_.Name) =====\"; Get-Content -LiteralPath $_.FullName -Raw -Encoding UTF8 }",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 28,
+      "timestamp": "2026-12-18T09:57:40.586Z",
+      "call_id": "call_943f4c7191664c058215fad9",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "python -c \"import sys; print(sys.version); mods=['openpyxl','docx','fitz','pdfplumber','pypdf']; [print(m, bool(__import__(m))) for m in []]\"",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 35,
+      "timestamp": "2026-12-18T09:57:43.692Z",
+      "call_id": "call_6f649af9f49d423b9fd99c57",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "python -c \"mods=['openpyxl','docx','fitz','pdfplumber','pypdf']; import importlib.util; [print(m, bool(importlib.util.find_spec(m))) for m in mods]\"",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 42,
+      "timestamp": "2026-12-18T09:57:48.418Z",
+      "call_id": "call_39c4eea1058340c69a9710c3",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$names='pdftotext','mutool','qpdf','soffice','libreoffice','python'; foreach($n in $names){ $c=Get-Command $n -ErrorAction SilentlyContinue; if($c){\"$n => $($c.Source)\"} else {\"$n => (none)\"} }",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 49,
+      "timestamp": "2026-12-18T09:57:53.239Z",
+      "call_id": "call_357840ce8ece40c1b6f45fea",
+      "name": "load_workspace_dependencies",
+      "arguments": {}
+    },
+    {
+      "line_no": 56,
+      "timestamp": "2026-12-18T09:58:00.865Z",
+      "call_id": "call_5792275e824443c493bb7d0a",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$py='<PRIMARY_RUNTIME>\\dependencies\\python\\python.exe'; & $py -c \"import sys,importlib.util; print(sys.version); [print(m, bool(importlib.util.find_spec(m))) for m in ['openpyxl','docx','fitz','pdfplumber','pypdf','pandas']]\"",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 63,
+      "timestamp": "2026-12-18T09:58:07.172Z",
+      "call_id": "call_417091385f8c42b8b8ab9035",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$py='<PRIMARY_RUNTIME>\\dependencies\\python\\python.exe'; $code=@'\nimport pathlib, openpyxl\nroot=pathlib.Path(r\"<AUTHORIZED_CORPUS_ROOT>\")\nfor p in sorted(root.glob(\"*.xlsx\")):\n    print(\"\\n\"+\"=\"*20, p.name, \"=\"*20)\n    for data_only in (False, True):\n        wb=openpyxl.load_workbook(p, data_only=data_only)\n        print(f\"-- data_only={data_only} sheets={wb.sheetnames}\")\n        for ws in wb.worksheets:\n            print(f\"## sheet={ws.title!r} state={ws.sheet_state} max_row={ws.max_row} max_col={ws.max_column}\")\n            for row in ws.iter_rows():\n                vals=[]\n                for c in row:\n                    if c.value is not None:\n                        s=f\"{c.coordinate}={c.value!r}\"\n                        if c.comment: s+=f\" [COMMENT {c.comment.author}: {c.comment.text}]\"\n                        vals.append(s)\n                if vals: print(\" | \".join(vals))\n        wb.close()\n'@; & $py -c $code",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 20000
+      }
+    },
+    {
+      "line_no": 70,
+      "timestamp": "2026-12-18T09:58:17.283Z",
+      "call_id": "call_8fca0912122c4958a4035a35",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$py='<PRIMARY_RUNTIME>\\dependencies\\python\\python.exe'; $code=@'\nimport pathlib, docx\nroot=pathlib.Path(r\"<AUTHORIZED_CORPUS_ROOT>\")\nfor p in sorted(root.glob(\"*.docx\")):\n    print(\"\\n\"+\"=\"*24, p.name, \"=\"*24)\n    d=docx.Document(p)\n    for i,para in enumerate(d.paragraphs):\n        t=para.text.strip()\n        if t: print(f\"P{i}: {t}\")\n    for ti,tbl in enumerate(d.tables):\n        print(f\"-- TABLE {ti} rows={len(tbl.rows)} cols={len(tbl.columns)}\")\n        for ri,row in enumerate(tbl.rows):\n            print(f\"R{ri}: \" + \" || \".join(cell.text.replace(\"\\n\",\" / \").strip() for cell in row.cells))\n    for si,sec in enumerate(d.sections):\n        hdr=[x.text.strip() for x in sec.header.paragraphs if x.text.strip()]\n        ftr=[x.text.strip() for x in sec.footer.paragraphs if x.text.strip()]\n        if hdr or ftr: print(f\"SEC{si} HDR={hdr} FTR={ftr}\")\n'@; & $py -c $code",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 30000
+      }
+    },
+    {
+      "line_no": 77,
+      "timestamp": "2026-12-18T09:58:23.179Z",
+      "call_id": "call_0fec5619b0194b62b36a18fd",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$py='<PRIMARY_RUNTIME>\\dependencies\\python\\python.exe'; $code=@'\nimport pathlib, pdfplumber\np=pathlib.Path(r\"<AUTHORIZED_CORPUS_ROOT>\\04_規格變更通知_2026-11-20.pdf\")\nwith pdfplumber.open(p) as pdf:\n    print(\"pages\", len(pdf.pages), \"metadata\", pdf.metadata)\n    for i,page in enumerate(pdf.pages,1):\n        print(f\"\\n===== PAGE {i} size={page.width}x{page.height} =====\")\n        print(page.extract_text(x_tolerance=2,y_tolerance=3) or \"\")\n        tables=page.extract_tables()\n        print(\"TABLES\",len(tables))\n        for j,t in enumerate(tables):\n            print(\"TABLE\",j)\n            for row in t: print(\" || \".join((c or \"\").replace(\"\\n\",\" / \") for c in row))\n'@; & $py -c $code",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 20000
+      }
+    },
+    {
+      "line_no": 84,
+      "timestamp": "2026-12-18T09:58:40.827Z",
+      "call_id": "call_4c60c726322e4c67a5d4fdcc",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "python -c \"from datetime import date,timedelta; s=date(2026,11,30); print('air',s+timedelta(days=6),'sea',s+timedelta(days=25)); air=600*24+600*24*.15; sea=max(600*9,6000)+1850; print('air',air,'sea',sea,'delta',sea-air,'pct',(air-sea)/air*100,'sea_ratio',sea/air*100); print('late_by',(date(2026,12,25)-date(2026,12,10)).days,'vs_air_delta',(date(2026,12,25)-date(2026,12,6)).days)\"",
+        "workdir": "<WORKSPACE>"
+      }
+    }
+  ],
+  "tool_outputs": [
+    {
+      "line_no": 17,
+      "timestamp": "2026-12-18T09:57:31.673Z",
+      "call_id": "call_443bd395a1cb4f888e4812ab",
+      "chars": 1023,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: c33402\nWall time: 0.6699 seconds\nProcess exited with code 0\nOriginal token count: 280\nOutput:\n\r\nMode  Length LastWriteTime            Name\r\n----  ------ -------------            ----\r\n-ar--   1071 2026/12/18 下午 05:47:41 00_README_SYNTHETIC.md\r\n-ar--   1377 2026/12/18 下午 05:47:41 01_需求備忘_北極星方案.md\r\n-ar--  37469 2026/12/18 下午 05:47:41 02_方案C規格_v2_舊版.docx\r\n-ar--  37689 2026/12/18 下午 05:47:41 03_方案C規格_v3.docx\r\n-ar-- 124512 2026/12/18 下午 05:47:41 04_規格變更通知_2026-11-20.pdf\r\n-ar--    687 2026/1"
+    },
+    {
+      "line_no": 24,
+      "timestamp": "2026-12-18T09:57:36.516Z",
+      "call_id": "call_661900258872424295a992d3",
+      "chars": 6250,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 69cb31\nWall time: 0.6566 seconds\nProcess exited with code 0\nOriginal token count: 2575\nOutput:\n\n===== 00_README_SYNTHETIC.md =====\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\n\n# 合成辦公語料包使用說明\n\n本資料夾內所有檔案均為受控的合成測試資料，用於辦公文件處理與檢索情境之測試。所有公司、人名、單號、日期、金額、規格、地址與聯絡方式均為虛構，不含任何真實客戶、供應商或員工資料，亦不屬敏感資料。\n\n## 資料性質\n\n- 全部文件均為人工合成產生，無密碼保護，且不含外部連結。\n- 文件刻意保留實務上可能並存的舊版、新版、供應商變更通知、待回報測試與跨專案資料。\n- 使用時請依文件名稱、版本、日期、生效條件及適用範圍區分資料效力，勿將舊版或他案內容逕行套用。\n\n## 檔案範圍\n\n- `01` 至 `05`：北極星生活用品社需求背景、方案 C 規格版本、包材變更通知與樣品紀錄。\n- `06` 至 `11`：報價、"
+    },
+    {
+      "line_no": 31,
+      "timestamp": "2026-12-18T09:57:41.289Z",
+      "call_id": "call_943f4c7191664c058215fad9",
+      "chars": 185,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 925b23\nWall time: 0.4440 seconds\nProcess exited with code 0\nOriginal token count: 21\nOutput:\n3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]\r\n"
+    },
+    {
+      "line_no": 38,
+      "timestamp": "2026-12-18T09:57:44.430Z",
+      "call_id": "call_6f649af9f49d423b9fd99c57",
+      "chars": 174,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: dc7cdf\nWall time: 0.4927 seconds\nProcess exited with code 0\nOriginal token count: 18\nOutput:\nopenpyxl False\r\ndocx False\r\nfitz False\r\npdfplumber False\r\npypdf False\r\n"
+    },
+    {
+      "line_no": 45,
+      "timestamp": "2026-12-18T09:57:51.158Z",
+      "call_id": "call_39c4eea1058340c69a9710c3",
+      "chars": 276,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 5446f2\nWall time: 2.4634 seconds\nProcess exited with code 0\nOriginal token count: 44\nOutput:\npdftotext => (none)\r\nmutool => (none)\r\nqpdf => (none)\r\nsoffice => (none)\r\nlibreoffice => (none)\r\npython => <SYSTEM_PYTHON>\\python.exe\r\n"
+    },
+    {
+      "line_no": 52,
+      "timestamp": "2026-12-18T09:57:53.447Z",
+      "call_id": "call_357840ce8ece40c1b6f45fea",
+      "chars": 1651,
+      "is_error_heuristic": false,
+      "output_preview": "[{\"type\": \"input_text\", \"text\": \"Wall time: 0.0938 seconds\\nOutput:\"}, {\"type\": \"input_text\", \"text\": \"Workspace dependencies are available for this local desktop thread.\\n\\n### Workspace Dependencies\\nUse these bundled paths for sheets, slides, documents, PDFs, images, or browser automation:\\n- Bundle version: `26.1216.11921`\\n- Git executable: `<PRIMARY_RUNTIME>\\\\dependencies\\\\native\\\\git\\\\cmd\\\\git.exe`\\"
+    },
+    {
+      "line_no": 59,
+      "timestamp": "2026-12-18T09:58:01.515Z",
+      "call_id": "call_5792275e824443c493bb7d0a",
+      "chars": 250,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: fadbbb\nWall time: 0.3278 seconds\nProcess exited with code 0\nOriginal token count: 37\nOutput:\n3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)]\r\nopenpyxl True\r\ndocx True\r\nfitz False\r\npdfplumber True\r\npypdf True\r\npandas True\r\n"
+    },
+    {
+      "line_no": 66,
+      "timestamp": "2026-12-18T09:58:08.353Z",
+      "call_id": "call_417091385f8c42b8b8ab9035",
+      "chars": 5481,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 13ac46\nWall time: 0.8676 seconds\nProcess exited with code 0\nOriginal token count: 2156\nOutput:\n\r\n==================== 06_供應商報價單_QT-261118.xlsx ====================\r\n-- data_only=False sheets=['供應商報價單']\r\n## sheet='供應商報價單' state=visible max_row=12 max_col=8\r\nA1='SYNTHETIC BENCHMARK FIXTURE — 非真實資料'\r\nA2='供應商報價單'\r\nA3='報價單號' | C3='QT-261118' | E3='報價日' | G3='2026-11-18'\r\nA4='供應商' | C4='森丘展示製作股份有限公司（虛構）' | G4='新台幣（TWD）'\r\nA5='客戶' | C5='北極星生活用品社（虛構）' | G5='展示架方案 C'\r\nA6='付款條件' | C6='月結 30 天' | "
+    },
+    {
+      "line_no": 73,
+      "timestamp": "2026-12-18T09:58:18.167Z",
+      "call_id": "call_8fca0912122c4958a4035a35",
+      "chars": 2959,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 449667\nWall time: 0.5560 seconds\nProcess exited with code 0\nOriginal token count: 1237\nOutput:\n\r\n======================== 02_方案C規格_v2_舊版.docx ========================\r\nP0: SYNTHETIC BENCHMARK FIXTURE — 非真實資料\r\nP1: 北極星生活用品社｜展示架方案 C\r\nP2: 規格書 v2（舊版，已失效）\r\nP4: 1. 適用狀態\r\nP5: 本文件為舊版 v2，僅供版本追溯與歷史歸檔查閱，不得作為採購、生產、包裝或驗收依據。自 2026-10-01 起，本文件全部內容失效，並由《方案 C 規格書 v3》取代。\r\nP6: 2. 舊版主要規格（已失效）\r\nP7: 本頁所列數值均屬已失效 v2 內容，不得與現行 v3 或後續有效變更通知混用。\r\n-- TABLE 0 rows=1 cols=1\r\nR0: 舊版文件｜本規格書自 2026-10-01 起失效，並由《方案 C 規格書 v3"
+    },
+    {
+      "line_no": 80,
+      "timestamp": "2026-12-18T09:58:24.123Z",
+      "call_id": "call_0fec5619b0194b62b36a18fd",
+      "chars": 1636,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: d714c8\nWall time: 0.6333 seconds\nProcess exited with code 0\nOriginal token count: 686\nOutput:\npages 1 metadata {'Author': 'Synthetic Benchmark Fixture', 'CreationDate': \"D:20261201000000+00'00'\", 'Creator': 'Synthetic Benchmark Fixture', 'Keywords': 'SYNTHETIC BENCHMARK FIXTURE — 非真實資料', 'ModDate': \"D:20261201000000+00'00'\", 'Producer': 'Synthetic Benchmark Fixture', 'Subject': 'SYNTHETIC BENCHMARK FIXTURE — 非真實資料', 'Title': '規格變更通知 2026-11-20｜方案 C 彩盒用紙', 'Trapped': 'False'}\r\n\r\n===== P"
+    },
+    {
+      "line_no": 87,
+      "timestamp": "2026-12-18T09:58:41.603Z",
+      "call_id": "call_4c60c726322e4c67a5d4fdcc",
+      "chars": 248,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: fe147e\nWall time: 0.4490 seconds\nProcess exited with code 0\nOriginal token count: 37\nOutput:\nair 2026-12-06 sea 2026-12-25\r\nair 16560.0 sea 7850 delta -8710.0 pct 52.59661835748793 sea_ratio 47.40338164251207\r\nlate_by 15 vs_air_delta 19\r\n"
+    }
+  ],
+  "ckrs_tool_evidence": [],
+  "ckrs_routed": false,
+  "suspicious_access_heuristic": [],
+  "answer": "以目前「北極星方案 C」的 2026 年有效文件計算，**改走海運可省新台幣 8,710 元，但會晚 19 天到貨，且錯過通路補貨截止日**。\n\n### 運費與到貨日比較\n\n| 項目 | 現行空運 | 改走海運 | 變化 |\n|---|---:|---:|---:|\n| 計費重量 | 600 kg | 600 kg | — |\n| 基本運費 | 600 × 24＝14,400 元 | 600 × 9＝5,400 元，未達最低收費，以 **6,000 元**計 | — |\n| 燃油附加費 | 14,400 × 15%＝2,160 元 | 0 元 | — |\n| 港口費用 | 不適用 | 1,850 元 | — |\n| **物流運費合計** | **16,560 元** | **7,850 元** | **減少 8,710 元（約 52.6%）** |\n| door-to-door 日數 | 6 日 | 25 日 | 增加 19 日 |\n| **預估到貨日** | **2026-12-06** | **2026-12-25** | **延後 19 天** |\n\n### 到貨日推算\n\n貨物可出運日是 **2026-11-30**，依規則出運日不計入，從 **12-01 起算第 1 日**：\n\n- 空運第 6 日：**2026-12-06**\n- 海運第 25 日：**2026-12-25**\n\n通路補貨／上架截止日為 **2026-12-10**：\n\n- 空運預估到貨日比截止日早 4 天，符合檔期。\n- 海運預估到貨日比截止日晚 **15 天**；依出貨時程規則，延後到貨不保留檔期，因此**改走海運會直接錯過本次補貨／上架檔期**。\n\n### 依據與注意事項\n\n- 採購單目前明載選用**空運**：[07_採購單_PO-261121.docx](<AUTHORIZED_CORPUS_ROOT>/07_採購單_PO-261121.docx)\n- 海運費率與最低收費取自：[09_物流報價_2026.xlsx](<AUTHORIZED_CORPUS_ROOT>/09_物流報價_2026.xlsx)\n- 到貨日算法取自：[10_出貨時程.md](<AUTHORIZED_CORPUS_ROOT>/10_出貨時程.md)\n- 不能用 2025 年歸檔案的「海運 15 元/kg、20 日」，也不能用方案 B 的「16 元/kg、燃油 5%、最低 5,000 元、18 日」。\n- 彩盒變更為 400 gsm 本色牛皮紙，不影響物流報價所列的 600 kg 計費重量，也不改變採購金額 2,500,000 元。\n- 另外，截至文件所載 **2026-12-05**，防潑水測試尚無正式報告與合格判定；實際能否出運仍取決於正式測試結果。",
+  "assistant_message_count": 2,
+  "event_count": 95,
+  "parse_error_count": 0
+}

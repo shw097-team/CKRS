@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-18T10:18:33.539602+00:00",
+  "scope_id": "polaris-paper-2026-12-18",
+  "query": "gsm",
+  "roots": [
+    {
+      "root_id": "polaris-office-docs",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "explicit user-authorized folder polaris-office-docs-2026-12",
+      "evidence_ref": "user request 2026-12-18",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "gsm",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 2,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "polaris-office-docs",
+          "family": "knowledge",
+          "path": "91_會議記錄_方案B.md",
+          "line": 16,
+          "column": 39
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-office-docs",
+          "family": "knowledge",
+          "path": "90_歸檔_2025_舊專案.md",
+          "line": 20,
+          "column": 22
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ]
+}

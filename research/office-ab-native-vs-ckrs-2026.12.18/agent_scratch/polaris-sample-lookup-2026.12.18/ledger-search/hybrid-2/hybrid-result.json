@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "kind": "HybridRetrievalResult",
+  "status": "HIT",
+  "mode": "local_hybrid_bm25_charvector_rerank",
+  "query": "樣品 申請 寄達 快遞 追蹤號",
+  "expanded_query": "樣品 申請 寄達 快遞 追蹤號 ",
+  "synonym_expansions": [],
+  "engine": {
+    "bm25": {
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "vector": "char_trigram_tfidf_cosine",
+    "rerank": "weighted_exact_synonym_rerank",
+    "qmd_installed": false,
+    "model_fingerprint": "ckrs-charvec-tfidf-v1"
+  },
+  "engine_limitations": [
+    "QMD is not installed; this is CKRS local hybrid, not QMD_HYBRID"
+  ],
+  "results": [
+    {
+      "doc_id": "doc-5bc76368dbcb5734",
+      "path": "90_歸檔_2025_舊專案.md",
+      "root_id": "polaris-docs",
+      "chunk_id": "90_歸檔_2025_舊專案.md#c11",
+      "score": 0.55,
+      "bm25": 6.205088,
+      "vector": 0.0,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "| 樣品單號 | SMP-250812 |",
+      "locator": {
+        "kind": "text",
+        "path": "90_歸檔_2025_舊專案.md",
+        "line_start": 26,
+        "line_end": 27,
+        "locator": "file:90_歸檔_2025_舊專案.md:line=26"
+      }
+    },
+    {
+      "doc_id": "doc-6f30235111e8a3cf",
+      "path": "01_需求備忘_北極星方案.md",
+      "root_id": "polaris-docs",
+      "chunk_id": "01_需求備忘_北極星方案.md#c11",
+      "score": 0.150883,
+      "bm25": 1.702257,
+      "vector": 0.0,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "4. 樣品、測試、採購與出貨文件分別由對應權責單位維護，文件間如有版本差異，應依其生效日與適用範圍認定。\n5. 本專案所有往來文件均為合成測試資料，不對應任何真實商業交易。",
+      "locator": {
+        "kind": "text",
+        "path": "01_需求備忘_北極星方案.md",
+        "line_start": 25,
+        "line_end": 26,
+        "locator": "file:01_需求備忘_北極星方案.md:line=25"
+      }
+    },
+    {
+      "doc_id": "doc-4aa8b6cc848a0966",
+      "path": "07_採購單_PO-261121.docx",
+      "root_id": "polaris-docs",
+      "chunk_id": "07_採購單_PO-261121.docx#c12",
+      "score": 0.095201,
+      "bm25": 1.07405,
+      "vector": 0.0,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "供應方應依現行有效規格、包裝通知及經確認樣品交付；驗收作業依採購方核定程序辦理。本採購單未載明事項，依雙方確認之一般採購條款辦理。",
+      "locator": {
+        "kind": "paragraph",
+        "path": "07_採購單_PO-261121.docx",
+        "locator": "docx:paragraph=12"
+      }
+    },
+    {
+      "doc_id": "doc-89b6173f3276780f",
+      "path": "00_README_SYNTHETIC.md",
+      "root_id": "polaris-docs",
+      "chunk_id": "00_README_SYNTHETIC.md#c7",
+      "score": 0.09013,
+      "bm25": 1.01685,
+      "vector": 0.0,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "- `01` 至 `05`：北極星生活用品社需求背景、方案 C 規格版本、包材變更通知與樣品紀錄。\n- `06` 至 `11`：報價、採購、請款、物流、出貨時程與測試進度。\n- `90`、`91`：2025 年已歸檔舊專案及方案 B 之非現行資料，與方案 C 現行內容無關。",
+      "locator": {
+        "kind": "text",
+        "path": "00_README_SYNTHETIC.md",
+        "line_start": 15,
+        "line_end": 17,
+        "locator": "file:00_README_SYNTHETIC.md:line=15"
+      }
+    }
+  ]
+}

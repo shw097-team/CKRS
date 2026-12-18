@@ -1,0 +1,7 @@
+{
+  "ok": false,
+  "error": {
+    "code": "MATURE_FORMAT_UNSUPPORTED",
+    "message": "mature parser 只處理 PDF/DOCX/XLSX/PPTX：.csv"
+  }
+}

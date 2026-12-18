@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scope_id": "polaris-office-docs-2026-12",
+  "allowed_base": "<VISUALIZATION_ROOT>",
+  "roots": [
+    {
+      "root_id": "polaris-office-docs-2026-12",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "使用者指定之 polaris-office-docs-2026-12 本機資料夾",
+      "enabled": true,
+      "authorized": true,
+      "evidence_ref": "user request 2026-12-18 本回合指定資料夾",
+      "path": "polaris-office-docs-2026-12",
+      "kind": "directory"
+    }
+  ]
+}

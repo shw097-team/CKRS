@@ -1,0 +1,462 @@
+{
+  "rollout_file": "<VISUALIZATION_ROOT>\\office-ab-control-2026.12.18\\03_runs\\R18_native_Q5_r2\\rollout.jsonl",
+  "rollout_sha256": "64cb544b6a2953ac9528a513bf0c6911452638a667b358ba8d2d4d32414f796a",
+  "rollout_bytes": 571764,
+  "session_meta": {
+    "session_id": "01a288af-c721-72e1-85c7-c6667d2ada81",
+    "parent_thread_id": "01a2886e-c712-78e1-b84f-9e51817c5d64",
+    "cwd": "<WORKSPACE>",
+    "model_provider": "desktop_router",
+    "agent_nickname": "Herschel",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a2886e-c712-78e1-b84f-9e51817c5d64",
+          "depth": 1,
+          "agent_path": null,
+          "agent_nickname": "Herschel",
+          "agent_role": null
+        }
+      }
+    },
+    "cli_version": "0.178.0-alpha.5"
+  },
+  "turn_context": {
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "effort": "high",
+    "cwd": "<WORKSPACE>",
+    "approval_policy": "on-request",
+    "permission_profile": {
+      "type": "managed",
+      "file_system": {
+        "type": "restricted",
+        "entries": [
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "root"
+              }
+            },
+            "access": "read"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>"
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>"
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "slash_tmp"
+              }
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "tmpdir"
+              }
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.git"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.git"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.agents"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.agents"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.codex"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.codex"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.aws"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.aws"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          }
+        ]
+      },
+      "network": "restricted"
+    },
+    "collaboration_mode": null
+  },
+  "developer_ckrs_plugin_instruction": false,
+  "base_skill_list_contains_ckrs": true,
+  "usage": {
+    "input_tokens": 849231,
+    "cached_input_tokens": 785024,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 13230,
+    "reasoning_output_tokens": 3518,
+    "total_tokens": 862461
+  },
+  "task_complete": {
+    "timestamp": "2026-12-18T10:28:42.689Z",
+    "started_at": 1797589550,
+    "completed_at": 1797589722,
+    "duration_ms": 171760,
+    "time_to_first_token_ms": 6323
+  },
+  "tool_call_count": 16,
+  "tool_calls": [
+    {
+      "line_no": 12,
+      "timestamp": "2026-12-18T10:25:57.299Z",
+      "call_id": "call_e0db1d7ed7474a02b97d14a6",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -LiteralPath '<AUTHORIZED_CORPUS_ROOT>' -Recurse -Force | Select-Object FullName, Length, LastWriteTime, PSIsContainer | Format-Table -AutoSize | Out-String -Width 400",
+        "max_output_tokens": 20000
+      }
+    },
+    {
+      "line_no": 19,
+      "timestamp": "2026-12-18T10:26:02.496Z",
+      "call_id": "call_fac6573086b34de186d58245",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$dir = '<AUTHORIZED_CORPUS_ROOT>'\nforeach ($f in @('00_README_SYNTHETIC.md','01_需求備忘_北極星方案.md','05_樣品申請紀錄.csv','10_出貨時程.md','11_測試進度.md','90_歸檔_2025_舊專案.md','91_會議記錄_方案B.md','CORPUS_MANIFEST.json')) {\n  Write-Output \"===== $f =====\"\n  Get-Content -LiteralPath (Join-Path $dir $f) -Raw -Encoding UTF8\n  Write-Output \"\"\n}",
+        "max_output_tokens": 30000
+      }
+    },
+    {
+      "line_no": 26,
+      "timestamp": "2026-12-18T10:26:08.996Z",
+      "call_id": "call_3594377127914d50b6d5be69",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$ErrorActionPreference='Continue'\nGet-Command python, python3, py, pdftotext -ErrorAction SilentlyContinue | Select-Object Name, Source | Format-Table -AutoSize\npython --version 2>&1\npython -c \"import pypdf, fitz; print('pypdf/fitz ok')\" 2>&1\npython -c \"import docx, openpyxl; print('docx/openpyxl ok')\" 2>&1",
+        "max_output_tokens": 10000
+      }
+    },
+    {
+      "line_no": 33,
+      "timestamp": "2026-12-18T10:26:14.071Z",
+      "call_id": "call_330d406e8e3241ca83267787",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "python -m pip list 2>&1 | Select-Object -First 80",
+        "max_output_tokens": 10000
+      }
+    },
+    {
+      "line_no": 40,
+      "timestamp": "2026-12-18T10:26:22.697Z",
+      "call_id": "call_40a4df5ad1ad46af9552271a",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$dir = '<AUTHORIZED_CORPUS_ROOT>'\nAdd-Type -AssemblyName System.IO.Compression.FileSystem\nforeach ($f in Get-ChildItem -LiteralPath $dir -Include *.docx,*.xlsx -File) {\n  Write-Output \"===== $($f.Name) =====\"\n  $zip = [System.IO.Compression.ZipFile]::OpenRead($f.FullName)\n  $zip.Entries | ForEach-Object { \"{0}`t{1}\" -f $_.FullName, $_.Length }\n  $zip.Dispose()\n  Write-Output \"\"\n}",
+        "max_output_tokens": 20000
+      }
+    },
+    {
+      "line_no": 47,
+      "timestamp": "2026-12-18T10:26:30.629Z",
+      "call_id": "call_df76afd1d49e4bfe9609d2a7",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$code = @'\nimport zipfile, re, sys, os, xml.etree.ElementTree as ET\nd = r\"<AUTHORIZED_CORPUS_ROOT>\"\nW = \"{http://schemas.openxmlformats.org/wordprocessingml/2006/main}\"\n\ndef docx_text(path):\n    z = zipfile.ZipFile(path)\n    out = []\n    for name in [\"word/header1.xml\", \"word/document.xml\", \"word/footer1.xml\", \"customXml/item1.xml\"]:\n        if name not in z.namelist(): continue\n        root = ET.fromstring(z.read(name))\n        out.append(f\"--- {name} ---\")\n        body = root.find(W+\"body\") if root.find(W+\"body\") is not None else root\n        for el in body.iter():\n            if el.tag == W+\"p\":\n                txt = \"\".join(t.text or \"\" for t in el.iter(W+\"t\"))\n                if txt.strip(): out.append(txt)\n            elif el.tag == W+\"tbl\":\n                pass\n        # tables handled by paragraph iteration inside iter (paragraphs inside tables included)\n    # core props\n    for name in [\"docProps/core.xml\", \"docProps/app.xml\"]:\n        if name in z.namelist():\n            out.append(f\"--- {name} ---\")\n            out.append(re.sub(r\"\\s+\", \" \", z.read(name).decode(\"utf-8\", \"ignore\"))[:1200])\n    return \"\\n\".join(out)\n\nfor fn in [\"02_方案C規格_v2_舊版.docx\", \"03_方案C規格_v3.docx\", \"07_採購單_PO-261121.docx\"]:\n    print(\"=\"*20, fn, \"=\"*20)\n    print(docx_text(os.path.join(d, fn)))\n    print()\n'@\n$code | python -X utf8 -",
+        "max_output_tokens": 40000
+      }
+    },
+    {
+      "line_no": 54,
+      "timestamp": "2026-12-18T10:26:41.365Z",
+      "call_id": "call_7f7f2716b3ee4c089cb48989",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$code = @'\nimport zipfile, re, os, xml.etree.ElementTree as ET\nd = r\"<AUTHORIZED_CORPUS_ROOT>\"\nNS = \"{http://schemas.openxmlformats.org/spreadsheetml/2006/main}\"\n\ndef dump_xlsx(path):\n    z = zipfile.ZipFile(path)\n    wb = ET.fromstring(z.read(\"xl/workbook.xml\"))\n    rels = ET.fromstring(z.read(\"xl/_rels/workbook.xml.rels\"))\n    relmap = {r.attrib[\"Id\"]: r.attrib[\"Target\"] for r in rels}\n    shared = []\n    if \"xl/sharedStrings.xml\" in z.namelist():\n        ss = ET.fromstring(z.read(\"xl/sharedStrings.xml\"))\n        for si in ss.findall(NS+\"si\"):\n            shared.append(\"\".join(t.text or \"\" for t in si.iter(NS+\"t\")))\n    for sh in wb.find(NS+\"sheets\"):\n        name = sh.attrib[\"name\"]\n        rid = sh.attrib[\"{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id\"]\n        target = relmap[rid]\n        if not target.startswith(\"xl/\"): target = \"xl/\" + target.lstrip(\"/\")\n        root = ET.fromstring(z.read(target))\n        print(f\"--- sheet: {name} ({target}) ---\")\n        for row in root.iter(NS+\"row\"):\n            vals = []\n            for c in row.findall(NS+\"c\"):\n                ref = c.attrib.get(\"r\",\"\")\n                t = c.attrib.get(\"t\",\"n\")\n                f = c.find(NS+\"f\")\n                v = c.find(NS+\"v\")\n                isel = c.find(NS+\"is\")\n                if t == \"s\" and v is not None:\n                    val = shared[int(v.text)]\n                elif t == \"inlineStr\" and isel is not None:\n                    val = \"\".join(x.text or \"\" for x in isel.iter(NS+\"t\"))\n                elif v is not None:\n                    val = v.text\n                else:\n                    val = \"\"\n                if f is not None:\n                    val = f\"FORMULA[{f.text}] => {val}\"\n                if val != \"\":\n                    vals.append(f\"{ref}={val!r}\")\n            if vals: print(\" | \".join(vals))\n        # comments / hyperlinks / defined names\n    for n in z.namelist():\n        if \"comment\" in n.lower():\n            print(\"COMMENTS PART:\", n, z.read(n)[:2000])\n\nfor fn in [\"06_供應商報價單_QT-261118.xlsx\", \"08_十月請款明細.xlsx\", \"09_物流報價_2026.xlsx\"]:\n    print(\"=\"*20, fn, \"=\"*20)\n    dump_xlsx(os.path.join(d, fn))\n    print()\n'@\n$code | python -X utf8 -",
+        "max_output_tokens": 30000
+      }
+    },
+    {
+      "line_no": 61,
+      "timestamp": "2026-12-18T10:26:50.589Z",
+      "call_id": "call_14240cc2cc834df184be2fcd",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$code = @'\nimport zipfile, re, os, xml.etree.ElementTree as ET\nd = r\"<AUTHORIZED_CORPUS_ROOT>\"\nNS = \"{http://schemas.openxmlformats.org/spreadsheetml/2006/main}\"\n\ndef dump_xlsx(path):\n    z = zipfile.ZipFile(path)\n    wb = ET.fromstring(z.read(\"xl/workbook.xml\"))\n    rels = ET.fromstring(z.read(\"xl/_rels/workbook.xml.rels\"))\n    relmap = {r.attrib[\"Id\"]: r.attrib[\"Target\"] for r in rels}\n    shared = []\n    if \"xl/sharedStrings.xml\" in z.namelist():\n        ss = ET.fromstring(z.read(\"xl/sharedStrings.xml\"))\n        for si in ss.findall(NS+\"si\"):\n            shared.append(\"\".join(t.text or \"\" for t in si.iter(NS+\"t\")))\n    for sh in wb.find(NS+\"sheets\"):\n        name = sh.attrib[\"name\"]\n        rid = sh.attrib[\"{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id\"]\n        target = relmap[rid].lstrip(\"/\")\n        if not target.startswith(\"xl/\"): target = \"xl/\" + target\n        root = ET.fromstring(z.read(target))\n        print(f\"--- sheet: {name} ({target}) ---\")\n        for row in root.iter(NS+\"row\"):\n            vals = []\n            for c in row.findall(NS+\"c\"):\n                ref = c.attrib.get(\"r\",\"\")\n                t = c.attrib.get(\"t\",\"n\")\n                f = c.find(NS+\"f\")\n                v = c.find(NS+\"v\")\n                isel = c.find(NS+\"is\")\n                if t == \"s\" and v is not None:\n                    val = shared[int(v.text)]\n                elif t == \"inlineStr\" and isel is not None:\n                    val = \"\".join(x.text or \"\" for x in isel.iter(NS+\"t\"))\n                elif v is not None:\n                    val = v.text\n                else:\n                    val = \"\"\n                if f is not None:\n                    val = f\"FORMULA[{f.text}] => {val}\"\n                if val != \"\":\n                    vals.append(f\"{ref}={val!r}\")\n            if vals: print(\" | \".join(vals))\n    for n in z.namelist():\n        if \"comment\" in n.lower():\n            print(\"COMMENTS PART:\", n, z.read(n)[:2000])\n\nfor fn in [\"06_供應商報價單_QT-261118.xlsx\", \"08_十月請款明細.xlsx\", \"09_物流報價_2026.xlsx\"]:\n    print(\"=\"*20, fn, \"=\"*20)\n    dump_xlsx(os.path.join(d, fn))\n    print()\n'@\n$code | python -X utf8 -",
+        "max_output_tokens": 30000
+      }
+    },
+    {
+      "line_no": 68,
+      "timestamp": "2026-12-18T10:26:58.364Z",
+      "call_id": "call_ea2c9e89525a478f8e142459",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$code = @'\nimport re, zlib, os\np = r\"<AUTHORIZED_CORPUS_ROOT>\\04_規格變更通知_2026-11-20.pdf\"\ndata = open(p, \"rb\").read()\nprint(\"size\", len(data), data[:20])\n# print non-stream skeleton briefly\nstreams = list(re.finditer(rb\"stream\\r?\\n\", data))\nprint(\"num stream markers\", len(streams))\nfor i,m in enumerate(streams):\n    start = m.end()\n    end = data.find(b\"endstream\", start)\n    raw = data[start:end]\n    # preceding dict\n    dict_start = data.rfind(b\"<<\", 0, m.start())\n    d = data[dict_start:m.start()].decode(\"latin-1\", \"replace\")\n    d = re.sub(r\"\\s+\", \" \", d)[:300]\n    print(f\"--- stream {i} len={len(raw)} dict={d}\")\n    try:\n        dec = zlib.decompress(raw.rstrip(b\"\\r\\n\"))\n        print(\"   decompressed\", len(dec), \"bytes; head:\", dec[:200])\n    except Exception as e:\n        print(\"   not zlib:\", e, raw[:80])\n# search raw & decompressed for keywords bytes? (Chinese encoded, so print decompressed snippets)\nfor i,m in enumerate(streams):\n    start = m.end(); end = data.find(b\"endstream\", start); raw = data[start:end]\n    try:\n        dec = zlib.decompress(raw.rstrip(b\"\\r\\n\"))\n        if b\"BT\" in dec or b\"Tj\" in dec or b\"TJ\" in dec:\n            print(f\"\\n===== content stream {i} (first 4000 chars) =====\")\n            print(dec[:4000].decode(\"latin-1\", \"replace\"))\n            break\n    except Exception:\n        pass\n'@\n$code | python -X utf8 -",
+        "max_output_tokens": 20000
+      }
+    },
+    {
+      "line_no": 75,
+      "timestamp": "2026-12-18T10:27:07.047Z",
+      "call_id": "call_627337c2ca744578878b30fe",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$code = @'\nimport re, zlib, base64\np = r\"<AUTHORIZED_CORPUS_ROOT>\\04_規格變更通知_2026-11-20.pdf\"\ndata = open(p, \"rb\").read()\n\n# Parse xref\nm = re.search(rb\"startxref\\s+(\\d+)\\s+%%EOF\", data)\nprint(\"startxref\", m.group(1))\noff = int(m.group(1))\nxref = data[off:]\nprint(xref[:200])\nlines = xref.split(b\"\\n\")\nheader = lines[0].split()\nstart, count = int(header[0]), int(header[1])\noffsets = {}\nidx = 2\nfor i in range(count):\n    parts = lines[idx].split(); idx += 1\n    if len(parts)==3 and parts[2]==b\"n\":\n        offsets[i] = int(parts[0])\n\ndef get_obj(n):\n    o = offsets[n]\n    end = data.find(b\"endobj\", o)\n    seg = data[o:end]\n    return seg\n\nobjs = {}\nfor n in offsets:\n    seg = get_obj(n)\n    objs[n] = seg\n    head = seg[:250].replace(b\"\\n\", b\" \")\n    print(n, len(seg), head[:230])\n'@\n$code | python -X utf8 -",
+        "max_output_tokens": 20000
+      }
+    },
+    {
+      "line_no": 82,
+      "timestamp": "2026-12-18T10:27:19.180Z",
+      "call_id": "call_90ae6237f1ce453fbf14f9fe",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$code = @'\nimport re, zlib, base64, sys\np = r\"<AUTHORIZED_CORPUS_ROOT>\\04_規格變更通知_2026-11-20.pdf\"\ndata = open(p, \"rb\").read()\nm = re.search(rb\"startxref\\s+(\\d+)\\s+%%EOF\", data)\noff = int(m.group(1))\nlines = data[off:].split(b\"\\n\")\nstart, count = map(int, lines[1].split())\noffsets = {}\nfor i in range(count):\n    parts = lines[2+i].split()\n    if len(parts)==3 and parts[2]==b\"n\":\n        offsets[i] = int(parts[0])\n\ndef apply_filters(raw, dictbytes):\n    filters = []\n    fm = re.search(rb\"/Filter\\s*(\\[[^\\]]*\\]|/\\w+)\", dictbytes)\n    if fm:\n        filters = re.findall(rb\"/(\\w+)\", fm.group(1))\n    out = raw\n    for f in filters:\n        if f == b\"ASCII85Decode\":\n            s = out.strip()\n            if not s.endswith(b\"~>\"): s = s + b\"~>\"\n            out = base64.a85decode(s, adobe=True)\n        elif f == b\"FlateDecode\":\n            out = zlib.decompress(out)\n    return filters, out\n\nfor n in sorted(offsets):\n    o = offsets[n]\n    seg_end = data.find(b\"endobj\", o)\n    seg = data[o:seg_end]\n    dict_end = seg.find(b\"stream\")\n    if dict_end == -1:\n        dictb = seg[:seg.find(b\"obj\")+3+600]\n        print(f\"OBJ {n}:\", seg[:600].decode(\"latin-1\", \"replace\").replace(\"\\n\", \" \"))\n        continue\n    dictb = seg[:dict_end]\n    lm = re.search(rb\"/Length\\s+(\\d+)\", dictb)\n    if not lm:\n        print(\"no length\", n); continue\n    L = int(lm.group(1))\n    sstart = dict_end + len(b\"stream\")\n    if data[o+sstart:o+sstart+2] == b\"\\r\\n\": sstart += 2\n    elif data[o+sstart] == 13: sstart += 1\n    elif data[o+sstart] == 10: sstart += 1\n    raw = data[o+sstart:o+sstart+L]\n    print(f\"OBJ {n}: stream len={L}, dict={dictb.decode('latin-1','replace').replace(chr(10),' ')}\")\n    try:\n        filters, dec = apply_filters(raw, dictb)\n        print(\"  filters\", filters, \"decoded len\", len(dec), \"head\", dec[:80])\n        if b\"BT\" in dec or b\"Tj\" in dec or b\"TJ\" in dec:\n            print(\"  ==== CONTENT STREAM ====\")\n            print(dec.decode(\"latin-1\", \"replace\"))\n    except Exception as e:\n        print(\"  decode error\", repr(e), \"raw head\", raw[:50])\n'@\n$code | python -X utf8 -",
+        "max_output_tokens": 40000
+      }
+    },
+    {
+      "line_no": 89,
+      "timestamp": "2026-12-18T10:27:38.921Z",
+      "call_id": "call_0e054e0b5b5940d3b029ccb6",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$code = @'\nimport re, zlib, base64\np = r\"<AUTHORIZED_CORPUS_ROOT>\\04_規格變更通知_2026-11-20.pdf\"\ndata = open(p, \"rb\").read()\n# parse xref\nm = re.search(rb\"startxref\\s+(\\d+)\\s+%%EOF\", data)\noff = int(m.group(1)); lines = data[off:].split(b\"\\n\"); start, count = map(int, lines[1].split())\noffsets = {}\nfor i in range(count):\n    parts = lines[2+i].split()\n    if len(parts)==3 and parts[2]==b\"n\": offsets[i] = int(parts[0])\ndef get_stream(n):\n    o = offsets[n]; seg_end = data.find(b\"endobj\", o); seg = data[o:seg_end]\n    dict_end = seg.find(b\"stream\"); dictb = seg[:dict_end]\n    L = int(re.search(rb\"/Length\\s+(\\d+)\", dictb).group(1))\n    sstart = dict_end + 6\n    if data[o+sstart:o+sstart+2] == b\"\\r\\n\": sstart += 2\n    elif data[o+sstart:sstart+1] in (b\"\\r\", b\"\\n\"): sstart += 1\n    raw = data[o+sstart:o+sstart+L]\n    fm = re.search(rb\"/Filter\\s*(\\[[^\\]]*\\]|/\\w+)\", dictb)\n    filters = re.findall(rb\"/(\\w+)\", fm.group(1)) if fm else []\n    out = raw\n    for f in filters:\n        if f == b\"ASCII85Decode\":\n            s = out.strip()\n            if not s.endswith(b\"~>\"): s += b\"~>\"\n            out = base64.a85decode(s, adobe=True)\n        elif f == b\"FlateDecode\":\n            out = zlib.decompress(out)\n    return out\n\ndef parse_cmap(cm):\n    txt = cm.decode(\"latin-1\")\n    mp = {}\n    for block in re.findall(r\"beginbfchar(.*?)endbfchar\", txt, re.S):\n        for a,b in re.findall(r\"<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>\", block):\n            mp[int(a,16)] = bytes.fromhex(b).decode(\"utf-16-be\")\n    for block in re.findall(r\"beginbfrange(.*?)endbfrange\", txt, re.S):\n        for line in block.strip().splitlines():\n            m = re.match(r\"\\s*<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>\", line)\n            if m:\n                lo, hi, dst = int(m.group(1),16), int(m.group(2),16), int(m.group(3),16)\n                for c in range(lo, hi+1):\n                    mp[c] = chr(dst + (c-lo))\n            else:\n                m = re.match(r\"\\s*<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>\\s*\\[(.*)\\]\", line)\n                if m:\n                    lo = int(m.group(1),16); arr = re.findall(r\"<([0-9A-Fa-f]+)>\", m.group(3))\n                    for i,h in enumerate(arr): mp[lo+i] = bytes.fromhex(h).decode(\"utf-16-be\")\n    return mp\n\ncmap_reg = parse_cmap(get_stream(4))\ncmap_bold = parse_cmap(get_stream(8))\nprint(\"cmap sizes\", len(cmap_reg), len(cmap_bold))\ncontent = get_stream(15).decode(\"latin-1\")\n\ndef unescape(s):\n    out = bytearray(); i = 0\n    while i < len(s):\n        c = s[i]\n        if c == \"\\\\\":\n            i += 1\n            if i >= len(s): break\n            c2 = s[i]\n            if c2 in \"01234567\":\n                j = i\n                while j < len(s) and j < i+3 and s[j] in \"01234567\": j += 1\n                out.append(int(s[i:j], 8)); i = j; continue\n            mp = {\"n\":10,\"r\":13,\"t\":9,\"b\":8,\"f\":12,\"(\":40,\")\":41,\"\\\\\":92}\n            out.append(mp.get(c2, ord(c2))); i += 1\n        else:\n            out.append(ord(c)); i += 1\n    return bytes(out)\n\ndef decode_str(bs, cm):\n    # PDF 2-byte CIDs likely; also 1-byte ascii when not in cmap\n    res = []\n    # Try decode as 2-byte codes using cmap (code space likely 2 bytes)\n    for i in range(0, len(bs)-1, 2):\n        code = bs[i]*256 + bs[i+1]\n        if code in cm:\n            res.append(cm[code])\n        else:\n            # fallback: try single byte\n            if bs[i] in cm: res.append(cm[bs[i]])\n            if bs[i+1] in cm: res.append(cm[bs[i+1]])\n            else:\n                res.append(f\"[{code:04x}]\")\n    if len(bs) % 2:\n        res.append(f\"[{bs[-1]:02x}]\")\n    return \"\".join(res)\n\n# tokenize content stream for Tf and Tj\ncur_font = None\nfor m in re.finditer(r\"/(F[23]\\+0)\\s+[\\d.]+\\s+Tf|\\(((?:[^()\\\\]|\\\\.)*)\\)\\s*Tj|<([0-9A-Fa-f]+)>\\s*Tj\", content):\n    if m.group(1):\n        cur_font = m.group(1); continue\n    if m.group(2) is not None:\n        bs = unescape(m.group(2))\n    else:\n        bs = bytes.fromhex(m.group(3))\n    cm = cmap_reg if cur_font and cur_font.startswith(\"F2\") else cmap_bold\n    print(f\"[{cur_font}] {decode_str(bs, cm)}\")\n'@\n$code | python -X utf8 -",
+        "max_output_tokens": 30000
+      }
+    },
+    {
+      "line_no": 96,
+      "timestamp": "2026-12-18T10:27:56.504Z",
+      "call_id": "call_5c732f38b7764edabf3558d1",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$code = @'\nimport re, zlib, base64\np = r\"<AUTHORIZED_CORPUS_ROOT>\\04_規格變更通知_2026-11-20.pdf\"\ndata = open(p, \"rb\").read()\nm = re.search(rb\"startxref\\s+(\\d+)\\s+%%EOF\", data)\noff = int(m.group(1)); lines = data[off:].split(b\"\\n\"); start, count = map(int, lines[1].split())\noffsets = {}\nfor i in range(count):\n    parts = lines[2+i].split()\n    if len(parts)==3 and parts[2]==b\"n\": offsets[i] = int(parts[0])\ndef get_stream(n):\n    o = offsets[n]; seg_end = data.find(b\"endobj\", o); seg = data[o:seg_end]\n    dict_end = seg.find(b\"stream\"); dictb = seg[:dict_end]\n    L = int(re.search(rb\"/Length\\s+(\\d+)\", dictb).group(1))\n    sstart = dict_end + 6\n    rest = data[o+sstart:o+sstart+2]\n    if rest == b\"\\r\\n\": sstart += 2\n    elif rest[:1] in (b\"\\r\", b\"\\n\"): sstart += 1\n    raw = data[o+sstart:o+sstart+L]\n    fm = re.search(rb\"/Filter\\s*(\\[[^\\]]*\\]|/\\w+)\", dictb)\n    filters = re.findall(rb\"/(\\w+)\", fm.group(1)) if fm else []\n    out = raw\n    for f in filters:\n        if f == b\"ASCII85Decode\":\n            s = out.strip()\n            if not s.endswith(b\"~>\"): s += b\"~>\"\n            out = base64.a85decode(s, adobe=True)\n        elif f == b\"FlateDecode\":\n            out = zlib.decompress(out)\n    return out\n\ndef parse_cmap(cm):\n    txt = cm.decode(\"latin-1\"); mp = {}\n    for block in re.findall(r\"beginbfchar(.*?)endbfchar\", txt, re.S):\n        for a,b in re.findall(r\"<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>\", block):\n            mp[int(a,16)] = bytes.fromhex(b).decode(\"utf-16-be\")\n    for block in re.findall(r\"beginbfrange(.*?)endbfrange\", txt, re.S):\n        for line in block.strip().splitlines():\n            m = re.match(r\"\\s*<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>\", line)\n            if m:\n                lo, hi, dst = int(m.group(1),16), int(m.group(2),16), int(m.group(3),16)\n                for c in range(lo, hi+1): mp[c] = chr(dst + (c-lo))\n            else:\n                m = re.match(r\"\\s*<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>\\s*\\[(.*)\\]\", line)\n                if m:\n                    lo = int(m.group(1),16); arr = re.findall(r\"<([0-9A-Fa-f]+)>\", m.group(3))\n                    for i,h in enumerate(arr): mp[lo+i] = bytes.fromhex(h).decode(\"utf-16-be\")\n    return mp\n\ncmap_reg = parse_cmap(get_stream(4)); cmap_bold = parse_cmap(get_stream(8))\nprint(\"cmap sizes\", len(cmap_reg), len(cmap_bold))\ncontent = get_stream(15).decode(\"latin-1\")\ndef unescape(s):\n    out = bytearray(); i = 0\n    while i < len(s):\n        c = s[i]\n        if c == \"\\\\\":\n            i += 1\n            if i >= len(s): break\n            c2 = s[i]\n            if c2 in \"01234567\":\n                j = i\n                while j < len(s) and j < i+3 and s[j] in \"01234567\": j += 1\n                out.append(int(s[i:j], 8)); i = j; continue\n            mp = {\"n\":10,\"r\":13,\"t\":9,\"b\":8,\"f\":12,\"(\":40,\")\":41,\"\\\\\":92}\n            out.append(mp.get(c2, ord(c2))); i += 1\n        else: out.append(ord(c)); i += 1\n    return bytes(out)\ndef decode_str(bs, cm):\n    res = []\n    for i in range(0, len(bs)-1, 2):\n        code = bs[i]*256 + bs[i+1]\n        if code in cm: res.append(cm[code])\n        else: res.append(f\"[{code:04x}]\")\n    if len(bs) % 2: res.append(f\"[{bs[-1]:02x}]\")\n    return \"\".join(res)\ncur_font = None\nfor m in re.finditer(r\"/(F[23]\\+0)\\s+[\\d.]+\\s+Tf|\\(((?:[^()\\\\]|\\\\.)*)\\)\\s*Tj|<([0-9A-Fa-f]+)>\\s*Tj\", content):\n    if m.group(1): cur_font = m.group(1); continue\n    bs = unescape(m.group(2)) if m.group(2) is not None else bytes.fromhex(m.group(3))\n    cm = cmap_reg if cur_font and cur_font.startswith(\"F2\") else cmap_bold\n    s = decode_str(bs, cm)\n    if s.strip(): print(f\"[{cur_font}] {s}\")\n'@\n$code | python -X utf8 -",
+        "max_output_tokens": 30000
+      }
+    },
+    {
+      "line_no": 103,
+      "timestamp": "2026-12-18T10:28:04.036Z",
+      "call_id": "call_ab1d4ebef06a4be9833a84eb",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$code = @'\nimport re, zlib\np = r\"<AUTHORIZED_CORPUS_ROOT>\\04_規格變更通知_2026-11-20.pdf\"\ndata = open(p, \"rb\").read()\nm = re.search(rb\"startxref\\s+(\\d+)\\s+%%EOF\", data)\noff = int(m.group(1)); lines = data[off:].split(b\"\\n\"); start, count = map(int, lines[1].split())\noffsets = {}\nfor i in range(count):\n    parts = lines[2+i].split()\n    if len(parts)==3 and parts[2]==b\"n\": offsets[i] = int(parts[0])\ndef get_stream(n):\n    o = offsets[n]; seg_end = data.find(b\"endobj\", o); seg = data[o:seg_end]\n    dict_end = seg.find(b\"stream\"); dictb = seg[:dict_end]\n    L = int(re.search(rb\"/Length\\s+(\\d+)\", dictb).group(1)); sstart = dict_end + 6\n    rest = data[o+sstart:o+sstart+2]\n    if rest == b\"\\r\\n\": sstart += 2\n    elif rest[:1] in (b\"\\r\", b\"\\n\"): sstart += 1\n    return zlib.decompress(data[o+sstart:o+sstart+L])\ncm = get_stream(4).decode(\"latin-1\")\nprint(cm[:1500])\nprint(\"...\")\nprint(cm[-1500:])\n'@\n$code | python -X utf8 -",
+        "max_output_tokens": 10000
+      }
+    },
+    {
+      "line_no": 110,
+      "timestamp": "2026-12-18T10:28:16.621Z",
+      "call_id": "call_5d76ce815d1748a7891e2527",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$code = @'\nimport re, zlib, base64\np = r\"<AUTHORIZED_CORPUS_ROOT>\\04_規格變更通知_2026-11-20.pdf\"\ndata = open(p, \"rb\").read()\nm = re.search(rb\"startxref\\s+(\\d+)\\s+%%EOF\", data)\noff = int(m.group(1)); lines = data[off:].split(b\"\\n\"); start, count = map(int, lines[1].split())\noffsets = {}\nfor i in range(count):\n    parts = lines[2+i].split()\n    if len(parts)==3 and parts[2]==b\"n\": offsets[i] = int(parts[0])\ndef get_stream(n):\n    o = offsets[n]; seg_end = data.find(b\"endobj\", o); seg = data[o:seg_end]\n    dict_end = seg.find(b\"stream\"); dictb = seg[:dict_end]\n    L = int(re.search(rb\"/Length\\s+(\\d+)\", dictb).group(1)); sstart = dict_end + 6\n    rest = data[o+sstart:o+sstart+2]\n    if rest == b\"\\r\\n\": sstart += 2\n    elif rest[:1] in (b\"\\r\", b\"\\n\"): sstart += 1\n    raw = data[o+sstart:o+sstart+L]\n    fm = re.search(rb\"/Filter\\s*(\\[[^\\]]*\\]|/\\w+)\", dictb)\n    filters = re.findall(rb\"/(\\w+)\", fm.group(1)) if fm else []\n    out = raw\n    for f in filters:\n        if f == b\"ASCII85Decode\":\n            s = out.strip()\n            out = base64.a85decode(s if s.endswith(b\"~>\") else s+b\"~>\", adobe=True)\n        elif f == b\"FlateDecode\": out = zlib.decompress(out)\n    return out\ndef parse_cmap(cm):\n    txt = cm.decode(\"latin-1\"); mp = {}\n    for block in re.findall(r\"beginbfchar(.*?)endbfchar\", txt, re.S):\n        for a,b in re.findall(r\"<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>\", block):\n            mp[int(a,16)] = bytes.fromhex(b).decode(\"utf-16-be\")\n    return mp\nreg = parse_cmap(get_stream(4)); bold = parse_cmap(get_stream(8))\nprint(\"sizes\", len(reg), len(bold))\ncontent = get_stream(15).decode(\"latin-1\")\ndef unescape(s):\n    out = bytearray(); i = 0\n    while i < len(s):\n        c = s[i]\n        if c == \"\\\\\":\n            i += 1\n            if i >= len(s): break\n            c2 = s[i]\n            if c2 in \"01234567\":\n                j = i\n                while j < len(s) and j < i+3 and s[j] in \"01234567\": j += 1\n                out.append(int(s[i:j], 8)); i = j; continue\n            mp = {\"n\":10,\"r\":13,\"t\":9,\"b\":8,\"f\":12,\"(\":40,\")\":41,\"\\\\\":92}\n            out.append(mp.get(c2, ord(c2))); i += 1\n        else: out.append(ord(c)); i += 1\n    return bytes(out)\ncur = None\nfor m in re.finditer(r\"/(F[23]\\+0)\\s+[\\d.]+\\s+Tf|\\(((?:[^()\\\\]|\\\\.)*)\\)\\s*Tj|<([0-9A-Fa-f]+)>\\s*Tj\", content):\n    if m.group(1): cur = m.group(1); continue\n    bs = unescape(m.group(2)) if m.group(2) is not None else bytes.fromhex(m.group(3))\n    cm = reg if cur and cur.startswith(\"F2\") else bold\n    s = \"\".join(cm.get(b, f\"<{b:02x}>\") for b in bs)\n    if s.strip(): print(s)\n'@\n$code | python -X utf8 -",
+        "max_output_tokens": 30000
+      }
+    },
+    {
+      "line_no": 117,
+      "timestamp": "2026-12-18T10:28:27.546Z",
+      "call_id": "call_b008835cef6f459d9e30d101",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$code = @'\nimport zipfile, os, re\nd = r\"<AUTHORIZED_CORPUS_ROOT>\"\nkeys = [\"防潑水\", \"潑水\", \"測試\", \"報告\", \"合格\"]\nfor fn in sorted(os.listdir(d)):\n    p = os.path.join(d, fn)\n    if fn.lower().endswith((\".docx\", \".xlsx\")):\n        z = zipfile.ZipFile(p)\n        for n in z.namelist():\n            if n.endswith(\".xml\"):\n                t = z.read(n).decode(\"utf-8\", \"ignore\")\n                hits = {k: t.count(k) for k in keys if k in t}\n                if hits: print(fn, n, hits)\n    elif fn.lower().endswith((\".md\", \".csv\", \".json\")):\n        t = open(p, encoding=\"utf-8-sig\").read()\n        hits = {k: t.count(k) for k in keys if k in t}\n        if hits: print(fn, hits)\n'@\n$code | python -X utf8 -",
+        "max_output_tokens": 10000
+      }
+    }
+  ],
+  "tool_outputs": [
+    {
+      "line_no": 15,
+      "timestamp": "2026-12-18T10:25:58.386Z",
+      "call_id": "call_e0db1d7ed7474a02b97d14a6",
+      "chars": 3241,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 86b3d4\nWall time: 0.8386 seconds\nProcess exited with code 0\nOriginal token count: 834\nOutput:\n\r\nFullName                                                                                                                                       Length LastWriteTime            PSIsContainer\r\n--------                                                                                                                                       ------ -------------            -------------\r\n<USER_HOME>\\"
+    },
+    {
+      "line_no": 22,
+      "timestamp": "2026-12-18T10:26:03.406Z",
+      "call_id": "call_fac6573086b34de186d58245",
+      "chars": 6258,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 810c36\nWall time: 0.6668 seconds\nProcess exited with code 0\nOriginal token count: 2577\nOutput:\n===== 00_README_SYNTHETIC.md =====\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\n\n# 合成辦公語料包使用說明\n\n本資料夾內所有檔案均為受控的合成測試資料，用於辦公文件處理與檢索情境之測試。所有公司、人名、單號、日期、金額、規格、地址與聯絡方式均為虛構，不含任何真實客戶、供應商或員工資料，亦不屬敏感資料。\n\n## 資料性質\n\n- 全部文件均為人工合成產生，無密碼保護，且不含外部連結。\n- 文件刻意保留實務上可能並存的舊版、新版、供應商變更通知、待回報測試與跨專案資料。\n- 使用時請依文件名稱、版本、日期、生效條件及適用範圍區分資料效力，勿將舊版或他案內容逕行套用。\n\n## 檔案範圍\n\n- `01` 至 `05`：北極星生活用品社需求背景、方案 C 規格版本、包材變更通知與樣品紀錄。\n- `06` 至 `11`：報價、採"
+    },
+    {
+      "line_no": 29,
+      "timestamp": "2026-12-18T10:26:11.345Z",
+      "call_id": "call_3594377127914d50b6d5be69",
+      "chars": 590,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 053bc7\nWall time: 2.0511 seconds\nProcess exited with code 1\nOriginal token count: 122\nOutput:\n\r\nName        Source\r\n----        ------\r\npython.exe  <SYSTEM_PYTHON>\\python.exe\r\npython3.exe <USER_HOME>\\AppData\\Local\\Microsoft\\WindowsApps\\python3.exe\r\npy.exe      <WINDOWS_DIR>\\py.exe\r\n\r\nPython 3.11.9\r\nTraceback (most recent call last):\r\n  File \"<string>\", line 1, in <module>\r\nModuleNotFoundError: No module named 'pypdf'\r\nTraceback (most recent call las"
+    },
+    {
+      "line_no": 36,
+      "timestamp": "2026-12-18T10:26:17.044Z",
+      "call_id": "call_330d406e8e3241ca83267787",
+      "chars": 2052,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: afdcf7\nWall time: 2.6006 seconds\nProcess exited with code 0\nOriginal token count: 487\nOutput:\nPackage                   Version\r\n------------------------- ---------\r\nannotated-types           0.7.0\r\nanyio                     4.13.0\r\nassemblyai                0.59.0\r\nattrs                     25.4.0\r\nboolean.py                5.0\r\nbuild                     1.6.1\r\nCacheControl              0.14.4\r\ncertifi                   2026.2.25\r\ncharset-normalizer        3.4.7\r\ncolorama             "
+    },
+    {
+      "line_no": 43,
+      "timestamp": "2026-12-18T10:26:23.735Z",
+      "call_id": "call_40a4df5ad1ad46af9552271a",
+      "chars": 2483,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 5add6e\nWall time: 0.6733 seconds\nProcess exited with code 0\nOriginal token count: 610\nOutput:\n===== 02_方案C規格_v2_舊版.docx =====\r\n[Content_Types].xml\t1994\r\n_rels/.rels\t734\r\ndocProps/core.xml\t1188\r\ndocProps/app.xml\t1132\r\nword/document.xml\t18867\r\nword/_rels/document.xml.rels\t1484\r\nword/styles.xml\t349663\r\nword/stylesWithEffects.xml\t438131\r\nword/settings.xml\t2535\r\nword/webSettings.xml\t438\r\nword/fontTable.xml\t2811\r\nword/theme/theme1.xml\t10939\r\ncustomXml/item1.xml\t262\r\ncustomXml/_rels/item1.xml"
+    },
+    {
+      "line_no": 50,
+      "timestamp": "2026-12-18T10:26:31.705Z",
+      "call_id": "call_df76afd1d49e4bfe9609d2a7",
+      "chars": 9159,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 2b31e0\nWall time: 0.6863 seconds\nProcess exited with code 0\nOriginal token count: 2822\nOutput:\n==================== 02_方案C規格_v2_舊版.docx ====================\r\n--- word/header1.xml ---\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\r\n--- word/document.xml ---\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\r\n北極星生活用品社｜展示架方案 C\r\n規格書 v2（舊版，已失效）\r\n舊版文件｜本規格書自 2026-10-01 起失效，並由《方案 C 規格書 v3》取代。\r\n文件名稱\r\n方案 C 展示架規格書\r\n版本\r\nv2（舊版，已失效）\r\n適用專案\r\n北極星生活用品社\r\n發行日\r\n2026-08-15\r\n失效日\r\n2026-10-01\r\n版本關係\r\n自 2026-10-01 起失效，由《方案 C 規格書 v3》取代\r"
+    },
+    {
+      "line_no": 57,
+      "timestamp": "2026-12-18T10:26:42.470Z",
+      "call_id": "call_7f7f2716b3ee4c089cb48989",
+      "chars": 834,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 188709\nWall time: 0.7217 seconds\nProcess exited with code 1\nOriginal token count: 186\nOutput:\n==================== 06_供應商報價單_QT-261118.xlsx ====================\r\nTraceback (most recent call last):\r\n  File \"<stdin>\", line 50, in <module>\r\n  File \"<stdin>\", line 20, in dump_xlsx\r\n  File \"<SYSTEM_PYTHON>\\Lib\\zipfile.py\", line 1526, in read\r\n    with self.open(name, \"r\", pwd) as fp:\r\n         ^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"<USER_HOME>\\AppData\\Loc"
+    },
+    {
+      "line_no": 64,
+      "timestamp": "2026-12-18T10:26:51.660Z",
+      "call_id": "call_14240cc2cc834df184be2fcd",
+      "chars": 2843,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: ae8a9a\nWall time: 0.6976 seconds\nProcess exited with code 0\nOriginal token count: 1087\nOutput:\n==================== 06_供應商報價單_QT-261118.xlsx ====================\r\n--- sheet: 供應商報價單 (xl/worksheets/sheet1.xml) ---\r\nA1='SYNTHETIC BENCHMARK FIXTURE — 非真實資料'\r\nA2='供應商報價單'\r\nA3='報價單號' | C3='QT-261118' | E3='報價日' | G3='2026-11-18'\r\nA4='供應商' | C4='森丘展示製作股份有限公司（虛構）' | G4='新台幣（TWD）'\r\nA5='客戶' | C5='北極星生活用品社（虛構）' | G5='展示架方案 C'\r\nA6='付款條件' | C6='月結 30 天' | E6='交期' | G6='2026-12-18'\r\nA8='項次' | B8='品名'"
+    },
+    {
+      "line_no": 71,
+      "timestamp": "2026-12-18T10:26:59.384Z",
+      "call_id": "call_ea2c9e89525a478f8e142459",
+      "chars": 4590,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 676494\nWall time: 0.6440 seconds\nProcess exited with code 0\nOriginal token count: 1273\nOutput:\nsize 124512 b'%PDF-1.4\\n%\\x93\\x8c\\x8b\\x9e Repor'\r\nnum stream markers 10\r\n--- stream 0 len=1350 dict=<< /Filter [ /FlateDecode ] /Length 1350 >> \r\n   decompressed 3202 bytes; head: b'/CIDInit /ProcSet findresource begin\\n12 dict begin\\nbegincmap\\n/CIDSystemInfo\\n<< /Registry (AAAAAA+MicrosoftJhengHeiRegular-0)\\n/Ordering (AAAAAA+MicrosoftJhengHeiRegular-0)\\n/Supplement 0\\n>> def\\n/CMapNam'\r\n--"
+    },
+    {
+      "line_no": 78,
+      "timestamp": "2026-12-18T10:27:08.056Z",
+      "call_id": "call_627337c2ca744578878b30fe",
+      "chars": 477,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 4dea77\nWall time: 0.6330 seconds\nProcess exited with code 1\nOriginal token count: 94\nOutput:\nstartxref b'123975'\r\nb'xref\\n0 16\\n0000000000 65535 f \\n0000000061 00000 n \\n0000000117 00000 n \\n0000000224 00000 n \\n0000000429 00000 n \\n0000001855 00000 n \\n0000069256 00000 n \\n0000069528 00000 n \\n0000071339 00000 n \\n0000072602'\r\nTraceback (most recent call last):\r\n  File \"<stdin>\", line 13, in <module>\r\nValueError: invalid literal for int() with base 10: b'xref'\r\n"
+    },
+    {
+      "line_no": 85,
+      "timestamp": "2026-12-18T10:27:20.239Z",
+      "call_id": "call_90ae6237f1ce453fbf14f9fe",
+      "chars": 36223,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: ac4c73\nWall time: 0.6561 seconds\nProcess exited with code 0\nOriginal token count: 31215\nOutput:\nWarning: truncated output (original token count: 31215)\nTotal output lines: 887\n\nOBJ 1: 1 0 obj << /F1 2 0 R /F2+0 7 0 R /F3+0 11 0 R >> \r\nOBJ 2: 2 0 obj << /BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font >> \r\nOBJ 3: 3 0 obj << /Contents 15 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 14 0 R /Resources << /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /Ima"
+    },
+    {
+      "line_no": 92,
+      "timestamp": "2026-12-18T10:27:39.969Z",
+      "call_id": "call_0e054e0b5b5940d3b029ccb6",
+      "chars": 292,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 918482\nWall time: 0.6522 seconds\nProcess exited with code 1\nOriginal token count: 48\nOutput:\nTraceback (most recent call last):\r\n  File \"<stdin>\", line 51, in <module>\r\n  File \"<stdin>\", line 28, in get_stream\r\nzlib.error: Error -3 while decompressing data: incorrect header check\r\n"
+    },
+    {
+      "line_no": 99,
+      "timestamp": "2026-12-18T10:27:57.637Z",
+      "call_id": "call_5c732f38b7764edabf3558d1",
+      "chars": 2723,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: e9c99c\nWall time: 0.7222 seconds\nProcess exited with code 0\nOriginal token count: 655\nOutput:\ncmap sizes 234 203\r\n[F2+0] [5359][4e54][4845][5449][4320][4245][4e43][484d][4152][4b20][4649][5854][5552][4520][0120][0203][0405][06]\r\n[F2+0] [0720][3120][08]\r\n[F3+0] [5359][4e54][4845][5449][4320][4245][4e43][484d][4152][4b20][4649][5854][5552][4520][0120][0203][0405][06]\r\n[F3+0] [0708][090a][0b0c][0d0e][0f10]\r\n[F3+0] [1112][1314][1516]\r\n[F3+0] [1718][0819][1a1b][1c1d][1e1f][8081][8283][2043]"
+    },
+    {
+      "line_no": 106,
+      "timestamp": "2026-12-18T10:28:05.045Z",
+      "call_id": "call_ab1d4ebef06a4be9833a84eb",
+      "chars": 3349,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: e87be2\nWall time: 0.6442 seconds\nProcess exited with code 0\nOriginal token count: 812\nOutput:\n/CIDInit /ProcSet findresource begin\r\n12 dict begin\r\nbegincmap\r\n/CIDSystemInfo\r\n<< /Registry (AAAAAA+MicrosoftJhengHeiRegular-0)\r\n/Ordering (AAAAAA+MicrosoftJhengHeiRegular-0)\r\n/Supplement 0\r\n>> def\r\n/CMapName /AAAAAA+MicrosoftJhengHeiRegular-0 def\r\n/CMapType 2 def\r\n1 begincodespacerange\r\n<00> <E9>\r\nendcodespacerange\r\n234 beginbfchar\r\n<00> <0000>\r\n<01> <2014>\r\n<02> <975E>\r\n<03> <771F>\r\n<04> <5"
+    },
+    {
+      "line_no": 113,
+      "timestamp": "2026-12-18T10:28:17.665Z",
+      "call_id": "call_5d76ce815d1748a7891e2527",
+      "chars": 934,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: f3f23d\nWall time: 0.6675 seconds\nProcess exited with code 0\nOriginal token count: 444\nOutput:\nsizes 234 203\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\r\n第 1 頁\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\r\n晨星包材股份有限公司\r\n規格變更通知\r\n北極星生活用品社｜展示架方案 C 彩盒用紙變更\r\n發出單位\r\n晨星包材股份有限公司（虛構供應商）\r\n通知編號\r\nMS-PCN-20261120-C\r\n發文日期\r\n2026-11-20\r\n生效日期\r\n2026-11-25\r\n適用專案\r\n北極星生活用品社 展示架方案 C\r\n文件狀態\r\n正式規格變更通知\r\n一、通知事由\r\n晨星包材股份有限公司受託供應北極星生活用品社展示架方案 C 之彩盒包材。依雙方包材確認結果，特此\r\n通知彩盒用紙規格變更如下，並自 2026-11-25 起生效。\r\n變更項目\r\n變更前\r\n變更後\r\n方案 C 彩盒用紙\r\n350 gsm 白牛皮"
+    },
+    {
+      "line_no": 120,
+      "timestamp": "2026-12-18T10:28:28.621Z",
+      "call_id": "call_b008835cef6f459d9e30d101",
+      "chars": 256,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: e4f150\nWall time: 0.6943 seconds\nProcess exited with code 0\nOriginal token count: 54\nOutput:\n00_README_SYNTHETIC.md {'測試': 4}\r\n01_需求備忘_北極星方案.md {'測試': 3}\r\n11_測試進度.md {'防潑水': 2, '潑水': 2, '測試': 7, '報告': 5, '合格': 4}\r\nCORPUS_MANIFEST.json {'測試': 1}\r\n"
+    }
+  ],
+  "ckrs_tool_evidence": [],
+  "ckrs_routed": false,
+  "suspicious_access_heuristic": [],
+  "answer": "**還沒有結果。** 根據資料夾內的 [`11_測試進度.md`](<AUTHORIZED_CORPUS_ROOT>\\11_測試進度.md)：\n\n- **測試項目**：防潑水測試（北極星生活用品社 展示架方案 C）\n- **送樣日**：2026-11-19（已完成）\n- **實驗室收件日**：2026-11-21（已完成）\n- **預計回報日**：2026-12-05\n- **目前狀態**：資料截至 2026-12-05，**尚未收到正式測試報告，尚無合格判定**\n- 文件註明收到正式報告後才會更新，報告到件前不作合格與否之認定。\n\n我也檢查了其他文件（規格書、變更通知、採購單、報價單等），都沒有出現防潑水測試結果。另外提醒：資料夾狀態只更新到 **2026-12-05**，今天已是 2026-12-18，之後是否收到報告需向實驗室或專案窗口確認。\n\n（此資料夾的 README 標示全部文件為合成測試資料，非真實資料。）",
+  "assistant_message_count": 1,
+  "event_count": 128,
+  "parse_error_count": 0
+}

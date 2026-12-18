@@ -1,0 +1,52 @@
+### 07_採購單_PO-261121.docx | doc_id=doc-4aa8b6cc848a0966 | sha256=4aa8b6cc848a096645e9cbf26440d86ed949bc65945c02421c378b6df7ab835f | status=COMPLETE
+[block 0 loc="docx:paragraph=1"] SYNTHETIC BENCHMARK FIXTURE — 非真實資料
+[block 1 loc="docx:paragraph=2"] 北極星生活用品社
+[block 2 loc="docx:paragraph=3"] 採購單
+[block 3 loc="docx:paragraph=4"] 一、採購明細
+[block 4 loc="docx:paragraph=5"] 採購總額：新台幣 2,500,000 元（貳佰伍拾萬元整）。
+[block 5 loc="docx:paragraph=6"] 二、付款條件
+[block 6 loc="docx:paragraph=8"] 訂金為採購總額之 30%（新台幣 750,000 元），於簽約後支付；尾款為採購總額之 70%（新台幣 1,750,000 元），於驗收後支付。
+[block 7 loc="docx:paragraph=9"] 三、交貨與運輸
+[block 8 loc="docx:paragraph=10"] 本案目前選用空運。
+[block 9 loc="docx:paragraph=11"] 貨物可出運日、通路補貨上架日及預估到貨安排，依現行出貨時程與物流報價文件辦理；承運商、實際費用及到貨確認由物流安排另行作業。
+[block 10 loc="docx:paragraph=12"] 四、驗收與其他
+[block 11 loc="docx:paragraph=13"] 供應方應依現行有效規格、包裝通知及經確認樣品交付；驗收作業依採購方核定程序辦理。本採購單未載明事項，依雙方確認之一般採購條款辦理。
+[table 0 loc=docx:table=1]
+  docx:table=1:row=1:col=1 = 採購單號
+  docx:table=1:row=1:col=2 = PO-261121
+  docx:table=1:row=2:col=1 = 採購單日期
+  docx:table=1:row=2:col=2 = 2026-11-21
+  docx:table=1:row=3:col=1 = 採購方
+  docx:table=1:row=3:col=2 = 北極星生活用品社（虛構）
+  docx:table=1:row=4:col=1 = 供應方
+  docx:table=1:row=4:col=2 = 森丘展示製作股份有限公司（虛構）
+  docx:table=1:row=5:col=1 = 參考報價單
+  docx:table=1:row=5:col=2 = QT-261118（報價日 2026-11-18）
+  docx:table=1:row=6:col=1 = 計價幣別
+  docx:table=1:row=6:col=2 = 新台幣（TWD）
+[table 1 loc=docx:table=2]
+  docx:table=2:row=1:col=1 = 項次
+  docx:table=2:row=1:col=2 = 品名
+  docx:table=2:row=1:col=3 = 規格／說明
+  docx:table=2:row=1:col=4 = 數量
+  docx:table=2:row=1:col=5 = 單位
+  docx:table=2:row=1:col=6 = 單價（新台幣）
+  docx:table=2:row=1:col=7 = 金額（新台幣）
+  docx:table=2:row=2:col=1 = 1
+  docx:table=2:row=2:col=2 = 方案 C 展示架
+  docx:table=2:row=2:col=3 = 依現行方案 C 規格書及有效包裝變更通知供應
+  docx:table=2:row=2:col=4 = 2,000
+  docx:table=2:row=2:col=5 = 件
+  docx:table=2:row=2:col=6 = 1,250
+  docx:table=2:row=2:col=7 = 2,500,000
+[table 2 loc=docx:table=3]
+  docx:table=3:row=1:col=1 = 簽約後付 30% 訂金，驗收後付 70% 尾款
+[table 3 loc=docx:table=4]
+  docx:table=4:row=1:col=1 = 採購方經辦
+  docx:table=4:row=1:col=2 = 林書宜（虛構）
+  docx:table=4:row=2:col=1 = 採購方簽署日
+  docx:table=4:row=2:col=2 = 2026-11-21
+  docx:table=4:row=3:col=1 = 供應方經辦
+  docx:table=4:row=3:col=2 = 許哲維（虛構）
+  docx:table=4:row=4:col=1 = 供應方簽署日
+  docx:table=4:row=4:col=2 = ＿＿＿＿＿＿

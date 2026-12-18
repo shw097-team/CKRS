@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "kind": "HybridRetrievalResult",
+  "status": "HIT",
+  "mode": "local_hybrid_bm25_charvector_rerank",
+  "query": "北極星 方案C 樣品 申請人 寄達時間",
+  "expanded_query": "北極星 方案C 樣品 申請人 寄達時間 ",
+  "synonym_expansions": [],
+  "engine": {
+    "bm25": {
+      "k1": 1.5,
+      "b": 0.75
+    },
+    "vector": "char_trigram_tfidf_cosine",
+    "rerank": "weighted_exact_synonym_rerank",
+    "qmd_installed": false,
+    "model_fingerprint": "ckrs-charvec-tfidf-v1"
+  },
+  "engine_limitations": [
+    "QMD is not installed; this is CKRS local hybrid, not QMD_HYBRID"
+  ],
+  "results": [
+    {
+      "doc_id": "doc-3f2280645daca855",
+      "path": "10_出貨時程.md",
+      "root_id": "polaris-docs",
+      "chunk_id": "10_出貨時程.md#c2",
+      "score": 0.590016,
+      "bm25": 11.592608,
+      "vector": 0.114332,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "# 出貨時程｜北極星生活用品社 方案 C",
+      "locator": {
+        "kind": "text",
+        "path": "10_出貨時程.md",
+        "line_start": 3,
+        "line_end": 4,
+        "locator": "file:10_出貨時程.md:line=3"
+      }
+    },
+    {
+      "doc_id": "doc-3f433b86d1faaf31",
+      "path": "02_方案C規格_v2_舊版.docx",
+      "root_id": "polaris-docs",
+      "chunk_id": "02_方案C規格_v2_舊版.docx#c2",
+      "score": 0.517759,
+      "bm25": 10.434863,
+      "vector": 0.06482,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "北極星生活用品社｜展示架方案 C",
+      "locator": {
+        "kind": "paragraph",
+        "path": "02_方案C規格_v2_舊版.docx",
+        "locator": "docx:paragraph=2"
+      }
+    },
+    {
+      "doc_id": "doc-a9d8e66be0595a28",
+      "path": "03_方案C規格_v3.docx",
+      "root_id": "polaris-docs",
+      "chunk_id": "03_方案C規格_v3.docx#c2",
+      "score": 0.517759,
+      "bm25": 10.434863,
+      "vector": 0.06482,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "北極星生活用品社｜展示架方案 C",
+      "locator": {
+        "kind": "paragraph",
+        "path": "03_方案C規格_v3.docx",
+        "locator": "docx:paragraph=2"
+      }
+    },
+    {
+      "doc_id": "doc-942e6071c6d6c2b8",
+      "path": "11_測試進度.md",
+      "root_id": "polaris-docs",
+      "chunk_id": "11_測試進度.md#c2",
+      "score": 0.509825,
+      "bm25": 9.964946,
+      "vector": 0.105851,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "# 防潑水測試進度｜北極星生活用品社 方案 C",
+      "locator": {
+        "kind": "text",
+        "path": "11_測試進度.md",
+        "line_start": 3,
+        "line_end": 4,
+        "locator": "file:11_測試進度.md:line=3"
+      }
+    },
+    {
+      "doc_id": "doc-ac37e3b5b37d355c",
+      "path": "91_會議記錄_方案B.md",
+      "root_id": "polaris-docs",
+      "chunk_id": "91_會議記錄_方案B.md#c2",
+      "score": 0.458251,
+      "bm25": 8.895839,
+      "vector": 0.103418,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "# 會議記錄｜北極星生活用品社 方案 B 檢討會",
+      "locator": {
+        "kind": "text",
+        "path": "91_會議記錄_方案B.md",
+        "line_start": 3,
+        "line_end": 4,
+        "locator": "file:91_會議記錄_方案B.md:line=3"
+      }
+    },
+    {
+      "doc_id": "doc-8bdf403b595a86ea",
+      "path": "09_物流報價_2026.xlsx",
+      "root_id": "polaris-docs",
+      "chunk_id": "09_物流報價_2026.xlsx#c3",
+      "score": 0.456566,
+      "bm25": 9.212791,
+      "vector": 0.055641,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "適用專案：北極星生活用品社 展示架方案 C",
+      "locator": {
+        "kind": "cell",
+        "path": "09_物流報價_2026.xlsx",
+        "locator": "xlsx:sheet=物流報價!A3"
+      }
+    },
+    {
+      "doc_id": "doc-8bdf403b595a86ea",
+      "path": "09_物流報價_2026.xlsx",
+      "root_id": "polaris-docs",
+      "chunk_id": "09_物流報價_2026.xlsx#c41",
+      "score": 0.456566,
+      "bm25": 9.212791,
+      "vector": 0.055641,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "適用專案：北極星生活用品社 展示架方案 C",
+      "locator": {
+        "kind": "cell",
+        "path": "09_物流報價_2026.xlsx",
+        "locator": "xlsx:sheet=物流報價!A3"
+      }
+    },
+    {
+      "doc_id": "doc-3f433b86d1faaf31",
+      "path": "02_方案C規格_v2_舊版.docx",
+      "root_id": "polaris-docs",
+      "chunk_id": "02_方案C規格_v2_舊版.docx#c14",
+      "score": 0.429901,
+      "bm25": 8.330774,
+      "vector": 0.099015,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "北極星生活用品社",
+      "locator": {
+        "kind": "cell",
+        "path": "02_方案C規格_v2_舊版.docx",
+        "locator": "docx:table=2:row=3:col=2"
+      }
+    },
+    {
+      "doc_id": "doc-a9d8e66be0595a28",
+      "path": "03_方案C規格_v3.docx",
+      "root_id": "polaris-docs",
+      "chunk_id": "03_方案C規格_v3.docx#c17",
+      "score": 0.429901,
+      "bm25": 8.330774,
+      "vector": 0.099015,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "北極星生活用品社",
+      "locator": {
+        "kind": "cell",
+        "path": "03_方案C規格_v3.docx",
+        "locator": "docx:table=1:row=3:col=2"
+      }
+    },
+    {
+      "doc_id": "doc-4aa8b6cc848a0966",
+      "path": "07_採購單_PO-261121.docx",
+      "root_id": "polaris-docs",
+      "chunk_id": "07_採購單_PO-261121.docx#c2",
+      "score": 0.429901,
+      "bm25": 8.330774,
+      "vector": 0.099015,
+      "rerank_features": {
+        "exact_phrase": false,
+        "synonym_expansions": []
+      },
+      "excerpt": "北極星生活用品社",
+      "locator": {
+        "kind": "paragraph",
+        "path": "07_採購單_PO-261121.docx",
+        "locator": "docx:paragraph=2"
+      }
+    }
+  ]
+}

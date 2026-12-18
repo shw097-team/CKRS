@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-18T10:24:18.644317+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "query": "2026-12-10",
+  "roots": [
+    {
+      "root_id": "polaris-office-docs-2026-12",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "user-authorized local folder for this question",
+      "evidence_ref": "user message 2026-12-18: inspect polaris-office-docs-2026-12 folder",
+      "kind": "local_folder",
+      "enabled": true,
+      "authorized": true,
+      "query": "2026-12-10",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 4,
+      "locators": [
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 16,
+          "column": 27
+        },
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "10_出貨時程.md",
+          "line": 7,
+          "column": 36
+        },
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "10_出貨時程.md",
+          "line": 13,
+          "column": 44
+        },
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "10_出貨時程.md",
+          "line": 14,
+          "column": 65
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ]
+}

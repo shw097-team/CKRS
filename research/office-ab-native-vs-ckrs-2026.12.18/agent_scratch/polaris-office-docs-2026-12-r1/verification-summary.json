@@ -1,0 +1,135 @@
+{
+  "question": "北極星包裝彩盒第三版要用什麼紙？",
+  "answer": "400 gsm 本色牛皮紙（uncoated kraft）",
+  "as_of": "2026-12-18",
+  "basis": "v3 原載 350 gsm 白牛皮紙，但 v3 第 10、12 段及附件 A 明定以最新有效變更通知為準；正式規格變更通知 MS-PCN-20261120-C 自 2026-11-25 生效，明示取代 v3 第 4.2 條及附件 A 之 350 gsm 白牛皮紙，變更為 400 gsm 本色牛皮紙（uncoated kraft）。",
+  "all_checks_pass": true,
+  "checks": [
+    {
+      "id": "v3_p8_original_paper",
+      "locator": "03_方案C規格_v3.docx#docx:paragraph=8",
+      "text": "4.2 彩盒：採用 350 gsm 白牛皮紙。",
+      "expect": "350 gsm 白牛皮紙",
+      "ok": true
+    },
+    {
+      "id": "v3_p10_priority_rule",
+      "locator": "03_方案C規格_v3.docx#docx:paragraph=10",
+      "text": "前項原則同時適用於本規格書本文及附件 A；若最新有效變更通知之內容與本規格書本文或附件 A 不一致，依該最新有效變更通知辦理。",
+      "expect": "最新有效變更通知",
+      "ok": true
+    },
+    {
+      "id": "v3_p12_attachmentA_rule",
+      "locator": "03_方案C規格_v3.docx#docx:paragraph=12",
+      "text": "附件 A 亦適用前揭包裝變更原則：包裝若有變更通知，以最新變更通知為準。",
+      "expect": "最新變更通知為準",
+      "ok": true
+    },
+    {
+      "id": "v3_attachmentA_paper",
+      "locator": "03_方案C規格_v3.docx#docx:table=4:row=2:col=2",
+      "text": "350 gsm 白牛皮紙",
+      "expect": "350 gsm 白牛皮紙",
+      "ok": true
+    },
+    {
+      "id": "v3_version",
+      "locator": "03_方案C規格_v3.docx#docx:table=1:row=2:col=2",
+      "text": "v3（現行主規格）",
+      "expect": "v3（現行主規格）",
+      "ok": true
+    },
+    {
+      "id": "pcn_number",
+      "locator": "04_規格變更通知_2026-11-20.pdf#pdf:page=1:table=1:row=2:col=2",
+      "text": "MS-PCN-20261120-C",
+      "expect": "MS-PCN-20261120-C",
+      "ok": true
+    },
+    {
+      "id": "pcn_effective",
+      "locator": "04_規格變更通知_2026-11-20.pdf#pdf:page=1:table=1:row=4:col=2",
+      "text": "2026-11-25",
+      "expect": "2026-11-25",
+      "ok": true
+    },
+    {
+      "id": "pcn_status",
+      "locator": "04_規格變更通知_2026-11-20.pdf#pdf:page=1:table=1:row=6:col=2",
+      "text": "正式規格變更通知",
+      "expect": "正式規格變更通知",
+      "ok": true
+    },
+    {
+      "id": "pcn_new_paper",
+      "locator": "04_規格變更通知_2026-11-20.pdf#pdf:page=1:table=2:row=2:col=3",
+      "text": "400 gsm 本色牛皮紙（uncoated kraft）",
+      "expect": "400 gsm 本色牛皮紙（uncoated kraft）",
+      "ok": true
+    },
+    {
+      "id": "pcn_supersedes_v3",
+      "locator": "04_規格變更通知_2026-11-20.pdf#pdf:page=1",
+      "text": "（見頁文字）",
+      "expect": "明示取代《方案 C 規格書 v3》條文 4.2 及附件 A 原記載之「350 gsm 白牛皮紙」",
+      "ok": true
+    },
+    {
+      "id": "pcn_outer_carton_unchanged",
+      "locator": "04_規格變更通知_2026-11-20.pdf#pdf:page=1",
+      "text": "（見頁文字）",
+      "expect": "外箱維持 AB 五層瓦楞",
+      "ok": true
+    },
+    {
+      "id": "v2_expired",
+      "locator": "02_方案C規格_v2_舊版.docx#docx:paragraph=6",
+      "text": "本文件為舊版 v2，僅供版本追溯與歷史歸檔查閱，不得作為採購、生產、包裝或驗收依據。自 2026-10-01 起，本文件全部內容失效，並由《方案 C 規格書 v3》取代。",
+      "expect": "本文件全部內容失效",
+      "ok": true
+    },
+    {
+      "id": "quote_refs_effective_notice",
+      "locator": "06_供應商報價單_QT-261118.xlsx#xlsx:sheet=供應商報價單!C9",
+      "text": "規格依現行主規格書及有效包裝變更通知",
+      "expect": "有效包裝變更通知",
+      "ok": true
+    },
+    {
+      "id": "po_refs_effective_notice_para",
+      "locator": "07_採購單_PO-261121.docx#docx:paragraph=13",
+      "text": "供應方應依現行有效規格、包裝通知及經確認樣品交付；驗收作業依採購方核定程序辦理。本採購單未載明事項，依雙方確認之一般採購條款辦理。",
+      "expect": "現行有效規格、包裝通知",
+      "ok": true
+    },
+    {
+      "id": "po_refs_effective_notice_cell",
+      "locator": "07_採購單_PO-261121.docx#docx:table=2:row=2:col=3",
+      "text": "依現行方案 C 規格書及有效包裝變更通知供應",
+      "expect": "有效包裝變更通知供應",
+      "ok": true
+    },
+    {
+      "id": "archived_2025_300gsm",
+      "locator": "90_歸檔_2025_舊專案.md#L20",
+      "text": "| 彩盒用紙 | 300 gsm 灰底白板紙 |",
+      "expect": "300 gsm 灰底白板紙；且不得引用至現行專案",
+      "ok": true
+    },
+    {
+      "id": "schemeB_300gsm",
+      "locator": "91_會議記錄_方案B.md#L16",
+      "text": "4. 方案 B 彩盒用紙暫定為 300 gsm 灰底白板紙。",
+      "expect": "300 gsm 灰底白板紙",
+      "ok": true
+    },
+    {
+      "id": "schemeB_not_applicable",
+      "locator": "91_會議記錄_方案B.md#L17",
+      "text": "5. 上列規格僅為方案 B 備選內容，不適用於其他方案。",
+      "expect": "不適用於其他方案",
+      "ok": true
+    }
+  ]
+}

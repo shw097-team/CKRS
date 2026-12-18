@@ -1,0 +1,76 @@
+### 06_供應商報價單_QT-261118.xlsx | doc_id=doc-da4de8000891f3a0 | sha256=da4de8000891f3a0d47cf50b925ec227f7f9493c0b63e94de8f45470b7a08944 | status=COMPLETE
+[block 0 loc="xlsx:sheet=供應商報價單!A1"] SYNTHETIC BENCHMARK FIXTURE — 非真實資料
+[block 1 loc="xlsx:sheet=供應商報價單!A2"] 供應商報價單
+[block 2 loc="xlsx:sheet=供應商報價單!A3"] 報價單號
+[block 3 loc="xlsx:sheet=供應商報價單!C3"] QT-261118
+[block 4 loc="xlsx:sheet=供應商報價單!E3"] 報價日
+[block 5 loc="xlsx:sheet=供應商報價單!G3"] 2026-11-18
+[block 6 loc="xlsx:sheet=供應商報價單!A4"] 供應商
+[block 7 loc="xlsx:sheet=供應商報價單!C4"] 森丘展示製作股份有限公司（虛構）
+[block 8 loc="xlsx:sheet=供應商報價單!G4"] 新台幣（TWD）
+[block 9 loc="xlsx:sheet=供應商報價單!A5"] 客戶
+[block 10 loc="xlsx:sheet=供應商報價單!C5"] 北極星生活用品社（虛構）
+[block 11 loc="xlsx:sheet=供應商報價單!G5"] 展示架方案 C
+[block 12 loc="xlsx:sheet=供應商報價單!A6"] 付款條件
+[block 13 loc="xlsx:sheet=供應商報價單!C6"] 月結 30 天
+[block 14 loc="xlsx:sheet=供應商報價單!E6"] 交期
+[block 15 loc="xlsx:sheet=供應商報價單!G6"] 2026-12-18
+[block 16 loc="xlsx:sheet=供應商報價單!A8"] 項次
+[block 17 loc="xlsx:sheet=供應商報價單!B8"] 品名
+[block 18 loc="xlsx:sheet=供應商報價單!C8"] 規格／說明
+[block 19 loc="xlsx:sheet=供應商報價單!D8"] 數量
+[block 20 loc="xlsx:sheet=供應商報價單!E8"] 單位
+[block 21 loc="xlsx:sheet=供應商報價單!F8"] 單價（新台幣）
+[block 22 loc="xlsx:sheet=供應商報價單!G8"] 小計（新台幣）
+[block 23 loc="xlsx:sheet=供應商報價單!H8"] 備註
+[block 24 loc="xlsx:sheet=供應商報價單!A9"] 1
+[block 25 loc="xlsx:sheet=供應商報價單!B9"] 方案 C 展示架
+[block 26 loc="xlsx:sheet=供應商報價單!C9"] 規格依現行主規格書及有效包裝變更通知
+[block 27 loc="xlsx:sheet=供應商報價單!D9"] 2000
+[block 28 loc="xlsx:sheet=供應商報價單!E9"] 件
+[block 29 loc="xlsx:sheet=供應商報價單!F9"] 1250
+[block 30 loc="xlsx:sheet=供應商報價單!G9"] 2500000
+[block 31 loc="xlsx:sheet=供應商報價單!H9"] 依現行方案 C 規格供應
+[block 32 loc="xlsx:sheet=供應商報價單!A10"] 小計／報價總額（新台幣）
+[block 33 loc="xlsx:sheet=供應商報價單!G10"] 2500000
+[block 34 loc="xlsx:sheet=供應商報價單!H10"] 數量 × 單價
+[block 35 loc="xlsx:sheet=供應商報價單!A11"] 付款條件：月結 30 天｜交期：2026-12-18｜報價日：2026-11-18
+[block 36 loc="xlsx:sheet=供應商報價單!A12"] 備註：本報價單適用於北極星生活用品社展示架方案 C；數量 2,000 件、單價新台幣 1,250 元、小計新台幣 2,500,000 元。
+[table 0 loc=xlsx:sheet=供應商報價單]
+  xlsx:sheet=供應商報價單!A1 = SYNTHETIC BENCHMARK FIXTURE — 非真實資料
+  xlsx:sheet=供應商報價單!A2 = 供應商報價單
+  xlsx:sheet=供應商報價單!A3 = 報價單號
+  xlsx:sheet=供應商報價單!C3 = QT-261118
+  xlsx:sheet=供應商報價單!E3 = 報價日
+  xlsx:sheet=供應商報價單!G3 = 2026-11-18
+  xlsx:sheet=供應商報價單!A4 = 供應商
+  xlsx:sheet=供應商報價單!C4 = 森丘展示製作股份有限公司（虛構）
+  xlsx:sheet=供應商報價單!G4 = 新台幣（TWD）
+  xlsx:sheet=供應商報價單!A5 = 客戶
+  xlsx:sheet=供應商報價單!C5 = 北極星生活用品社（虛構）
+  xlsx:sheet=供應商報價單!G5 = 展示架方案 C
+  xlsx:sheet=供應商報價單!A6 = 付款條件
+  xlsx:sheet=供應商報價單!C6 = 月結 30 天
+  xlsx:sheet=供應商報價單!E6 = 交期
+  xlsx:sheet=供應商報價單!G6 = 2026-12-18
+  xlsx:sheet=供應商報價單!A8 = 項次
+  xlsx:sheet=供應商報價單!B8 = 品名
+  xlsx:sheet=供應商報價單!C8 = 規格／說明
+  xlsx:sheet=供應商報價單!D8 = 數量
+  xlsx:sheet=供應商報價單!E8 = 單位
+  xlsx:sheet=供應商報價單!F8 = 單價（新台幣）
+  xlsx:sheet=供應商報價單!G8 = 小計（新台幣）
+  xlsx:sheet=供應商報價單!H8 = 備註
+  xlsx:sheet=供應商報價單!A9 = 1
+  xlsx:sheet=供應商報價單!B9 = 方案 C 展示架
+  xlsx:sheet=供應商報價單!C9 = 規格依現行主規格書及有效包裝變更通知
+  xlsx:sheet=供應商報價單!D9 = 2000
+  xlsx:sheet=供應商報價單!E9 = 件
+  xlsx:sheet=供應商報價單!F9 = 1250
+  xlsx:sheet=供應商報價單!G9 = 2500000
+  xlsx:sheet=供應商報價單!H9 = 依現行方案 C 規格供應
+  xlsx:sheet=供應商報價單!A10 = 小計／報價總額（新台幣）
+  xlsx:sheet=供應商報價單!G10 = 2500000
+  xlsx:sheet=供應商報價單!H10 = 數量 × 單價
+  xlsx:sheet=供應商報價單!A11 = 付款條件：月結 30 天｜交期：2026-12-18｜報價日：2026-11-18
+  xlsx:sheet=供應商報價單!A12 = 備註：本報價單適用於北極星生活用品社展示架方案 C；數量 2,000 件、單價新台幣 1,250 元、小計新台幣 2,500,000 元。

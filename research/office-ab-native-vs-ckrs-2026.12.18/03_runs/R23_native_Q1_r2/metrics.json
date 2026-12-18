@@ -1,0 +1,300 @@
+{
+  "rollout_file": "<LOCAL_TEMP>\\office-ab-control-2026.12.18\\03_runs\\R23_native_Q1_r2\\rollout.jsonl",
+  "rollout_sha256": "0effc1b2c9f36da2882f75c673bfae75f24967c92b188b93f729fe0581c8eada",
+  "rollout_bytes": 165231,
+  "session_meta": {
+    "session_id": "01a288b6-38ff-72d1-9e2e-a39fbea2a565",
+    "parent_thread_id": "01a2886e-c712-78e1-b84f-9e51817c5d64",
+    "cwd": "<WORKSPACE>",
+    "model_provider": "desktop_router",
+    "agent_nickname": "Kierkegaard",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a2886e-c712-78e1-b84f-9e51817c5d64",
+          "depth": 1,
+          "agent_path": null,
+          "agent_nickname": "Kierkegaard",
+          "agent_role": null
+        }
+      }
+    },
+    "cli_version": "0.178.0-alpha.5"
+  },
+  "turn_context": {
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "effort": "high",
+    "cwd": "<WORKSPACE>",
+    "approval_policy": "on-request",
+    "permission_profile": {
+      "type": "managed",
+      "file_system": {
+        "type": "restricted",
+        "entries": [
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "root"
+              }
+            },
+            "access": "read"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>"
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>"
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "slash_tmp"
+              }
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "tmpdir"
+              }
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.git"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.git"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.agents"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.agents"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.codex"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.codex"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.aws"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.aws"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          }
+        ]
+      },
+      "network": "restricted"
+    },
+    "collaboration_mode": null
+  },
+  "developer_ckrs_plugin_instruction": false,
+  "base_skill_list_contains_ckrs": true,
+  "usage": {
+    "input_tokens": 199695,
+    "cached_input_tokens": 186880,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 4107,
+    "reasoning_output_tokens": 1341,
+    "total_tokens": 203802
+  },
+  "task_complete": {
+    "timestamp": "2026-12-18T10:33:49.522Z",
+    "started_at": 1797589973,
+    "completed_at": 1797590029,
+    "duration_ms": 56227,
+    "time_to_first_token_ms": 4181
+  },
+  "tool_call_count": 7,
+  "tool_calls": [
+    {
+      "line_no": 14,
+      "timestamp": "2026-12-18T10:32:57.557Z",
+      "call_id": "call_b9880718bcd34b27b102267d",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -LiteralPath '<AUTHORIZED_CORPUS_ROOT>' -Recurse -Force | Select-Object FullName, Length, LastWriteTime | Format-Table -AutoSize -Wrap",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 21,
+      "timestamp": "2026-12-18T10:33:04.064Z",
+      "call_id": "call_0864e7be3497477a86b641d4",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$root = '<AUTHORIZED_CORPUS_ROOT>'; Get-ChildItem -LiteralPath $root -Recurse -File | ForEach-Object { $_.FullName.Substring($root.Length+1) }",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 22,
+      "timestamp": "2026-12-18T10:33:04.089Z",
+      "call_id": "call_7d741285d31e4b84b3b6bf1f",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$root = '<AUTHORIZED_CORPUS_ROOT>'; $files = @('00_README_SYNTHETIC.md','01_需求\\備忘_北極星方案.md','05_樣品\\申請紀錄.csv','10_出貨時程.md','11_測試進度.md','90_歸檔_2025_舊專案.md','91_會議記錄_方案B.md','CORPUS_MANIFEST.json'); foreach($f in $files){ Write-Output \"`n===== $f =====\"; Get-Content -LiteralPath (Join-Path $root $f) -Raw -Encoding UTF8 }",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 31,
+      "timestamp": "2026-12-18T10:33:09.063Z",
+      "call_id": "call_2b887ad53eb543cc918089a2",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$root = '<AUTHORIZED_CORPUS_ROOT>'; foreach($f in @('01_需求備忘_北極星方案.md','05_樣品申請紀錄.csv')){ Write-Output \"`n===== $f =====\"; Get-Content -LiteralPath (Join-Path $root $f) -Raw -Encoding UTF8 }",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 38,
+      "timestamp": "2026-12-18T10:33:17.290Z",
+      "call_id": "call_7d67b24cc97a4836a2689164",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "python -c \"import sys; print(sys.version)\"",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 45,
+      "timestamp": "2026-12-18T10:33:27.585Z",
+      "call_id": "call_845eee2971484f68a90273c2",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "@'\nimport zipfile, re, os, xml.etree.ElementTree as ET\nroot = r\"<AUTHORIZED_CORPUS_ROOT>\"\nfor fn in sorted(os.listdir(root)):\n    p = os.path.join(root, fn)\n    if fn.endswith(('.docx','.xlsx')):\n        print('\\n===== '+fn+' =====')\n        with zipfile.ZipFile(p) as z:\n            names = z.namelist()\n            if fn.endswith('.docx'):\n                xml = z.read('word/document.xml').decode('utf-8')\n                text = re.sub(r'</w:p>', '\\n', xml)\n                text = re.sub(r'<w:tab[^>]*/>', '\\t', text)\n                text = re.sub(r'<[^>]+>', '', text)\n                print(text)\n            else:\n                shared = []\n                if 'xl/sharedStrings.xml' in names:\n                    sx = ET.fromstring(z.read('xl/sharedStrings.xml'))\n                    ns={'m':'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}\n                    for si in sx.findall('m:si', ns):\n                        shared.append(''.join(t.text or '' for t in si.iter('{http://schemas.openxmlformats.org/spreadsheetml/2006/main}t')))\n                wb = ET.fromstring(z.read('xl/workbook.xml'))\n                ns={'m':'http://schemas.openxmlformats.org/spreadsheetml/2006/main','r':'http://schemas.openxmlformats.org/officeDocument/2006/relationships'}\n                rels = ET.fromstring(z.read('xl/_rels/workbook.xml.rels'))\n                rmap = {r.attrib['Id']: r.attrib['Target'] for r in rels}\n                for sh in wb.find('m:sheets', ns):\n                    target = rmap[sh.attrib['{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id']]\n                    path = 'xl/' + target.lstrip('/') if not target.startswith('xl/') else target\n                    if 'worksheets/' not in path and target.startswith('worksheets/'):\n                        path = 'xl/' + target\n                    print('--- sheet:', sh.attrib['name'], '---')\n                    ws = ET.fromstring(z.read(path))\n                    for row in ws.iter('{http://schemas.openxmlformats.org/spreadsheetml/2006/main}row'):\n                        vals=[]\n                        for c in row:\n                            t=c.attrib.get('t')\n                            v=c.find('m:v', ns)\n                            val='' if v is None else (v.text or '')\n                            if t=='s' and val.isdigit(): val=shared[int(val)]\n                            elif t=='inlineStr':\n                                val=''.join(x.text or '' for x in c.iter('{http://schemas.openxmlformats.org/spreadsheetml/2006/main}t'))\n                            vals.append(val)\n                        print('\\t'.join(vals))\n    elif fn.endswith('.pdf'):\n        print('\\n===== '+fn+' =====')\n        try:\n            import pypdf\n            r=pypdf.PdfReader(p)\n            for pg in r.pages: print(pg.extract_text())\n        except Exception as e:\n            print('PDFERR', e)\n'@ | python -",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 52,
+      "timestamp": "2026-12-18T10:33:37.813Z",
+      "call_id": "call_bce935adf1314fe791e1b64c",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "@'\nimport zipfile, re, os, xml.etree.ElementTree as ET\nroot = r\"<AUTHORIZED_CORPUS_ROOT>\"\nNS='http://schemas.openxmlformats.org/spreadsheetml/2006/main'\nfor fn in sorted(os.listdir(root)):\n    p = os.path.join(root, fn)\n    if fn.endswith('.xlsx'):\n        print('\\n===== '+fn+' =====')\n        with zipfile.ZipFile(p) as z:\n            names = z.namelist()\n            shared = []\n            if 'xl/sharedStrings.xml' in names:\n                sx = ET.fromstring(z.read('xl/sharedStrings.xml'))\n                for si in sx.findall('{%s}si'%NS):\n                    shared.append(''.join(t.text or '' for t in si.iter('{%s}t'%NS)))\n            wb = ET.fromstring(z.read('xl/workbook.xml'))\n            rels = ET.fromstring(z.read('xl/_rels/workbook.xml.rels'))\n            rmap = {r.attrib['Id']: r.attrib['Target'] for r in rels}\n            for sh in wb.find('{%s}sheets'%NS):\n                target = rmap[sh.attrib['{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id']]\n                path = target.lstrip('/')\n                if not path.startswith('xl/'): path = 'xl/' + path\n                print('--- sheet:', sh.attrib['name'], '---', path)\n                ws = ET.fromstring(z.read(path))\n                for row in ws.iter('{%s}row'%NS):\n                    vals=[]\n                    for c in row:\n                        t=c.attrib.get('t')\n                        v=c.find('{%s}v'%NS)\n                        val='' if v is None else (v.text or '')\n                        if t=='s' and val.isdigit(): val=shared[int(val)]\n                        elif t=='inlineStr':\n                            val=''.join(x.text or '' for x in c.iter('{%s}t'%NS))\n                        vals.append(val)\n                    if any(vals): print(' | '.join(vals))\n    elif fn.endswith('.pdf'):\n        print('\\n===== '+fn+' =====')\n        for mod in ('fitz','PyPDF2','pdfplumber','pdfminer.high_level'):\n            try:\n                if mod=='fitz':\n                    import fitz\n                    doc=fitz.open(p)\n                    for pg in doc: print(pg.get_text())\n                elif mod=='PyPDF2':\n                    import PyPDF2\n                    r=PyPDF2.PdfReader(p)\n                    for pg in r.pages: print(pg.extract_text())\n                elif mod=='pdfplumber':\n                    import pdfplumber\n                    with pdfplumber.open(p) as pdf:\n                        for pg in pdf.pages: print(pg.extract_text())\n                else:\n                    from pdfminer.high_level import extract_text\n                    print(extract_text(p))\n                break\n            except Exception as e:\n                continue\n        else:\n            print('PDF could not be parsed; trying strings')\n            data=open(p,'rb').read()\n            for m in re.findall(rb'\\(([^()]*)\\)', data):\n                try:\n                    s=m.decode('utf-8')\n                    if len(s)>1: print(s)\n                except: pass\n'@ | python -",
+        "workdir": "<WORKSPACE>"
+      }
+    }
+  ],
+  "tool_outputs": [
+    {
+      "line_no": 17,
+      "timestamp": "2026-12-18T10:32:58.440Z",
+      "call_id": "call_b9880718bcd34b27b102267d",
+      "chars": 2236,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 9e0813\nWall time: 0.6608 seconds\nProcess exited with code 0\nOriginal token count: 568\nOutput:\n\r\nFullName\r\n--------                                                                                                               \r\n<AUTHORIZED_CORPUS_ROOT>\\00_READ\r\nME_SYNTHETIC.md\r\n<AUTHORIZED_CORPUS_ROOT>\\01_需求\r\n備忘_北極星"
+    },
+    {
+      "line_no": 25,
+      "timestamp": "2026-12-18T10:33:04.992Z",
+      "call_id": "call_0864e7be3497477a86b641d4",
+      "chars": 391,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 83832c\nWall time: 0.6490 seconds\nProcess exited with code 0\nOriginal token count: 107\nOutput:\n00_README_SYNTHETIC.md\r\n01_需求備忘_北極星方案.md\r\n02_方案C規格_v2_舊版.docx\r\n03_方案C規格_v3.docx\r\n04_規格變更通知_2026-11-20.pdf\r\n05_樣品申請紀錄.csv\r\n06_供應商報價單_QT-261118.xlsx\r\n07_採購單_PO-261121.docx\r\n08_十月請款明細.xlsx\r\n09_物流報價_2026.xlsx\r\n10_出貨時程.md\r\n11_測試進度.md\r\n90_歸檔_2025_舊專案.md\r\n91_會議記錄_方案B.md\r\nCORPUS_MANIFEST.json\r\n"
+    },
+    {
+      "line_no": 27,
+      "timestamp": "2026-12-18T10:33:05.117Z",
+      "call_id": "call_7d741285d31e4b84b3b6bf1f",
+      "chars": 6015,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 5bd217\nWall time: 0.7693 seconds\nProcess exited with code 0\nOriginal token count: 2252\nOutput:\n\n===== 00_README_SYNTHETIC.md =====\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\n\n# 合成辦公語料包使用說明\n\n本資料夾內所有檔案均為受控的合成測試資料，用於辦公文件處理與檢索情境之測試。所有公司、人名、單號、日期、金額、規格、地址與聯絡方式均為虛構，不含任何真實客戶、供應商或員工資料，亦不屬敏感資料。\n\n## 資料性質\n\n- 全部文件均為人工合成產生，無密碼保護，且不含外部連結。\n- 文件刻意保留實務上可能並存的舊版、新版、供應商變更通知、待回報測試與跨專案資料。\n- 使用時請依文件名稱、版本、日期、生效條件及適用範圍區分資料效力，勿將舊版或他案內容逕行套用。\n\n## 檔案範圍\n\n- `01` 至 `05`：北極星生活用品社需求背景、方案 C 規格版本、包材變更通知與樣品紀錄。\n- `06` 至 `11`：報價、"
+    },
+    {
+      "line_no": 34,
+      "timestamp": "2026-12-18T10:33:09.987Z",
+      "call_id": "call_2b887ad53eb543cc918089a2",
+      "chars": 1139,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: e82d18\nWall time: 0.6288 seconds\nProcess exited with code 0\nOriginal token count: 540\nOutput:\n\n===== 01_需求備忘_北極星方案.md =====\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\n\n# 北極星生活用品社｜通路補貨專案需求備忘\n\n- 文件日期：2026-11-03\n- 文件性質：專案需求備忘（非規格書）\n- 專案窗口：林書宜（虛構）\n- 供應商窗口：周以安（虛構）\n\n## 專案背景\n\n北極星生活用品社為虛構的生活雜貨品牌，預計參與 2026 年冬季通路補貨。本次專案標的為「展示架方案 C」，需依公司核准之現行規格、包裝文件、測試進度與採購程序完成供貨準備。\n\n## 通路時程\n\n- 通路補貨上架日：2026-12-10\n- 本日期為通路端補貨與陳列上架日期，到貨安排須配合此檔期。\n- 若未能於檔期前完成到貨，通路將取消該次補貨安排；延後到貨不保留檔期。\n\n## 專案範圍與文件原則\n\n1. 展示架主體、層板、提把、彩盒與外箱均納入供"
+    },
+    {
+      "line_no": 41,
+      "timestamp": "2026-12-18T10:33:18.117Z",
+      "call_id": "call_7d67b24cc97a4836a2689164",
+      "chars": 185,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 0c2333\nWall time: 0.5155 seconds\nProcess exited with code 0\nOriginal token count: 21\nOutput:\n3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]\r\n"
+    },
+    {
+      "line_no": 48,
+      "timestamp": "2026-12-18T10:33:28.579Z",
+      "call_id": "call_845eee2971484f68a90273c2",
+      "chars": 1958,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 5122fe\nWall time: 0.6886 seconds\nProcess exited with code 1\nOriginal token count: 763\nOutput:\n\r\n===== 02_方案C規格_v2_舊版.docx =====\r\n\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\r\n北極星生活用品社｜展示架方案 C\r\n規格書 v2（舊版，已失效）\r\n舊版文件｜本規格書自 2026-10-01 起失效，並由《方案 C 規格書 v3》取代。\r\n\r\n文件名稱\r\n方案 C 展示架規格書\r\n版本\r\nv2（舊版，已失效）\r\n適用專案\r\n北極星生活用品社\r\n發行日\r\n2026-08-15\r\n失效日\r\n2026-10-01\r\n版本關係\r\n自 2026-10-01 起失效，由《方案 C 規格書 v3》取代\r\n1. 適用狀態\r\n本文件為舊版 v2，僅供版本追溯與歷史歸檔查閱，不得作為採購、生產、包裝或驗收依據。自 2026-10-01 起，本文件全部內容失效，並由《方案 C 規格書 v3》取代。\r\n2. 舊版主要規格（已失效）\r\n項目"
+    },
+    {
+      "line_no": 55,
+      "timestamp": "2026-12-18T10:33:38.843Z",
+      "call_id": "call_bce935adf1314fe791e1b64c",
+      "chars": 3686,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 1098a2\nWall time: 0.7356 seconds\nProcess exited with code 0\nOriginal token count: 1300\nOutput:\n\r\n===== 04_規格變更通知_2026-11-20.pdf =====\r\nPDF could not be parsed; trying strings\r\nopensource\r\nLI\r\nuL0??\r\n\u001a\u0016\r\nzh-TW\r\nSynthetic Benchmark Fixture\r\nD:20261201000000+00'00'\r\nSynthetic Benchmark Fixture\r\n\\376\\377\\000S\\000Y\\000N\\000T\\000H\\000E\\000T\\000I\\000C\\000 \\000B\\000E\\000N\\000C\\000H\\000M\\000A\\000R\\000K\\000 \\000F\\000I\\000X\\000T\\000U\\000R\\000E\\000  \\024\\000 \\227^w\\037[\\346\\214\\307e\\231\r\nD:2026120"
+    }
+  ],
+  "ckrs_tool_evidence": [],
+  "ckrs_routed": false,
+  "suspicious_access_heuristic": [],
+  "answer": "依《[05_樣品申請紀錄.csv](<AUTHORIZED_CORPUS_ROOT>\\05_樣品申請紀錄.csv)》中目前專案「北極星生活用品社－方案 C」的紀錄：\n\n- **寄達時間：** 2026-11-12 14:30\n- **申請人：** 林書宜\n- **申請日：** 2026-11-07\n- **申請單號：** SMP-261107（青鳥快遞，追蹤號 TS-884210，狀態：已寄達）\n\n補充：同一 CSV 另有一筆北極星生活用品社的方案 B 樣品紀錄（陳柏宇申請，2026-11-13 10:15 寄達）；但依資料夾內的專案範圍，目前現行專案為方案 C，方案 B 屬非現行資料。",
+  "assistant_message_count": 2,
+  "event_count": 63,
+  "parse_error_count": 0
+}

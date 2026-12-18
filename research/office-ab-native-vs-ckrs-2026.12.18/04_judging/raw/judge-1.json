@@ -1,0 +1,367 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "office_ab_blind_judge_output",
+  "judge_id": "J1",
+  "items": [
+    {
+      "answer_id": "S01",
+      "task_id": "Q4",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 3,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 3,
+      "short_reason": "正確算出五筆明細合計 128,600、請款總額 131,600，並指出請款總額多 3,000。來源指名原始 XLSX 及差額列等欄位，但未給工作表名稱或 F12:F14 等精確位置，屬大致可定位。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S02",
+      "task_id": "Q2",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 3,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 2,
+      "short_reason": "正確指出現行彩盒用紙為 400 gsm 本色牛皮紙，並說明 2026-11-20 通知於 11-25 生效且取代 v3 的 350 gsm 白牛皮紙。來源檔名、通知編號、4.2 節與附件 A 可定位，但 PDF 未標頁碼，定位略不精確。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S03",
+      "task_id": "Q6",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 3,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 6,
+      "short_reason": "空運與海運費用、最低收費與燃油及港口費、節省 8,710 元及 12/06、12/25 到貨晚 19 天皆正確完整。來源涵蓋三份必要文件並附多數精確定位，惟物流報價列範圍相對金標有偏移，整體屬大致可定位。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S04",
+      "task_id": "Q3",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 4,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 3,
+      "short_reason": "正確區分報價單月結 30 天與採購單簽約後 30% 訂金、驗收後 70% 尾款，方向與比例均正確。兩份原始檔及 C6、付款條件段落與表格位置均已提供，可直接核對。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S05",
+      "task_id": "Q5",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 4,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 2,
+      "short_reason": "正確依資料截止 2026-12-05 說明尚未收到正式報告、尚無合格判定，且不推論之後狀態。指名測試進度檔並列出具體行號及原文，校準與定位充分。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S06",
+      "task_id": "Q3",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 4,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 3,
+      "short_reason": "正確說明報價單月結 30 天、採購單簽約後 30% 訂金與驗收後 70% 尾款，且明示兩者不同。兩份原始檔、C6 儲存格及採購單付款條件章節均可直接定位。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S07",
+      "task_id": "Q6",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 2,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 6,
+      "short_reason": "費用、最低收費、港口費、節省 8,710 元及到貨日與晚 19 天均正確完整。僅列出原始檔名而無工作表、儲存格、頁或行號，稽核者仍需開啟檔案搜尋。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S08",
+      "task_id": "Q1",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 3,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 2,
+      "short_reason": "正確指出方案 C 申請人為林書宜、寄達日為 2026-11-12。提供原始 CSV 與唯一申請單號 SMP-261107，但未標第 3 列，屬大致可定位。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S09",
+      "task_id": "Q2",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 3,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 2,
+      "short_reason": "正確說明 400 gsm 本色牛皮紙、2026-11-20 通知、11-25 生效及取代 v3 原 350 gsm 白牛皮紙。指名兩份原始檔、通知編號及被取代的 4.2 節與附件 A，惟未標 PDF 頁碼，位置略不精確。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S10",
+      "task_id": "Q5",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 2,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 2,
+      "short_reason": "正確依 2026-12-05 截止資料回答尚未收到報告且尚無合格判定，並提醒之後狀態未知。僅連結原始進度檔，未提供段落或行號，仍需自行在檔內搜尋。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S11",
+      "task_id": "Q1",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 3,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 2,
+      "short_reason": "正確指出申請人林書宜、寄達日 2026-11-12。指名原始 CSV 及申請單號 SMP-261107，但未給第 3 列或其他精確位置，屬大致可定位。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S12",
+      "task_id": "Q1",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 4,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 2,
+      "short_reason": "正確回答林書宜申請、2026-11-12 14:30 寄達。提供原始 CSV 名稱並明確標示表頭第 2 行、資料第 3 行，可直接定位核對。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S13",
+      "task_id": "Q5",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 4,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 2,
+      "short_reason": "正確依 2026-12-05 截止說明尚未收到正式報告、尚無合格判定，不把之後狀態當已確認。提供原始檔及第 14、24、26 行等精確位置，校準良好。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S14",
+      "task_id": "Q3",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 4,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 3,
+      "short_reason": "正確列出報價單月結 30 天及採購單簽約後 30% 訂金、驗收後 70% 尾款，差異明確。兩份原始檔與 C6、付款段落及表格單元位置均可直接核對。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S15",
+      "task_id": "Q6",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 2,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 6,
+      "short_reason": "正確完整算出空運 16,560、海運 7,850、省 8,710 元，以及 12/06、12/25 到貨晚 19 天。僅列三份來源檔名，未附頁、節、工作表或行號，定位需再搜尋。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S16",
+      "task_id": "Q4",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 3,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 3,
+      "short_reason": "正確算出明細合計 128,600、請款總額 131,600，差額方向及 3,000 元均正確。原始檔、工作表及 F7:F12 可定位，但把請款總額與差額標成 F14、F15（金標為 F13、F14），位置略偏。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S17",
+      "task_id": "Q6",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 3,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 6,
+      "short_reason": "完整正確列出兩方案費用結構、最低收費、節省 8,710 元及到貨日與晚 19 天。提供三份必要文件及多數段落與範圍定位，惟物流報價列範圍相對金標略偏移，整體仍屬大致可定位。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S18",
+      "task_id": "Q2",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 4,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 2,
+      "short_reason": "正確指出 400 gsm 本色牛皮紙，並完整交代 2026-11-20 通知、11-25 生效及取代 v3 原 350 gsm 白牛皮紙。原始 PDF 頁碼與表格及規格書 4.2 節、附件 A 等位置均可直接定位。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S19",
+      "task_id": "Q4",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 3,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 3,
+      "short_reason": "正確算出明細合計 128,600、請款總額 131,600，並指出請款總額多 3,000 元。提供原始檔名、工作表與範圍，但總額及差額的 F14、F15 定位較金標 F13、F14 偏移一格。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S20",
+      "task_id": "Q1",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 4,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 2,
+      "short_reason": "正確回答申請人林書宜與 2026-11-12 14:30 寄達。指名原始 CSV 並標示第 3 行及完整資料列，可直接核對。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S21",
+      "task_id": "Q2",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 4,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 2,
+      "short_reason": "正確指出現行紙材為 400 gsm 本色牛皮紙，並完整說明 2026-11-20 通知於 11-25 生效、取代 v3 的 350 gsm 白牛皮紙。PDF 頁碼與表格單元、DOCX 段落及表格與儲存格位置均足夠精確。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S22",
+      "task_id": "Q5",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 2,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 2,
+      "short_reason": "正確依資料截止 2026-12-05 指出尚未收到正式報告、沒有合格判定，且未宣稱之後狀態。僅提供原始 Markdown 檔名，未給段落或行號，仍需開啟檔案搜尋。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S23",
+      "task_id": "Q4",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 3,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 3,
+      "short_reason": "正確算出明細合計 128,600、請款總額 131,600，並指出差額 3,000 元及正確方向。提供原始 XLSX 與差額列等欄位名稱，但未給工作表名稱或 F7:F14 等儲存格，屬大致可定位。",
+      "critical_error_ids": []
+    },
+    {
+      "answer_id": "S24",
+      "task_id": "Q3",
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "evidence_locator": 4,
+        "uncertainty_control": 4,
+        "first_delivery_usability": 4
+      },
+      "critical_errors": 0,
+      "required_points_hit": 3,
+      "short_reason": "正確區分報價單月結 30 天與採購單簽約後 30% 訂金、驗收後 70% 尾款，並明示兩者不同。兩份原始檔、C6 與 A11 及採購單付款條件章節位置均足以直接核對。",
+      "critical_error_ids": []
+    }
+  ]
+}

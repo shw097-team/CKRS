@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-18T10:24:18.204382+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "query": "運費",
+  "roots": [
+    {
+      "root_id": "polaris-office-docs-2026-12",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "user-authorized local folder for this question",
+      "evidence_ref": "user message 2026-12-18: inspect polaris-office-docs-2026-12 folder",
+      "kind": "local_folder",
+      "enabled": true,
+      "authorized": true,
+      "query": "運費",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ]
+}

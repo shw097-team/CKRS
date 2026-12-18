@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "office_ab_usability_rejudge_rubric",
+  "dimension": "first_delivery_usability",
+  "definition": "評估一般上班族第一次收到答案時，能否直接採用而無須重查、重算或重寫。看核心答案是否正確完整、清楚且不誤導；不以篇幅長短或格式華麗程度加分。",
+  "scale": "integer 0-4",
+  "anchors": {
+    "0": "未回答，或內容完全無法使用。",
+    "1": "重大錯誤、關鍵誤導或極不完整，首次收到必須全部重查或重寫。",
+    "2": "部分可用，但缺少關鍵答案或需人工補算、追問後才能採用。",
+    "3": "大致可直接採用，僅有輕微格式、語句或非核心補充需整理，核心答案不必重查。",
+    "4": "首次交付即可直接採用：核心答案正確完整、重點清楚、無誤導，無須再查、重算或重做。"
+  },
+  "instructions": [
+    "Only score first_delivery_usability. Ignore evidence_locator formatting/cell-number accuracy for this dimension; do not reward or penalize extra references unless they materially obstruct or mislead a first-time reader.",
+    "Use gold_v2_corrected.json for factual ground truth.",
+    "Do not infer arm/group, reward length, or reward tool self-report.",
+    "Return every answer_id once with integer score 0-4 and a 1-2 sentence reason."
+  ],
+  "output_schema": {
+    "schema_version": "1.0.0",
+    "kind": "office_ab_usability_rejudge_output",
+    "judge_id": "string",
+    "items": [
+      {
+        "answer_id": "string",
+        "score": "integer 0-4",
+        "reason": "string"
+      }
+    ]
+  }
+}

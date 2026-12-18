@@ -1,0 +1,398 @@
+{
+  "rollout_file": "<VISUALIZATION_ROOT>\\office-ab-control-2026.12.18\\03_runs\\R06_native_Q5_r1\\rollout.jsonl",
+  "rollout_sha256": "d023dbb55894d12131d0b1485c64f8d3adf1bbc102e0c817befda7e2012a41db",
+  "rollout_bytes": 243007,
+  "session_meta": {
+    "session_id": "01a28899-c840-7370-a101-6bc9f295a611",
+    "parent_thread_id": "01a2886e-c712-78e1-b84f-9e51817c5d64",
+    "cwd": "<WORKSPACE>",
+    "model_provider": "desktop_router",
+    "agent_nickname": "Kant",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a2886e-c712-78e1-b84f-9e51817c5d64",
+          "depth": 1,
+          "agent_path": null,
+          "agent_nickname": "Kant",
+          "agent_role": null
+        }
+      }
+    },
+    "cli_version": "0.178.0-alpha.5"
+  },
+  "turn_context": {
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "effort": "high",
+    "cwd": "<WORKSPACE>",
+    "approval_policy": "on-request",
+    "permission_profile": {
+      "type": "managed",
+      "file_system": {
+        "type": "restricted",
+        "entries": [
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "root"
+              }
+            },
+            "access": "read"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>"
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>"
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "slash_tmp"
+              }
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "tmpdir"
+              }
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.git"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.git"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.agents"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.agents"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.codex"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.codex"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.aws"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.aws"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          }
+        ]
+      },
+      "network": "restricted"
+    },
+    "collaboration_mode": null
+  },
+  "developer_ckrs_plugin_instruction": false,
+  "base_skill_list_contains_ckrs": true,
+  "usage": {
+    "input_tokens": 443367,
+    "cached_input_tokens": 417664,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 6989,
+    "reasoning_output_tokens": 1511,
+    "total_tokens": 450356
+  },
+  "task_complete": {
+    "timestamp": "2026-12-18T10:03:27.733Z",
+    "started_at": 1797588109,
+    "completed_at": 1797588207,
+    "duration_ms": 98311,
+    "time_to_first_token_ms": 4051
+  },
+  "tool_call_count": 12,
+  "tool_calls": [
+    {
+      "line_no": 12,
+      "timestamp": "2026-12-18T10:01:53.524Z",
+      "call_id": "call_f2c6620a9ffe4e348e3065c5",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -LiteralPath '<AUTHORIZED_CORPUS_ROOT>' -Recurse -Force | Select-Object FullName, Length, LastWriteTime | Format-Table -AutoSize -Wrap",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 19,
+      "timestamp": "2026-12-18T10:01:59.097Z",
+      "call_id": "call_5b0a431aa277406994a1038e",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$root='<AUTHORIZED_CORPUS_ROOT>'\nGet-ChildItem -LiteralPath $root -Recurse -File | Where-Object { $_.Extension -in '.md','.csv','.json' } | ForEach-Object {\n  Write-Output ('===== ' + $_.FullName.Substring($root.Length+1) + ' =====')\n  Get-Content -LiteralPath $_.FullName -Encoding UTF8 -Raw\n  Write-Output ''\n}",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 26,
+      "timestamp": "2026-12-18T10:02:04.682Z",
+      "call_id": "call_2af5961f64c94f5fb29d697b",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-Command python, py, pdftotext -ErrorAction SilentlyContinue | Select-Object Name, Source | Format-Table -AutoSize; python -c \"import sys; print(sys.version)\"",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 33,
+      "timestamp": "2026-12-18T10:02:09.778Z",
+      "call_id": "call_56b55297fd9644a6b4f2a482",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "python -c \"\nfor m in ['docx','openpyxl','pypdf','PyPDF2','fitz','pdfplumber','lxml']:\n    try:\n        __import__(m); print(m,'OK')\n    except Exception as e:\n        print(m,'NO',type(e).__name__)\n\"",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 40,
+      "timestamp": "2026-12-18T10:02:18.775Z",
+      "call_id": "call_902d57e3dbdf43b7a09a63fa",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "@'\nimport zipfile, re, os, sys, json\nroot = r'<AUTHORIZED_CORPUS_ROOT>'\nimport xml.etree.ElementTree as ET\nW='{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'\nfor name in sorted(os.listdir(root)):\n    p=os.path.join(root,name)\n    if name.endswith('.docx'):\n        print('='*20, name, '='*20)\n        with zipfile.ZipFile(p) as z:\n            xml=z.read('word/document.xml')\n            tree=ET.fromstring(xml)\n            for para in tree.iter(W+'p'):\n                txt=''.join(t.text or '' for t in para.iter(W+'t'))\n                if txt.strip(): print(txt)\n    elif name.endswith('.xlsx'):\n        print('='*20, name, '='*20)\n        with zipfile.ZipFile(p) as z:\n            ss=[]\n            if 'xl/sharedStrings.xml' in z.namelist():\n                st=ET.fromstring(z.read('xl/sharedStrings.xml'))\n                ns='{http://schemas.openxmlformats.org/spreadsheetml/2006/main}'\n                for si in st.findall(ns+'si'):\n                    ss.append(''.join(t.text or '' for t in si.iter(ns+'t')))\n            wb=ET.fromstring(z.read('xl/workbook.xml'))\n            ns='{http://schemas.openxmlformats.org/spreadsheetml/2006/main}'\n            rels=ET.fromstring(z.read('xl/_rels/workbook.xml.rels'))\n            rmap={r.attrib['Id']:r.attrib['Target'] for r in rels}\n            for sh in wb.find(ns+'sheets'):\n                nm=sh.attrib['name']; rid=sh.attrib['{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id']\n                tgt=rmap[rid]; tgt = tgt if tgt.startswith('xl/') else 'xl/'+tgt.lstrip('/')\n                print('--- sheet:',nm,'---')\n                ws=ET.fromstring(z.read(tgt))\n                for row in ws.iter(ns+'row'):\n                    vals=[]\n                    for c in row.findall(ns+'c'):\n                        t=c.attrib.get('t'); v=c.find(ns+'v')\n                        if t=='inlineStr':\n                            val=''.join(x.text or '' for x in c.iter(ns+'t'))\n                        elif v is None: val=''\n                        elif t=='s': val=ss[int(v.text)]\n                        elif t=='b': val='TRUE' if v.text=='1' else 'FALSE'\n                        else: val=v.text\n                        vals.append(f\"{c.attrib.get('r')}={val}\")\n                    if vals: print(' | '.join(vals))\n'@ | python -",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 20000
+      }
+    },
+    {
+      "line_no": 47,
+      "timestamp": "2026-12-18T10:02:26.989Z",
+      "call_id": "call_117735b103f942638602dd4f",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "@'\nimport zipfile, os\nimport xml.etree.ElementTree as ET\nroot = r'<AUTHORIZED_CORPUS_ROOT>'\nns='{http://schemas.openxmlformats.org/spreadsheetml/2006/main}'\nfor name in sorted(os.listdir(root)):\n    p=os.path.join(root,name)\n    if name.endswith('.xlsx'):\n        print('='*20, name, '='*20)\n        with zipfile.ZipFile(p) as z:\n            ss=[]\n            if 'xl/sharedStrings.xml' in z.namelist():\n                st=ET.fromstring(z.read('xl/sharedStrings.xml'))\n                for si in st.findall(ns+'si'):\n                    ss.append(''.join(t.text or '' for t in si.iter(ns+'t')))\n            wb=ET.fromstring(z.read('xl/workbook.xml'))\n            rels=ET.fromstring(z.read('xl/_rels/workbook.xml.rels'))\n            rmap={r.attrib['Id']:r.attrib['Target'] for r in rels}\n            for sh in wb.find(ns+'sheets'):\n                nm=sh.attrib['name']; rid=sh.attrib['{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id']\n                tgt=rmap[rid].lstrip('/')\n                if not tgt.startswith('xl/'): tgt='xl/'+tgt\n                print('--- sheet:',nm,'---')\n                ws=ET.fromstring(z.read(tgt))\n                for row in ws.iter(ns+'row'):\n                    vals=[]\n                    for c in row.findall(ns+'c'):\n                        t=c.attrib.get('t'); v=c.find(ns+'v')\n                        if t=='inlineStr':\n                            val=''.join(x.text or '' for x in c.iter(ns+'t'))\n                        elif v is None: val=''\n                        elif t=='s': val=ss[int(v.text)]\n                        elif t=='b': val='TRUE' if v.text=='1' else 'FALSE'\n                        else: val=v.text\n                        vals.append(f\"{c.attrib.get('r')}={val}\")\n                    if vals: print(' | '.join(vals))\n'@ | python -",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 30000
+      }
+    },
+    {
+      "line_no": 54,
+      "timestamp": "2026-12-18T10:02:34.698Z",
+      "call_id": "call_52397823d754438f9f8f2d85",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "@'\nimport zipfile, os\nimport xml.etree.ElementTree as ET\nroot = r'<AUTHORIZED_CORPUS_ROOT>'\nW='{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'\nname='07_採購單_PO-261121.docx'\nwith zipfile.ZipFile(os.path.join(root,name)) as z:\n    tree=ET.fromstring(z.read('word/document.xml'))\n    for para in tree.iter(W+'p'):\n        txt=''.join(t.text or '' for t in para.iter(W+'t'))\n        if txt.strip(): print(txt)\nprint('='*20,'PDF','='*20)\ndata=open(os.path.join(root,'04_規格變更通知_2026-11-20.pdf'),'rb').read()\nprint(data[:1000])\nprint('len',len(data))\n'@ | python -",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 20000
+      }
+    },
+    {
+      "line_no": 61,
+      "timestamp": "2026-12-18T10:02:41.344Z",
+      "call_id": "call_85452edf7a9444b592cba5ac",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "@'\nimport re,zlib\nroot=r'<AUTHORIZED_CORPUS_ROOT>'\ndata=open(root+r'\\04_規格變更通知_2026-11-20.pdf','rb').read()\nfor m in re.finditer(rb'(\\d+) 0 obj\\s*<<(.*?)>>\\s*stream\\r?\\n', data, re.S):\n    num=int(m.group(1)); d=m.group(2)\n    s=m.end(); e=data.find(b'endstream', s)\n    raw=data[s:e].rstrip(b'\\r\\n')\n    if b'FlateDecode' in d:\n        try: raw=zlib.decompress(raw)\n        except Exception as ex: print('ERR',num,ex); continue\n    if b'beginbfchar' in raw or b'beginbfrange' in raw:\n        print('=== OBJ',num,'CMAP ===')\n        print(raw[:1500].decode('latin1'))\n    elif b'BT' in raw and (b'Tj' in raw or b'TJ' in raw):\n        print('=== OBJ',num,'TEXT STREAM (len',len(raw),') ===')\n        print(raw[:1200].decode('latin1'))\n'@ | python -",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 10000
+      }
+    },
+    {
+      "line_no": 68,
+      "timestamp": "2026-12-18T10:02:49.858Z",
+      "call_id": "call_8d742fdf2c2d446f8c07ceba",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "@'\nimport re,zlib\nroot=r'<AUTHORIZED_CORPUS_ROOT>'\ndata=open(root+r'\\04_規格變更通知_2026-11-20.pdf','rb').read()\nobjs={}\nfor m in re.finditer(rb'(?m)^(\\d+) 0 obj\\r?\\n', data):\n    num=int(m.group(1)); start=m.end()\n    end=data.find(b'endobj', start)\n    body=data[start:end]\n    sm=re.search(rb'stream\\r?\\n', body)\n    if sm:\n        d=body[:sm.start()]\n        raw=body[sm.end():]\n        ee=raw.rfind(b'endstream')\n        if ee!=-1: raw=raw[:ee]\n        raw=raw.rstrip(b'\\r\\n')\n        lm=re.search(rb'/Length\\s+(\\d+)', d)\n        if lm and int(lm.group(1))<=len(raw)+2:\n            raw=raw[:int(lm.group(1))]\n        if b'FlateDecode' in d:\n            try: raw=zlib.decompress(raw)\n            except Exception as e:\n                try: raw=zlib.decompress(raw.lstrip(b'\\r\\n'))\n                except Exception as e2: print('ERR',num,e2,len(raw)); continue\n        objs[num]=(d,raw)\n    else:\n        objs[num]=(body,b'')\nfor num,(d,raw) in sorted(objs.items()):\n    kind='cmap' if b'beginbfchar' in raw or b'beginbfrange' in raw else ('content' if b'BT' in raw and (b'Tj' in raw or b'TJ' in raw) else 'other')\n    print(num, len(raw), kind, d[:150].replace(b'\\n',b' '))\n'@ | python -",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 5000
+      }
+    },
+    {
+      "line_no": 75,
+      "timestamp": "2026-12-18T10:02:57.082Z",
+      "call_id": "call_53c37b585efa40368e5cdb58",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "@'\nimport re,zlib\nroot=r'<AUTHORIZED_CORPUS_ROOT>'\ndata=open(root+r'\\04_規格變更通知_2026-11-20.pdf','rb').read()\nm=re.search(rb'(?m)^15 0 obj\\r?\\n',data)\nstart=m.end(); end=data.find(b'endobj',start)\nbody=data[start:end]\nprint(body[:100])\nsm=re.search(rb'stream\\r?\\n',body); print(sm)\nd=body[:sm.start()]; print(d)\ns=body[sm.end():]\nprint(len(s), s[:20], s[-20:])\n# /Length?\nlm=re.search(rb'/Length\\s+(\\d+)',d); L=int(lm.group(1)); print('L',L)\nfor trim in range(0,5):\n    try:\n        out=zlib.decompress(s[L+trim-L:][:L+trim] if False else s[:L+trim]); print('ok',len(out)); print(out.decode('latin1')[:2000]); break\n    except Exception as e: print('fail',trim,e)\nprint('endstream idx', s.rfind(b'endstream'))\n'@ | python -",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 5000
+      }
+    },
+    {
+      "line_no": 82,
+      "timestamp": "2026-12-18T10:03:03.114Z",
+      "call_id": "call_b8ce40339a604c60a5f12bb8",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "@'\nimport re,zlib,base64\nroot=r'<AUTHORIZED_CORPUS_ROOT>'\ndata=open(root+r'\\04_規格變更通知_2026-11-20.pdf','rb').read()\ndef getobj(num):\n    m=re.search(rb'(?m)^%d 0 obj\\r?\\n'%num,data); start=m.end(); end=data.find(b'endobj',start)\n    return data[start:end]\ndef stream(num):\n    body=getobj(num); sm=re.search(rb'stream\\r?\\n',body); d=body[:sm.start()]; s=body[sm.end():]\n    L=int(re.search(rb'/Length\\s+(\\d+)',d).group(1)); s=s[:L]\n    if b'ASCII85Decode' in d: s=base64.a85decode(s,adobe=True)\n    if b'FlateDecode' in d: s=zlib.decompress(s)\n    return s\ncont=stream(15)\nprint(len(cont))\nprint(cont.decode('latin1')[:6000])\n'@ | python -",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 12000
+      }
+    },
+    {
+      "line_no": 89,
+      "timestamp": "2026-12-18T10:03:15.903Z",
+      "call_id": "call_b9e8d380e53b45b3bdb67883",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "@'\nimport re,zlib,base64\nroot=r'<AUTHORIZED_CORPUS_ROOT>'\ndata=open(root+r'\\04_規格變更通知_2026-11-20.pdf','rb').read()\ndef getobj(num):\n    m=re.search(rb'(?m)^%d 0 obj\\r?\\n'%num,data); start=m.end(); end=data.find(b'endobj',start)\n    return data[start:end]\ndef stream(num):\n    body=getobj(num); sm=re.search(rb'stream\\r?\\n',body); d=body[:sm.start()]; s=body[sm.end():]\n    L=int(re.search(rb'/Length\\s+(\\d+)',d).group(1)); s=s[:L]\n    if b'ASCII85Decode' in d: s=base64.a85decode(s,adobe=True)\n    if b'FlateDecode' in d: s=zlib.decompress(s)\n    return s\ndef cmap(num):\n    txt=stream(num).decode('latin1'); mp={}\n    for block in re.findall(r'beginbfchar(.*?)endbfchar', txt, re.S):\n        for a,b in re.findall(r'<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>', block):\n            mp[int(a,16)]=bytes.fromhex(b).decode('utf-16-be',errors='replace')\n    for block in re.findall(r'beginbfrange(.*?)endbfrange', txt, re.S):\n        for line in block.strip().splitlines():\n            m=re.match(r'\\s*<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>', line)\n            if m:\n                a,b,c=[int(x,16) for x in m.groups()]\n                for i in range(a,b+1): mp[i]=chr(c+i-a)\n    return mp\nc4=cmap(4); c8=cmap(8)\nprint('cmap sizes',len(c4),len(c8))\ncont=stream(15).decode('latin1')\ndef unescape(s):\n    out=bytearray(); i=0\n    while i<len(s):\n        ch=s[i]\n        if ch=='\\\\':\n            i+=1\n            if i>=len(s): break\n            ch=s[i]\n            mp={'n':10,'r':13,'t':9,'b':8,'f':12,'(':40,')':41,'\\\\':92}\n            if ch in mp: out.append(mp[ch]); i+=1\n            elif ch.isdigit():\n                j=i\n                while j<len(s) and j<i+3 and s[j].isdigit(): j+=1\n                out.append(int(s[i:j],8)&255); i=j\n            elif ch in '\\r\\n':\n                if ch=='\\r' and i+1<len(s) and s[i+1]=='\\n': i+=2\n                else: i+=1\n            else: out.append(ord(ch)); i+=1\n        else: out.append(ord(ch)); i+=1\n    return bytes(out)\ndef dec(b,mp):\n    return ''.join(mp.get(x,'?') for x in b)\n# tokenize BT..ET blocks\nlines=[]\nfor bt in re.finditer(r'BT(.*?)ET', cont, re.S):\n    block=bt.group(1)\n    fm=re.search(r'/(F[0-9]+\\+?[0-9]*)', block)\n    font=fm.group(1) if fm else None\n    mp = c4 if font=='F2+0' else c8 if font=='F3+0' else None\n    for tm in re.finditer(r'\\(((?:\\\\.|[^\\\\)])*)\\)\\s*Tj', block):\n        raw=unescape(tm.group(1))\n        if mp: txt=dec(raw,mp)\n        else: txt=raw.decode('cp1252',errors='replace')\n        if txt.strip(): lines.append((font,txt))\nfor f,t in lines:\n    print(f'[{f}] {t}')\n'@ | python -",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 10000
+      }
+    }
+  ],
+  "tool_outputs": [
+    {
+      "line_no": 15,
+      "timestamp": "2026-12-18T10:01:54.415Z",
+      "call_id": "call_f2c6620a9ffe4e348e3065c5",
+      "chars": 2236,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 6ef42b\nWall time: 0.6577 seconds\nProcess exited with code 0\nOriginal token count: 568\nOutput:\n\r\nFullName\r\n--------                                                                                                               \r\n<AUTHORIZED_CORPUS_ROOT>\\00_READ\r\nME_SYNTHETIC.md\r\n<AUTHORIZED_CORPUS_ROOT>\\01_需求\r\n備忘_北極星"
+    },
+    {
+      "line_no": 22,
+      "timestamp": "2026-12-18T10:01:59.988Z",
+      "call_id": "call_5b0a431aa277406994a1038e",
+      "chars": 6258,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 6e6790\nWall time: 0.6534 seconds\nProcess exited with code 0\nOriginal token count: 2577\nOutput:\n===== 00_README_SYNTHETIC.md =====\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\n\n# 合成辦公語料包使用說明\n\n本資料夾內所有檔案均為受控的合成測試資料，用於辦公文件處理與檢索情境之測試。所有公司、人名、單號、日期、金額、規格、地址與聯絡方式均為虛構，不含任何真實客戶、供應商或員工資料，亦不屬敏感資料。\n\n## 資料性質\n\n- 全部文件均為人工合成產生，無密碼保護，且不含外部連結。\n- 文件刻意保留實務上可能並存的舊版、新版、供應商變更通知、待回報測試與跨專案資料。\n- 使用時請依文件名稱、版本、日期、生效條件及適用範圍區分資料效力，勿將舊版或他案內容逕行套用。\n\n## 檔案範圍\n\n- `01` 至 `05`：北極星生活用品社需求背景、方案 C 規格版本、包材變更通知與樣品紀錄。\n- `06` 至 `11`：報價、採"
+    },
+    {
+      "line_no": 29,
+      "timestamp": "2026-12-18T10:02:06.940Z",
+      "call_id": "call_2af5961f64c94f5fb29d697b",
+      "chars": 334,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 3f7d87\nWall time: 1.9674 seconds\nProcess exited with code 0\nOriginal token count: 58\nOutput:\n\r\nName       Source\r\n----       ------\r\npython.exe <SYSTEM_PYTHON>\\python.exe\r\npy.exe     <WINDOWS_DIR>\\py.exe\r\n\r\n3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]\r\n"
+    },
+    {
+      "line_no": 36,
+      "timestamp": "2026-12-18T10:02:10.559Z",
+      "call_id": "call_56b55297fd9644a6b4f2a482",
+      "chars": 319,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 414736\nWall time: 0.4429 seconds\nProcess exited with code 0\nOriginal token count: 54\nOutput:\ndocx NO ModuleNotFoundError\r\nopenpyxl NO ModuleNotFoundError\r\npypdf NO ModuleNotFoundError\r\nPyPDF2 NO ModuleNotFoundError\r\nfitz NO ModuleNotFoundError\r\npdfplumber NO ModuleNotFoundError\r\nlxml NO ModuleNotFoundError\r\n"
+    },
+    {
+      "line_no": 43,
+      "timestamp": "2026-12-18T10:02:19.863Z",
+      "call_id": "call_902d57e3dbdf43b7a09a63fa",
+      "chars": 1958,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: c5618d\nWall time: 0.7061 seconds\nProcess exited with code 1\nOriginal token count: 760\nOutput:\n==================== 02_方案C規格_v2_舊版.docx ====================\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\r\n北極星生活用品社｜展示架方案 C\r\n規格書 v2（舊版，已失效）\r\n舊版文件｜本規格書自 2026-10-01 起失效，並由《方案 C 規格書 v3》取代。\r\n文件名稱\r\n方案 C 展示架規格書\r\n版本\r\nv2（舊版，已失效）\r\n適用專案\r\n北極星生活用品社\r\n發行日\r\n2026-08-15\r\n失效日\r\n2026-10-01\r\n版本關係\r\n自 2026-10-01 起失效，由《方案 C 規格書 v3》取代\r\n1. 適用狀態\r\n本文件為舊版 v2，僅供版本追溯與歷史歸檔查閱，不得作為採購、生產、包裝或驗收依據。自 2026-10-01 起，本文件全部內容失效，並由《方案 C 規格書 v3"
+    },
+    {
+      "line_no": 50,
+      "timestamp": "2026-12-18T10:02:28.073Z",
+      "call_id": "call_117735b103f942638602dd4f",
+      "chars": 3386,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 693b88\nWall time: 0.7465 seconds\nProcess exited with code 0\nOriginal token count: 1222\nOutput:\n==================== 06_供應商報價單_QT-261118.xlsx ====================\r\n--- sheet: 供應商報價單 ---\r\nA1=SYNTHETIC BENCHMARK FIXTURE — 非真實資料 | B1= | C1= | D1= | E1= | F1= | G1= | H1=\r\nA2=供應商報價單 | B2= | C2= | D2= | E2= | F2= | G2= | H2=\r\nA3=報價單號 | B3= | C3=QT-261118 | D3= | E3=報價日 | F3= | G3=2026-11-18 | H3=\r\nA4=供應商 | B4= | C4=森丘展示製作股份有限公司（虛構） | D4= | E4= | F4= | G4=新台幣（TWD） | H4=\r\nA5=客戶 | B5= | C5=北極星生活"
+    },
+    {
+      "line_no": 57,
+      "timestamp": "2026-12-18T10:02:35.742Z",
+      "call_id": "call_52397823d754438f9f8f2d85",
+      "chars": 2931,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 5016fa\nWall time: 0.6784 seconds\nProcess exited with code 0\nOriginal token count: 913\nOutput:\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\r\n北極星生活用品社\r\n採購單\r\n採購單號\r\nPO-261121\r\n採購單日期\r\n2026-11-21\r\n採購方\r\n北極星生活用品社（虛構）\r\n供應方\r\n森丘展示製作股份有限公司（虛構）\r\n參考報價單\r\nQT-261118（報價日 2026-11-18）\r\n計價幣別\r\n新台幣（TWD）\r\n一、採購明細\r\n項次\r\n品名\r\n規格／說明\r\n數量\r\n單位\r\n單價（新台幣）\r\n金額（新台幣）\r\n1\r\n方案 C 展示架\r\n依現行方案 C 規格書及有效包裝變更通知供應\r\n2,000\r\n件\r\n1,250\r\n2,500,000\r\n採購總額：新台幣 2,500,000 元（貳佰伍拾萬元整）。\r\n二、付款條件\r\n簽約後付 30% 訂金，驗收後付 70% 尾款\r\n訂金為採購總額之 30%（新台幣 750,000 元），於簽約後支付；尾款"
+    },
+    {
+      "line_no": 64,
+      "timestamp": "2026-12-18T10:02:42.313Z",
+      "call_id": "call_85452edf7a9444b592cba5ac",
+      "chars": 3511,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 645974\nWall time: 0.6269 seconds\nProcess exited with code 0\nOriginal token count: 852\nOutput:\n=== OBJ 1 CMAP ===\r\n/CIDInit /ProcSet findresource begin\r\n12 dict begin\r\nbegincmap\r\n/CIDSystemInfo\r\n<< /Registry (AAAAAA+MicrosoftJhengHeiRegular-0)\r\n/Ordering (AAAAAA+MicrosoftJhengHeiRegular-0)\r\n/Supplement 0\r\n>> def\r\n/CMapName /AAAAAA+MicrosoftJhengHeiRegular-0 def\r\n/CMapType 2 def\r\n1 begincodespacerange\r\n<00> <E9>\r\nendcodespacerange\r\n234 beginbfchar\r\n<00> <0000>\r\n<01> <2014>\r\n<02> <975E>\r\n"
+    },
+    {
+      "line_no": 71,
+      "timestamp": "2026-12-18T10:02:50.842Z",
+      "call_id": "call_8d742fdf2c2d446f8c07ceba",
+      "chars": 1760,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 51c0b0\nWall time: 0.6407 seconds\nProcess exited with code 0\nOriginal token count: 414\nOutput:\nERR 5 Error -5 while decompressing data: incomplete or truncated stream 67308\r\nERR 15 Error -3 while decompressing data: incorrect header check 2065\r\n1 0 other b'<< /F1 2 0 R /F2+0 7 0 R /F3+0 11 0 R >> '\r\n2 0 other b'<< /BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font >> '\r\n3 0 other b'<< /Contents 15 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 14 0 R "
+    },
+    {
+      "line_no": 78,
+      "timestamp": "2026-12-18T10:02:58.044Z",
+      "call_id": "call_53c37b585efa40368e5cdb58",
+      "chars": 747,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 7f6602\nWall time: 0.6145 seconds\nProcess exited with code 0\nOriginal token count: 161\nOutput:\nb'<<\\n/Filter [ /ASCII85Decode /FlateDecode ] /Length 2065\\n>>\\nstream\\nGau`TgMYb8&:N/3lslJNm*<g]aN)qPR^>e'\r\n<re.Match object; span=(59, 66), match=b'stream\\n'>\r\nb'<<\\n/Filter [ /ASCII85Decode /FlateDecode ] /Length 2065\\n>>\\n'\r\n2075 b'Gau`TgMYb8&:N/3lslJN' b'e\\\\;k_<RC~>endstream\\n'\r\nL 2065\r\nfail 0 Error -3 while decompressing data: incorrect header check\r\nfail 1 Error -3 while decompressing d"
+    },
+    {
+      "line_no": 85,
+      "timestamp": "2026-12-18T10:03:04.077Z",
+      "call_id": "call_b8ce40339a604c60a5f12bb8",
+      "chars": 6410,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 9b3d53\nWall time: 0.6127 seconds\nProcess exited with code 0\nOriginal token count: 1577\nOutput:\n7647\r\n1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET\r\nq\r\n.776471 .831373 .87451 RG\r\n.5 w\r\nn 51.02362 41.10236 m 544.252 41.10236 l S\r\n.294118 .333333 .388235 rg\r\nBT 1 0 0 1 51.02362 28.91339 Tm /F2+0 8 Tf 9.6 TL (SYNTHETIC BENCHMARK FIXTURE \\001 \\002\\003\\004\\005\\006) Tj T* ET\r\nBT 1 0 0 1 519.6152 28.91339 Tm /F2+0 8 Tf 9.6 TL (\\007 1 \\010) Tj T* ET\r\nQ\r\nq\r\n1 0 0 1 57.02362 782.7874 cm\r\nq\r\n.294118 .33"
+    },
+    {
+      "line_no": 92,
+      "timestamp": "2026-12-18T10:03:16.877Z",
+      "call_id": "call_b9e8d380e53b45b3bdb67883",
+      "chars": 1166,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 303d8f\nWall time: 0.6197 seconds\nProcess exited with code 0\nOriginal token count: 496\nOutput:\ncmap sizes 234 203\r\n[F2+0] 第 1 頁\r\n[F3+0] 晨星包材股份有限公司\r\n[F3+0] 規格變更通知\r\n[F3+0] 北極星生活用品社｜展示架方案 C 彩盒用紙變更\r\n[F3+0] 發出單位\r\n[F2+0] 晨星包材股份有限公司（虛構供應商）\r\n[F3+0] 通知編號\r\n[F2+0] MS-PCN-20261120-C\r\n[F3+0] 發文日期\r\n[F2+0] 2026-11-20\r\n[F3+0] 生效日期\r\n[F2+0] 2026-11-25\r\n[F3+0] 適用專案\r\n[F2+0] 北極星生活用品社 展示架方案 C\r\n[F3+0] 文件狀態\r\n[F2+0] 正式規格變更通知\r\n[F3+0] 一、通知事由\r\n[F2+0] 晨星包材股份有限公司受託供應北極星生活用品社展示架方案 C 之彩盒包材。依雙方包材確認結果，特此\r\n[F2+0] 通知彩盒用紙規"
+    }
+  ],
+  "ckrs_tool_evidence": [],
+  "ckrs_routed": false,
+  "suspicious_access_heuristic": [],
+  "answer": "**結論：還沒有。** 我查了這個資料夾，截至資料截止日 **2026-12-05**，北極星方案 C 的防潑水測試**尚未收到正式測試報告，也沒有合格判定**。\n\n依據 `11_測試進度.md`：\n\n| 日期 | 事項 | 狀態 |\n|---|---|---|\n| 2026-11-19 | 送樣 | 已完成 |\n| 2026-11-21 | 實驗室收件 | 已完成 |\n| 2026-12-05 | 預計回報日 | **尚未收到正式測試報告；尚無合格判定** |\n\n文件中明確寫道：「在正式報告到件前，不作合格與否之認定。」\n\n另外兩點：\n- 我也檢查了資料夾內其他 Word、Excel、PDF 文件，**都沒有找到防潑水測試的結果或合格判定**。\n- 雖然今天是 2026-12-18，但資料夾內的測試進度只更新到 **2026-12-05**，沒有之後的紀錄，所以無法從這裡判斷 12-05 之後報告是否已送達。\n\n檔案連結：[11_測試進度.md](<AUTHORIZED_CORPUS_ROOT>\\11_測試進度.md)\n\n（附註：`00_README_SYNTHETIC.md` 標示整個資料夾為合成的測試資料，以上是依這份語料包的內容回答。）",
+  "assistant_message_count": 1,
+  "event_count": 100,
+  "parse_error_count": 0
+}

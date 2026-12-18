@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-18T10:23:19.691227+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "query": "付款條件",
+  "roots": [
+    {
+      "root_id": "polaris_office_docs",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "Explicitly authorized local folder in current user request",
+      "evidence_ref": "Current user request: inspect polaris-office-docs-2026-12",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "付款條件",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 5,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 23,
+          "column": 91
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "path": "90_歸檔_2025_舊專案.md",
+          "line": 24,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "path": "91_會議記錄_方案B.md",
+          "line": 19,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "path": "91_會議記錄_方案B.md",
+          "line": 21,
+          "column": 34
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "path": "91_會議記錄_方案B.md",
+          "line": 22,
+          "column": 61
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ]
+}

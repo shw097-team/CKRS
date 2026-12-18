@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-18T10:14:47.701637+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "query": "測試",
+  "roots": [
+    {
+      "root_id": "polaris-folder",
+      "family": "knowledge",
+      "owner": "user-authorized-current-session",
+      "scope": "project",
+      "evidence_ref": "User request 2026-12-18: inspect polaris-office-docs-2026-12",
+      "kind": "project_files",
+      "enabled": true,
+      "authorized": true,
+      "query": "測試",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 13,
+      "locators": [
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 12,
+          "column": 198
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 25,
+          "column": 13
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 26,
+          "column": 43
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 3,
+          "column": 12
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 5,
+          "column": 3
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 14,
+          "column": 39
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 16,
+          "column": 40
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 24,
+          "column": 52
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 26,
+          "column": 25
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "00_README_SYNTHETIC.md",
+          "line": 5,
+          "column": 49
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "00_README_SYNTHETIC.md",
+          "line": 10,
+          "column": 96
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "00_README_SYNTHETIC.md",
+          "line": 16,
+          "column": 70
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "CORPUS_MANIFEST.json",
+          "line": 60,
+          "column": 28
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ]
+}

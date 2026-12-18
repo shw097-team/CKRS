@@ -1,0 +1,281 @@
+{
+  "ok": true,
+  "document": {
+    "schema_version": 1,
+    "kind": "ParsedDocument",
+    "doc_id": "doc-3f433b86d1faaf31",
+    "path": "02_方案C規格_v2_舊版.docx",
+    "source_sha256": "3f433b86d1faaf31ec6a26bcf3359ac480e0a6a99bf5b7180a43e3c035359061",
+    "bytes": 37469,
+    "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "derived_only": true,
+    "parse_status": "COMPLETE",
+    "locator_schema": "docx:paragraph=N | docx:table=T:row=R:col=C",
+    "pages": [],
+    "tables": [
+      {
+        "table": 1,
+        "rows": [
+          [
+            "舊版文件｜本規格書自 2026-10-01 起失效，並由《方案 C 規格書 v3》取代。"
+          ]
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "text": "舊版文件｜本規格書自 2026-10-01 起失效，並由《方案 C 規格書 v3》取代。",
+            "locator": "docx:table=1:row=1:col=1"
+          }
+        ],
+        "locator": "docx:table=1"
+      },
+      {
+        "table": 2,
+        "rows": [
+          [
+            "文件名稱",
+            "方案 C 展示架規格書"
+          ],
+          [
+            "版本",
+            "v2（舊版，已失效）"
+          ],
+          [
+            "適用專案",
+            "北極星生活用品社"
+          ],
+          [
+            "發行日",
+            "2026-08-15"
+          ],
+          [
+            "失效日",
+            "2026-10-01"
+          ],
+          [
+            "版本關係",
+            "自 2026-10-01 起失效，由《方案 C 規格書 v3》取代"
+          ]
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "text": "文件名稱",
+            "locator": "docx:table=2:row=1:col=1"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "text": "方案 C 展示架規格書",
+            "locator": "docx:table=2:row=1:col=2"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "text": "版本",
+            "locator": "docx:table=2:row=2:col=1"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "text": "v2（舊版，已失效）",
+            "locator": "docx:table=2:row=2:col=2"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "text": "適用專案",
+            "locator": "docx:table=2:row=3:col=1"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "text": "北極星生活用品社",
+            "locator": "docx:table=2:row=3:col=2"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "text": "發行日",
+            "locator": "docx:table=2:row=4:col=1"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "text": "2026-08-15",
+            "locator": "docx:table=2:row=4:col=2"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "text": "失效日",
+            "locator": "docx:table=2:row=5:col=1"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "text": "2026-10-01",
+            "locator": "docx:table=2:row=5:col=2"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "text": "版本關係",
+            "locator": "docx:table=2:row=6:col=1"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "text": "自 2026-10-01 起失效，由《方案 C 規格書 v3》取代",
+            "locator": "docx:table=2:row=6:col=2"
+          }
+        ],
+        "locator": "docx:table=2"
+      },
+      {
+        "table": 3,
+        "rows": [
+          [
+            "項目",
+            "舊版 v2 內容"
+          ],
+          [
+            "高度",
+            "110 cm"
+          ],
+          [
+            "層板",
+            "2 片"
+          ],
+          [
+            "彩盒用紙",
+            "350 gsm 白牛皮紙"
+          ]
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "text": "項目",
+            "locator": "docx:table=3:row=1:col=1"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "text": "舊版 v2 內容",
+            "locator": "docx:table=3:row=1:col=2"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "text": "高度",
+            "locator": "docx:table=3:row=2:col=1"
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "text": "110 cm",
+            "locator": "docx:table=3:row=2:col=2"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "text": "層板",
+            "locator": "docx:table=3:row=3:col=1"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "text": "2 片",
+            "locator": "docx:table=3:row=3:col=2"
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "text": "彩盒用紙",
+            "locator": "docx:table=3:row=4:col=1"
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "text": "350 gsm 白牛皮紙",
+            "locator": "docx:table=3:row=4:col=2"
+          }
+        ],
+        "locator": "docx:table=3"
+      }
+    ],
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "paragraph": 1,
+        "text": "SYNTHETIC BENCHMARK FIXTURE — 非真實資料",
+        "locator": "docx:paragraph=1"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 2,
+        "text": "北極星生活用品社｜展示架方案 C",
+        "locator": "docx:paragraph=2"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 3,
+        "text": "規格書 v2（舊版，已失效）",
+        "locator": "docx:paragraph=3"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 5,
+        "text": "1. 適用狀態",
+        "locator": "docx:paragraph=5"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 6,
+        "text": "本文件為舊版 v2，僅供版本追溯與歷史歸檔查閱，不得作為採購、生產、包裝或驗收依據。自 2026-10-01 起，本文件全部內容失效，並由《方案 C 規格書 v3》取代。",
+        "locator": "docx:paragraph=6"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 7,
+        "text": "2. 舊版主要規格（已失效）",
+        "locator": "docx:paragraph=7"
+      },
+      {
+        "kind": "paragraph",
+        "paragraph": 8,
+        "text": "本頁所列數值均屬已失效 v2 內容，不得與現行 v3 或後續有效變更通知混用。",
+        "locator": "docx:paragraph=8"
+      }
+    ],
+    "warnings": [],
+    "mature_features": [
+      "python-docx_paragraphs",
+      "python-docx_tables"
+    ],
+    "parser": {
+      "name": "ckrs_mature_runtime_adapter",
+      "version": "pdfplumber=0.11.9; pypdfium2=5.14.0; python-docx=1.2.0; openpyxl=3.1.5; python-pptx=1.0.2; Pillow=12.3.0",
+      "libraries": {
+        "pdfplumber": "0.11.9",
+        "pypdfium2": "5.14.0",
+        "python-docx": "1.2.0",
+        "openpyxl": "3.1.5",
+        "python-pptx": "1.0.2",
+        "Pillow": "12.3.0"
+      }
+    },
+    "mature_runtime": {
+      "python": "<USER_HOME>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "stdout_sha256": "36bc46fa265d181410da3b0fa807853eba726e9f195b2c227e449c5337413788",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_truncated": false
+    }
+  },
+  "artifacts": [
+    "<WORKSPACE>\\work\\polaris-office-docs-lookup-20261218\\parsed\\02_C_v2_docx\\document.json"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "ok": true,
+  "ledger": {
+    "schema_version": 1,
+    "kind": "QueryLedger",
+    "created_at": "2026-12-18T10:34:46.190069+00:00",
+    "scope_id": "polaris-office-docs-2026-12",
+    "registry": "<WORKSPACE>\\work\\polaris-office-docs-2026-12-r1\\registry.json",
+    "query": "彩盒",
+    "engine": "ripgrep",
+    "roots": [
+      {
+        "root_id": "polaris_docs",
+        "family": "knowledge",
+        "owner": "user",
+        "scope": "user-authorized folder for question: 北極星包裝彩盒第三版要用什麼紙",
+        "evidence_ref": "user-request-2026-12-18 polaris-office-docs-2026-12",
+        "kind": "directory",
+        "enabled": true,
+        "authorized": true,
+        "query": "彩盒",
+        "attempted": true,
+        "outcome": "HIT",
+        "result_count": 3,
+        "locators": [
+          {
+            "kind": "directory",
+            "root_id": "polaris_docs",
+            "family": "knowledge",
+            "path": "01_需求備忘_北極星方案.md",
+            "line": 22,
+            "column": 40
+          },
+          {
+            "kind": "directory",
+            "root_id": "polaris_docs",
+            "family": "knowledge",
+            "path": "91_會議記錄_方案B.md",
+            "line": 16,
+            "column": 13
+          },
+          {
+            "kind": "directory",
+            "root_id": "polaris_docs",
+            "family": "knowledge",
+            "path": "90_歸檔_2025_舊專案.md",
+            "line": 20,
+            "column": 3
+          }
+        ],
+        "reason": null,
+        "blocked_reparse": []
+      }
+    ],
+    "coverage": [
+      {
+        "family": "knowledge",
+        "attempted": true,
+        "outcome": "HIT",
+        "result_count": 3,
+        "locators": [
+          {
+            "kind": "directory",
+            "root_id": "polaris_docs",
+            "family": "knowledge",
+            "path": "01_需求備忘_北極星方案.md",
+            "line": 22,
+            "column": 40
+          },
+          {
+            "kind": "directory",
+            "root_id": "polaris_docs",
+            "family": "knowledge",
+            "path": "91_會議記錄_方案B.md",
+            "line": 16,
+            "column": 13
+          },
+          {
+            "kind": "directory",
+            "root_id": "polaris_docs",
+            "family": "knowledge",
+            "path": "90_歸檔_2025_舊專案.md",
+            "line": 20,
+            "column": 3
+          }
+        ],
+        "sources": [
+          {
+            "root_id": "polaris_docs",
+            "family": "knowledge",
+            "owner": "user",
+            "scope": "user-authorized folder for question: 北極星包裝彩盒第三版要用什麼紙",
+            "evidence_ref": "user-request-2026-12-18 polaris-office-docs-2026-12",
+            "kind": "directory",
+            "enabled": true,
+            "authorized": true,
+            "query": "彩盒",
+            "attempted": true,
+            "outcome": "HIT",
+            "result_count": 3,
+            "locators": [
+              {
+                "kind": "directory",
+                "root_id": "polaris_docs",
+                "family": "knowledge",
+                "path": "01_需求備忘_北極星方案.md",
+                "line": 22,
+                "column": 40
+              },
+              {
+                "kind": "directory",
+                "root_id": "polaris_docs",
+                "family": "knowledge",
+                "path": "91_會議記錄_方案B.md",
+                "line": 16,
+                "column": 13
+              },
+              {
+                "kind": "directory",
+                "root_id": "polaris_docs",
+                "family": "knowledge",
+                "path": "90_歸檔_2025_舊專案.md",
+                "line": 20,
+                "column": 3
+              }
+            ],
+            "reason": null,
+            "blocked_reparse": []
+          }
+        ]
+      },
+      {
+        "family": "memory",
+        "attempted": false,
+        "outcome": "NOT_CONFIGURED",
+        "result_count": 0,
+        "locators": [],
+        "sources": []
+      },
+      {
+        "family": "web",
+        "attempted": false,
+        "outcome": "NOT_CONFIGURED",
+        "result_count": 0,
+        "locators": [],
+        "sources": []
+      }
+    ],
+    "session_attachments": [],
+    "findings": [
+      {
+        "excerpt": "1. 展示架主體、層板、提把、彩盒與外箱均納入供貨範圍。",
+        "locator": {
+          "kind": "directory",
+          "root_id": "polaris_docs",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 22,
+          "column": 40
+        },
+        "origin_key": "knowledge:polaris_docs"
+      },
+      {
+        "excerpt": "4. 方案 B 彩盒用紙暫定為 300 gsm 灰底白板紙。",
+        "locator": {
+          "kind": "directory",
+          "root_id": "polaris_docs",
+          "family": "knowledge",
+          "path": "91_會議記錄_方案B.md",
+          "line": 16,
+          "column": 13
+        },
+        "origin_key": "knowledge:polaris_docs"
+      },
+      {
+        "excerpt": "| 彩盒用紙 | 300 gsm 灰底白板紙 |",
+        "locator": {
+          "kind": "directory",
+          "root_id": "polaris_docs",
+          "family": "knowledge",
+          "path": "90_歸檔_2025_舊專案.md",
+          "line": 20,
+          "column": 3
+        },
+        "origin_key": "knowledge:polaris_docs"
+      }
+    ],
+    "conflicts": [],
+    "status": "LIMITED",
+    "limitations": [
+      "C02 source discovery/exact query only; evidence verification and synthesis are C07",
+      "Local web snapshots are fixture sources, not public U1 network fetches"
+    ],
+    "requested_out": "<WORKSPACE>\\work\\polaris-office-docs-2026-12-r1\\ledger\\q2"
+  }
+}

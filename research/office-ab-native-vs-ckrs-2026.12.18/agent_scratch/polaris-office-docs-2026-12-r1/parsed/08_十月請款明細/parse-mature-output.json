@@ -1,0 +1,1074 @@
+{
+  "ok": true,
+  "document": {
+    "schema_version": 1,
+    "kind": "ParsedDocument",
+    "doc_id": "doc-632fddf31bb0a413",
+    "path": "08_十月請款明細.xlsx",
+    "source_sha256": "632fddf31bb0a41327cebbe43ed9621398ff8a583961027d516e858d30ea9798",
+    "bytes": 7009,
+    "media_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "derived_only": true,
+    "parse_status": "COMPLETE",
+    "locator_schema": "xlsx:sheet=NAME!A1",
+    "pages": [],
+    "tables": [
+      {
+        "sheet": "十月請款明細",
+        "locator": "xlsx:sheet=十月請款明細",
+        "rows": 17,
+        "cols": 7,
+        "cells": [
+          {
+            "sheet": "十月請款明細",
+            "ref": "A1",
+            "row": 1,
+            "col": 1,
+            "text": "SYNTHETIC BENCHMARK FIXTURE — 非真實資料",
+            "locator": "xlsx:sheet=十月請款明細!A1"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "A2",
+            "row": 2,
+            "col": 1,
+            "text": "北極星生活用品社｜2026 年 10 月請款明細",
+            "locator": "xlsx:sheet=十月請款明細!A2"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "A3",
+            "row": 3,
+            "col": 1,
+            "text": "請款單號",
+            "locator": "xlsx:sheet=十月請款明細!A3"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "C3",
+            "row": 3,
+            "col": 3,
+            "text": "AR-2610-031",
+            "locator": "xlsx:sheet=十月請款明細!C3"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "E3",
+            "row": 3,
+            "col": 5,
+            "text": "請款月份／幣別",
+            "locator": "xlsx:sheet=十月請款明細!E3"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "G3",
+            "row": 3,
+            "col": 7,
+            "text": "2026-10／新台幣（TWD）",
+            "locator": "xlsx:sheet=十月請款明細!G3"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "A4",
+            "row": 4,
+            "col": 1,
+            "text": "專案",
+            "locator": "xlsx:sheet=十月請款明細!A4"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "C4",
+            "row": 4,
+            "col": 3,
+            "text": "北極星生活用品社（虛構）",
+            "locator": "xlsx:sheet=十月請款明細!C4"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "F4",
+            "row": 4,
+            "col": 6,
+            "text": "方案 C｜十月請款明細",
+            "locator": "xlsx:sheet=十月請款明細!F4"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "A6",
+            "row": 6,
+            "col": 1,
+            "text": "項次",
+            "locator": "xlsx:sheet=十月請款明細!A6"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "B6",
+            "row": 6,
+            "col": 2,
+            "text": "項目",
+            "locator": "xlsx:sheet=十月請款明細!B6"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "C6",
+            "row": 6,
+            "col": 3,
+            "text": "計算式",
+            "locator": "xlsx:sheet=十月請款明細!C6"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "D6",
+            "row": 6,
+            "col": 4,
+            "text": "數量",
+            "locator": "xlsx:sheet=十月請款明細!D6"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "E6",
+            "row": 6,
+            "col": 5,
+            "text": "單價（新台幣）",
+            "locator": "xlsx:sheet=十月請款明細!E6"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "F6",
+            "row": 6,
+            "col": 6,
+            "text": "金額（新台幣）",
+            "locator": "xlsx:sheet=十月請款明細!F6"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "G6",
+            "row": 6,
+            "col": 7,
+            "text": "備註",
+            "locator": "xlsx:sheet=十月請款明細!G6"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "A7",
+            "row": 7,
+            "col": 1,
+            "text": "1",
+            "locator": "xlsx:sheet=十月請款明細!A7"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "B7",
+            "row": 7,
+            "col": 2,
+            "text": "展示架本體",
+            "locator": "xlsx:sheet=十月請款明細!B7"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "C7",
+            "row": 7,
+            "col": 3,
+            "text": "2,000 × 50",
+            "locator": "xlsx:sheet=十月請款明細!C7"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "D7",
+            "row": 7,
+            "col": 4,
+            "text": "2000",
+            "locator": "xlsx:sheet=十月請款明細!D7"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "E7",
+            "row": 7,
+            "col": 5,
+            "text": "50",
+            "locator": "xlsx:sheet=十月請款明細!E7"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "F7",
+            "row": 7,
+            "col": 6,
+            "text": "100000",
+            "locator": "xlsx:sheet=十月請款明細!F7"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "G7",
+            "row": 7,
+            "col": 7,
+            "text": "本體基本單價",
+            "locator": "xlsx:sheet=十月請款明細!G7"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "A8",
+            "row": 8,
+            "col": 1,
+            "text": "2",
+            "locator": "xlsx:sheet=十月請款明細!A8"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "B8",
+            "row": 8,
+            "col": 2,
+            "text": "層板加大",
+            "locator": "xlsx:sheet=十月請款明細!B8"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "C8",
+            "row": 8,
+            "col": 3,
+            "text": "2,000 × 8",
+            "locator": "xlsx:sheet=十月請款明細!C8"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "D8",
+            "row": 8,
+            "col": 4,
+            "text": "2000",
+            "locator": "xlsx:sheet=十月請款明細!D8"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "E8",
+            "row": 8,
+            "col": 5,
+            "text": "8",
+            "locator": "xlsx:sheet=十月請款明細!E8"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "F8",
+            "row": 8,
+            "col": 6,
+            "text": "16000",
+            "locator": "xlsx:sheet=十月請款明細!F8"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "G8",
+            "row": 8,
+            "col": 7,
+            "text": "層板加大加價",
+            "locator": "xlsx:sheet=十月請款明細!G8"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "A9",
+            "row": 9,
+            "col": 1,
+            "text": "3",
+            "locator": "xlsx:sheet=十月請款明細!A9"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "B9",
+            "row": 9,
+            "col": 2,
+            "text": "防塵袋",
+            "locator": "xlsx:sheet=十月請款明細!B9"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "C9",
+            "row": 9,
+            "col": 3,
+            "text": "2,000 × 4",
+            "locator": "xlsx:sheet=十月請款明細!C9"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "D9",
+            "row": 9,
+            "col": 4,
+            "text": "2000",
+            "locator": "xlsx:sheet=十月請款明細!D9"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "E9",
+            "row": 9,
+            "col": 5,
+            "text": "4",
+            "locator": "xlsx:sheet=十月請款明細!E9"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "F9",
+            "row": 9,
+            "col": 6,
+            "text": "8000",
+            "locator": "xlsx:sheet=十月請款明細!F9"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "G9",
+            "row": 9,
+            "col": 7,
+            "text": "每件配置",
+            "locator": "xlsx:sheet=十月請款明細!G9"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "A10",
+            "row": 10,
+            "col": 1,
+            "text": "4",
+            "locator": "xlsx:sheet=十月請款明細!A10"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "B10",
+            "row": 10,
+            "col": 2,
+            "text": "組裝費",
+            "locator": "xlsx:sheet=十月請款明細!B10"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "C10",
+            "row": 10,
+            "col": 3,
+            "text": "500 × 8",
+            "locator": "xlsx:sheet=十月請款明細!C10"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "D10",
+            "row": 10,
+            "col": 4,
+            "text": "500",
+            "locator": "xlsx:sheet=十月請款明細!D10"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "E10",
+            "row": 10,
+            "col": 5,
+            "text": "8",
+            "locator": "xlsx:sheet=十月請款明細!E10"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "F10",
+            "row": 10,
+            "col": 6,
+            "text": "4000",
+            "locator": "xlsx:sheet=十月請款明細!F10"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "G10",
+            "row": 10,
+            "col": 7,
+            "text": "按批次計算",
+            "locator": "xlsx:sheet=十月請款明細!G10"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "A11",
+            "row": 11,
+            "col": 1,
+            "text": "5",
+            "locator": "xlsx:sheet=十月請款明細!A11"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "B11",
+            "row": 11,
+            "col": 2,
+            "text": "運費",
+            "locator": "xlsx:sheet=十月請款明細!B11"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "C11",
+            "row": 11,
+            "col": 3,
+            "text": "1 × 600",
+            "locator": "xlsx:sheet=十月請款明細!C11"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "D11",
+            "row": 11,
+            "col": 4,
+            "text": "1",
+            "locator": "xlsx:sheet=十月請款明細!D11"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "E11",
+            "row": 11,
+            "col": 5,
+            "text": "600",
+            "locator": "xlsx:sheet=十月請款明細!E11"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "F11",
+            "row": 11,
+            "col": 6,
+            "text": "600",
+            "locator": "xlsx:sheet=十月請款明細!F11"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "G11",
+            "row": 11,
+            "col": 7,
+            "text": "單筆運費",
+            "locator": "xlsx:sheet=十月請款明細!G11"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "A12",
+            "row": 12,
+            "col": 1,
+            "text": "明細合計（新台幣）",
+            "locator": "xlsx:sheet=十月請款明細!A12"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "F12",
+            "row": 12,
+            "col": 6,
+            "text": "128600",
+            "locator": "xlsx:sheet=十月請款明細!F12"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "G12",
+            "row": 12,
+            "col": 7,
+            "text": "五列明細金額合計",
+            "locator": "xlsx:sheet=十月請款明細!G12"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "A14",
+            "row": 14,
+            "col": 1,
+            "text": "請款總額（新台幣）",
+            "locator": "xlsx:sheet=十月請款明細!A14"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "F14",
+            "row": 14,
+            "col": 6,
+            "text": "131600",
+            "locator": "xlsx:sheet=十月請款明細!F14"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "A15",
+            "row": 15,
+            "col": 1,
+            "text": "差額（新台幣）",
+            "locator": "xlsx:sheet=十月請款明細!A15"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "F15",
+            "row": 15,
+            "col": 6,
+            "text": "3000",
+            "locator": "xlsx:sheet=十月請款明細!F15"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "G15",
+            "row": 15,
+            "col": 7,
+            "text": "請款總額 − 明細合計",
+            "locator": "xlsx:sheet=十月請款明細!G15"
+          },
+          {
+            "sheet": "十月請款明細",
+            "ref": "A17",
+            "row": 17,
+            "col": 1,
+            "text": "計價幣別：新台幣（TWD）。明細依 2026 年 10 月請款資料列示，各列計算式如上。",
+            "locator": "xlsx:sheet=十月請款明細!A17"
+          }
+        ]
+      }
+    ],
+    "blocks": [
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "A1",
+        "row": 1,
+        "col": 1,
+        "text": "SYNTHETIC BENCHMARK FIXTURE — 非真實資料",
+        "locator": "xlsx:sheet=十月請款明細!A1"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "A2",
+        "row": 2,
+        "col": 1,
+        "text": "北極星生活用品社｜2026 年 10 月請款明細",
+        "locator": "xlsx:sheet=十月請款明細!A2"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "A3",
+        "row": 3,
+        "col": 1,
+        "text": "請款單號",
+        "locator": "xlsx:sheet=十月請款明細!A3"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "C3",
+        "row": 3,
+        "col": 3,
+        "text": "AR-2610-031",
+        "locator": "xlsx:sheet=十月請款明細!C3"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "E3",
+        "row": 3,
+        "col": 5,
+        "text": "請款月份／幣別",
+        "locator": "xlsx:sheet=十月請款明細!E3"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "G3",
+        "row": 3,
+        "col": 7,
+        "text": "2026-10／新台幣（TWD）",
+        "locator": "xlsx:sheet=十月請款明細!G3"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "A4",
+        "row": 4,
+        "col": 1,
+        "text": "專案",
+        "locator": "xlsx:sheet=十月請款明細!A4"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "C4",
+        "row": 4,
+        "col": 3,
+        "text": "北極星生活用品社（虛構）",
+        "locator": "xlsx:sheet=十月請款明細!C4"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "F4",
+        "row": 4,
+        "col": 6,
+        "text": "方案 C｜十月請款明細",
+        "locator": "xlsx:sheet=十月請款明細!F4"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "A6",
+        "row": 6,
+        "col": 1,
+        "text": "項次",
+        "locator": "xlsx:sheet=十月請款明細!A6"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "B6",
+        "row": 6,
+        "col": 2,
+        "text": "項目",
+        "locator": "xlsx:sheet=十月請款明細!B6"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "C6",
+        "row": 6,
+        "col": 3,
+        "text": "計算式",
+        "locator": "xlsx:sheet=十月請款明細!C6"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "D6",
+        "row": 6,
+        "col": 4,
+        "text": "數量",
+        "locator": "xlsx:sheet=十月請款明細!D6"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "E6",
+        "row": 6,
+        "col": 5,
+        "text": "單價（新台幣）",
+        "locator": "xlsx:sheet=十月請款明細!E6"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "F6",
+        "row": 6,
+        "col": 6,
+        "text": "金額（新台幣）",
+        "locator": "xlsx:sheet=十月請款明細!F6"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "G6",
+        "row": 6,
+        "col": 7,
+        "text": "備註",
+        "locator": "xlsx:sheet=十月請款明細!G6"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "A7",
+        "row": 7,
+        "col": 1,
+        "text": "1",
+        "locator": "xlsx:sheet=十月請款明細!A7"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "B7",
+        "row": 7,
+        "col": 2,
+        "text": "展示架本體",
+        "locator": "xlsx:sheet=十月請款明細!B7"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "C7",
+        "row": 7,
+        "col": 3,
+        "text": "2,000 × 50",
+        "locator": "xlsx:sheet=十月請款明細!C7"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "D7",
+        "row": 7,
+        "col": 4,
+        "text": "2000",
+        "locator": "xlsx:sheet=十月請款明細!D7"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "E7",
+        "row": 7,
+        "col": 5,
+        "text": "50",
+        "locator": "xlsx:sheet=十月請款明細!E7"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "F7",
+        "row": 7,
+        "col": 6,
+        "text": "100000",
+        "locator": "xlsx:sheet=十月請款明細!F7"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "G7",
+        "row": 7,
+        "col": 7,
+        "text": "本體基本單價",
+        "locator": "xlsx:sheet=十月請款明細!G7"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "A8",
+        "row": 8,
+        "col": 1,
+        "text": "2",
+        "locator": "xlsx:sheet=十月請款明細!A8"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "B8",
+        "row": 8,
+        "col": 2,
+        "text": "層板加大",
+        "locator": "xlsx:sheet=十月請款明細!B8"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "C8",
+        "row": 8,
+        "col": 3,
+        "text": "2,000 × 8",
+        "locator": "xlsx:sheet=十月請款明細!C8"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "D8",
+        "row": 8,
+        "col": 4,
+        "text": "2000",
+        "locator": "xlsx:sheet=十月請款明細!D8"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "E8",
+        "row": 8,
+        "col": 5,
+        "text": "8",
+        "locator": "xlsx:sheet=十月請款明細!E8"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "F8",
+        "row": 8,
+        "col": 6,
+        "text": "16000",
+        "locator": "xlsx:sheet=十月請款明細!F8"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "G8",
+        "row": 8,
+        "col": 7,
+        "text": "層板加大加價",
+        "locator": "xlsx:sheet=十月請款明細!G8"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "A9",
+        "row": 9,
+        "col": 1,
+        "text": "3",
+        "locator": "xlsx:sheet=十月請款明細!A9"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "B9",
+        "row": 9,
+        "col": 2,
+        "text": "防塵袋",
+        "locator": "xlsx:sheet=十月請款明細!B9"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "C9",
+        "row": 9,
+        "col": 3,
+        "text": "2,000 × 4",
+        "locator": "xlsx:sheet=十月請款明細!C9"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "D9",
+        "row": 9,
+        "col": 4,
+        "text": "2000",
+        "locator": "xlsx:sheet=十月請款明細!D9"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "E9",
+        "row": 9,
+        "col": 5,
+        "text": "4",
+        "locator": "xlsx:sheet=十月請款明細!E9"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "F9",
+        "row": 9,
+        "col": 6,
+        "text": "8000",
+        "locator": "xlsx:sheet=十月請款明細!F9"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "G9",
+        "row": 9,
+        "col": 7,
+        "text": "每件配置",
+        "locator": "xlsx:sheet=十月請款明細!G9"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "A10",
+        "row": 10,
+        "col": 1,
+        "text": "4",
+        "locator": "xlsx:sheet=十月請款明細!A10"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "B10",
+        "row": 10,
+        "col": 2,
+        "text": "組裝費",
+        "locator": "xlsx:sheet=十月請款明細!B10"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "C10",
+        "row": 10,
+        "col": 3,
+        "text": "500 × 8",
+        "locator": "xlsx:sheet=十月請款明細!C10"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "D10",
+        "row": 10,
+        "col": 4,
+        "text": "500",
+        "locator": "xlsx:sheet=十月請款明細!D10"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "E10",
+        "row": 10,
+        "col": 5,
+        "text": "8",
+        "locator": "xlsx:sheet=十月請款明細!E10"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "F10",
+        "row": 10,
+        "col": 6,
+        "text": "4000",
+        "locator": "xlsx:sheet=十月請款明細!F10"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "G10",
+        "row": 10,
+        "col": 7,
+        "text": "按批次計算",
+        "locator": "xlsx:sheet=十月請款明細!G10"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "A11",
+        "row": 11,
+        "col": 1,
+        "text": "5",
+        "locator": "xlsx:sheet=十月請款明細!A11"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "B11",
+        "row": 11,
+        "col": 2,
+        "text": "運費",
+        "locator": "xlsx:sheet=十月請款明細!B11"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "C11",
+        "row": 11,
+        "col": 3,
+        "text": "1 × 600",
+        "locator": "xlsx:sheet=十月請款明細!C11"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "D11",
+        "row": 11,
+        "col": 4,
+        "text": "1",
+        "locator": "xlsx:sheet=十月請款明細!D11"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "E11",
+        "row": 11,
+        "col": 5,
+        "text": "600",
+        "locator": "xlsx:sheet=十月請款明細!E11"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "F11",
+        "row": 11,
+        "col": 6,
+        "text": "600",
+        "locator": "xlsx:sheet=十月請款明細!F11"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "G11",
+        "row": 11,
+        "col": 7,
+        "text": "單筆運費",
+        "locator": "xlsx:sheet=十月請款明細!G11"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "A12",
+        "row": 12,
+        "col": 1,
+        "text": "明細合計（新台幣）",
+        "locator": "xlsx:sheet=十月請款明細!A12"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "F12",
+        "row": 12,
+        "col": 6,
+        "text": "128600",
+        "locator": "xlsx:sheet=十月請款明細!F12"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "G12",
+        "row": 12,
+        "col": 7,
+        "text": "五列明細金額合計",
+        "locator": "xlsx:sheet=十月請款明細!G12"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "A14",
+        "row": 14,
+        "col": 1,
+        "text": "請款總額（新台幣）",
+        "locator": "xlsx:sheet=十月請款明細!A14"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "F14",
+        "row": 14,
+        "col": 6,
+        "text": "131600",
+        "locator": "xlsx:sheet=十月請款明細!F14"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "A15",
+        "row": 15,
+        "col": 1,
+        "text": "差額（新台幣）",
+        "locator": "xlsx:sheet=十月請款明細!A15"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "F15",
+        "row": 15,
+        "col": 6,
+        "text": "3000",
+        "locator": "xlsx:sheet=十月請款明細!F15"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "G15",
+        "row": 15,
+        "col": 7,
+        "text": "請款總額 − 明細合計",
+        "locator": "xlsx:sheet=十月請款明細!G15"
+      },
+      {
+        "kind": "cell",
+        "sheet": "十月請款明細",
+        "ref": "A17",
+        "row": 17,
+        "col": 1,
+        "text": "計價幣別：新台幣（TWD）。明細依 2026 年 10 月請款資料列示，各列計算式如上。",
+        "locator": "xlsx:sheet=十月請款明細!A17"
+      }
+    ],
+    "warnings": [],
+    "mature_features": [
+      "openpyxl_workbook",
+      "openpyxl_cells"
+    ],
+    "parser": {
+      "name": "ckrs_mature_runtime_adapter",
+      "version": "pdfplumber=0.11.9; pypdfium2=5.14.0; python-docx=1.2.0; openpyxl=3.1.5; python-pptx=1.0.2; Pillow=12.3.0",
+      "libraries": {
+        "pdfplumber": "0.11.9",
+        "pypdfium2": "5.14.0",
+        "python-docx": "1.2.0",
+        "openpyxl": "3.1.5",
+        "python-pptx": "1.0.2",
+        "Pillow": "12.3.0"
+      }
+    },
+    "mature_runtime": {
+      "python": "<USER_HOME>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "stdout_sha256": "36bc46fa265d181410da3b0fa807853eba726e9f195b2c227e449c5337413788",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_truncated": false
+    }
+  },
+  "artifacts": [
+    "<WORKSPACE>\\work\\polaris-office-docs-2026-12-r1\\parsed\\08_十月請款明細\\document.json"
+  ]
+}

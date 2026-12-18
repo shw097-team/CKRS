@@ -1,0 +1,288 @@
+{
+  "rollout_file": "<VISUALIZATION_ROOT>\\office-ab-control-2026.12.18\\03_runs\\R14_native_Q3_r2\\rollout.jsonl",
+  "rollout_sha256": "5cfe422d7bf27c1c0d3b3bcccdf8df850d7ef91b9b9817e5744a47b1a0b64a4a",
+  "rollout_bytes": 159318,
+  "session_meta": {
+    "session_id": "01a288ab-f6a6-78c3-8607-32e0096891db",
+    "parent_thread_id": "01a2886e-c712-78e1-b84f-9e51817c5d64",
+    "cwd": "<WORKSPACE>",
+    "model_provider": "desktop_router",
+    "agent_nickname": "Helmholtz",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a2886e-c712-78e1-b84f-9e51817c5d64",
+          "depth": 1,
+          "agent_path": null,
+          "agent_nickname": "Helmholtz",
+          "agent_role": null
+        }
+      }
+    },
+    "cli_version": "0.178.0-alpha.5"
+  },
+  "turn_context": {
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "effort": "high",
+    "cwd": "<WORKSPACE>",
+    "approval_policy": "on-request",
+    "permission_profile": {
+      "type": "managed",
+      "file_system": {
+        "type": "restricted",
+        "entries": [
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "root"
+              }
+            },
+            "access": "read"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>"
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>"
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "slash_tmp"
+              }
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "tmpdir"
+              }
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.git"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.git"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.agents"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.agents"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.codex"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.codex"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.aws"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.aws"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          }
+        ]
+      },
+      "network": "restricted"
+    },
+    "collaboration_mode": null
+  },
+  "developer_ckrs_plugin_instruction": false,
+  "base_skill_list_contains_ckrs": true,
+  "usage": {
+    "input_tokens": 194823,
+    "cached_input_tokens": 184064,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5556,
+    "reasoning_output_tokens": 1819,
+    "total_tokens": 200379
+  },
+  "task_complete": {
+    "timestamp": "2026-12-18T10:22:54.450Z",
+    "started_at": 1797589300,
+    "completed_at": 1797589374,
+    "duration_ms": 73503,
+    "time_to_first_token_ms": 4912
+  },
+  "tool_call_count": 6,
+  "tool_calls": [
+    {
+      "line_no": 14,
+      "timestamp": "2026-12-18T10:21:45.939Z",
+      "call_id": "call_3749d3e561e049a88cf0db0f",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -LiteralPath '<AUTHORIZED_CORPUS_ROOT>' -Force -Recurse | Select-Object FullName, Length, LastWriteTime, Attributes | Format-List",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 20000
+      }
+    },
+    {
+      "line_no": 21,
+      "timestamp": "2026-12-18T10:21:52.964Z",
+      "call_id": "call_66d24dc0a86842509c04d9db",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$dir = '<AUTHORIZED_CORPUS_ROOT>'; Get-Command python, python3, py -ErrorAction SilentlyContinue | Select-Object Name, Source; Get-Content -LiteralPath (Join-Path $dir '00_README_SYNTHETIC.md') -Raw -Encoding UTF8; Get-Content -LiteralPath (Join-Path $dir 'CORPUS_MANIFEST.json') -Raw -Encoding UTF8",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 10000
+      }
+    },
+    {
+      "line_no": 28,
+      "timestamp": "2026-12-18T10:22:00.740Z",
+      "call_id": "call_a7d3185dc16e4a1ba6d687d3",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$env:PYTHONIOENCODING='utf-8'; $dir = '<AUTHORIZED_CORPUS_ROOT>'; @'\nimport sys, os, json, zipfile, re\nbase = sys.argv[1]\nxlsx = os.path.join(base, \"06_供應商報價單_QT-261118.xlsx\")\ntry:\n    import openpyxl\n    wb = openpyxl.load_workbook(xlsx, data_only=False)\n    print(\"=== WORKBOOK SHEETS ===\", wb.sheetnames)\n    for ws in wb.worksheets:\n        print(f\"\\n--- SHEET: {ws.title} state={ws.sheet_state} dim={ws.dimensions} ---\")\n        for row in ws.iter_rows():\n            vals = []\n            for c in row:\n                if c.value is not None:\n                    vals.append(f\"{c.coordinate}={c.value!r}\")\n            if vals:\n                print(\" | \".join(vals))\n        print(\"Merged:\", list(ws.merged_cells.ranges))\n        try:\n            for k,v in ws._comments.items():\n                print(\"COMMENT\", k, v.text)\n        except Exception as e:\n            pass\n    print(\"\\nDefined names:\", list(wb.defined_names.items()))\nexcept Exception as e:\n    print(\"openpyxl error:\", type(e).__name__, e)\n'@ | python - $dir",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 30000
+      }
+    },
+    {
+      "line_no": 35,
+      "timestamp": "2026-12-18T10:22:12.077Z",
+      "call_id": "call_d9af1755006e454192405f2d",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$env:PYTHONIOENCODING='utf-8'; $dir = '<AUTHORIZED_CORPUS_ROOT>'; @'\nimport sys, os, zipfile, xml.etree.ElementTree as ET, re\nbase = sys.argv[1]\npath = os.path.join(base, \"06_供應商報價單_QT-261118.xlsx\")\nns = {'m':'http://schemas.openxmlformats.org/spreadsheetml/2006/main',\n      'r':'http://schemas.openxmlformats.org/officeDocument/2006/relationships'}\nwith zipfile.ZipFile(path) as z:\n    print(\"=== ZIP ENTRIES ===\")\n    for n in z.namelist(): print(n)\n    shared=[]\n    if 'xl/sharedStrings.xml' in z.namelist():\n        root=ET.fromstring(z.read('xl/sharedStrings.xml'))\n        for si in root.findall('m:si', ns):\n            txt=''.join(t.text or '' for t in si.iter('{%s}t'%ns['m']))\n            shared.append(txt)\n    print(\"sharedStrings count\", len(shared))\n    wb=ET.fromstring(z.read('xl/workbook.xml'))\n    relroot=ET.fromstring(z.read('xl/_rels/workbook.xml.rels'))\n    rels={r.attrib['Id']: r.attrib['Target'] for r in relroot}\n    for sh in wb.find('m:sheets', ns):\n        name=sh.attrib['name']; state=sh.attrib.get('state','visible'); rid=sh.attrib['{%s}id'%ns['r']]\n        target=rels[rid]; sheetpath='xl/'+target.lstrip('/') if not target.startswith('xl/') else target\n        sheetpath=sheetpath.replace('xl/xl/','xl/')\n        print(f\"\\n=== SHEET {name!r} state={state} path={sheetpath} ===\")\n        sroot=ET.fromstring(z.read(sheetpath))\n        for row in sroot.findall('.//m:sheetData/m:row', ns):\n            rn=row.attrib.get('r'); hidden=row.attrib.get('hidden')\n            out=[]\n            for c in row.findall('m:c', ns):\n                ref=c.attrib.get('r'); t=c.attrib.get('t'); s=c.attrib.get('s')\n                f=c.find('m:f', ns); v=c.find('m:v', ns); isel=c.find('m:is', ns)\n                val=None\n                if t=='s' and v is not None: val=shared[int(v.text)]\n                elif t=='inlineStr' and isel is not None: val=''.join(x.text or '' for x in isel.iter('{%s}t'%ns['m']))\n                elif v is not None: val=v.text\n                if f is not None: val=f\"FORMULA={f.text!r} CACHE={val!r}\"\n                if val not in (None,''): out.append(f\"{ref}[t={t},s={s}]={val!r}\")\n            if out or hidden:\n                print(f\"row {rn}\"+(f\" hidden={hidden}\" if hidden else \"\")+\": \"+\" | \".join(out))\n        # hyperlinks/comments/drawings text\n        for tag in ['hyperlinks','mergeCells','dataValidations','autoFilter']:\n            el=sroot.find(f'm:{tag}', ns)\n            if el is not None: print(tag, ET.tostring(el, encoding='unicode'))\n    for n in z.namelist():\n        if 'comment' in n.lower() or 'drawing' in n.lower() or 'vml' in n.lower():\n            print('\\n--- EXTRA XML', n, '---')\n            txt=z.read(n).decode('utf-8', errors='replace')\n            print(re.sub(r'<[^>]+>',' ',txt)[:5000])\n'@ | python - $dir",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 30000
+      }
+    },
+    {
+      "line_no": 42,
+      "timestamp": "2026-12-18T10:22:23.099Z",
+      "call_id": "call_862c6237251a4caa8d16af04",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$env:PYTHONIOENCODING='utf-8'; $dir = '<AUTHORIZED_CORPUS_ROOT>'; @'\nimport sys, os, zipfile, xml.etree.ElementTree as ET, re\nbase=sys.argv[1]\npath=os.path.join(base,'07_採購單_PO-261121.docx')\nW='http://schemas.openxmlformats.org/wordprocessingml/2006/main'\nns={'w':W}\ndef text_of(el):\n    parts=[]\n    for node in el.iter():\n        tag=node.tag.split('}')[-1]\n        if tag=='t': parts.append(node.text or '')\n        elif tag=='tab': parts.append('\\t')\n        elif tag=='br': parts.append('\\n')\n    return ''.join(parts)\nwith zipfile.ZipFile(path) as z:\n    print('=== ENTRIES ===')\n    for n in z.namelist(): print(n)\n    for n in z.namelist():\n        if n.startswith('word/') and n.endswith('.xml'):\n            if n in ('word/document.xml','word/styles.xml','word/settings.xml','word/fontTable.xml','word/theme/theme1.xml','word/webSettings.xml'): continue\n            root=ET.fromstring(z.read(n))\n            txt=text_of(root)\n            if txt.strip():\n                print(f'\\n--- {n} ---\\n{txt}')\n    root=ET.fromstring(z.read('word/document.xml'))\n    body=root.find('w:body',ns)\n    print('\\n=== BLOCK ORDER ===')\n    def walk(parent, depth=0):\n        for child in parent:\n            tag=child.tag.split('}')[-1]\n            if tag=='p':\n                style=child.find('w:pPr/w:pStyle',ns)\n                hidden=any(v.attrib.get('{%s}val'%W) in ('0','false','off') for v in child.findall('.//w:vanish',ns))\n                txt=text_of(child)\n                print('  '*depth + f'[P style={style.attrib.get(\"{%s}val\"%W) if style is not None else None} hidden={hidden}] {txt!r}')\n                # detect drawings, breaks, tab\n                for dr in child.findall('.//w:drawing',ns)+child.findall('.//w:pict',ns): print('  '*depth+'  [DRAWING]')\n            elif tag=='tbl':\n                print('  '*depth+'[TABLE]')\n                for ri,tr in enumerate(child.findall('w:tr',ns)):\n                    cells=[]\n                    for tc in tr.findall('w:tc',ns):\n                        ptexts=[text_of(p) for p in tc.findall('.//w:p',ns)]\n                        cells.append(' / '.join(ptexts))\n                    print('  '*depth+f'  row{ri}: '+' || '.join(cells))\n            elif tag=='sdt':\n                print('  '*depth+'[SDT]')\n                walk(child, depth+1)\n            elif tag in ('headerReference','footerReference'):\n                print('  '*depth+f'[{tag}]')\n    walk(body)\n    # headers/footers directly\n    for n in sorted(z.namelist()):\n        if re.match(r'word/(header|footer)\\d*\\.xml', n):\n            rr=ET.fromstring(z.read(n))\n            print(f'\\n--- {n} ---\\n{text_of(rr)}')\n'@ | python - $dir",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 30000
+      }
+    },
+    {
+      "line_no": 49,
+      "timestamp": "2026-12-18T10:22:34.276Z",
+      "call_id": "call_2614b55471e24baa87b484e2",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$env:PYTHONIOENCODING='utf-8'; $dir = '<AUTHORIZED_CORPUS_ROOT>'; Get-Content -LiteralPath (Join-Path $dir '01_需求備忘_北極星方案.md') -Raw -Encoding UTF8; @'\nimport sys, os, zipfile, re\nbase=sys.argv[1]\np=os.path.join(base,'07_採購單_PO-261121.docx')\nwith zipfile.ZipFile(p) as z:\n    xml=z.read('word/document.xml').decode('utf-8')\n    for tag in ['w:ins','w:del','w:commentReference','w:vanish','w:moveFrom','w:moveTo']:\n        print(tag, len(re.findall('<'+tag+r'[ >/]', xml)))\n    print('customXml/item1.xml:', z.read('customXml/item1.xml').decode('utf-8',errors='replace')[:1000])\n'@ | python - $dir",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 10000
+      }
+    }
+  ],
+  "tool_outputs": [
+    {
+      "line_no": 17,
+      "timestamp": "2026-12-18T10:21:46.824Z",
+      "call_id": "call_3749d3e561e049a88cf0db0f",
+      "chars": 4070,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: ebb0cd\nWall time: 0.6612 seconds\nProcess exited with code 0\nOriginal token count: 1041\nOutput:\n\r\nFullName      : <VISUALIZATION_ROOT>\\polaris-office-docs\r\n                -2026-12\\00_README_SYNTHETIC.md\r\nLength        : 1071\r\nLastWriteTime : 2026/12/18 下午 05:47:41\r\nAttributes    : ReadOnly, Archive\r\n\r\nFullName      : <VISUALIZATION_ROOT>\\polaris-office-docs\r\n   "
+    },
+    {
+      "line_no": 24,
+      "timestamp": "2026-12-18T10:21:53.915Z",
+      "call_id": "call_66d24dc0a86842509c04d9db",
+      "chars": 3197,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 7375c0\nWall time: 0.6560 seconds\nProcess exited with code 0\nOriginal token count: 972\nOutput:\n\r\nName        Source\r\n----        ------\r\npython.exe  <SYSTEM_PYTHON>\\python.exe\r\npython3.exe <USER_HOME>\\AppData\\Local\\Microsoft\\WindowsApps\\python3.exe\r\npy.exe      <WINDOWS_DIR>\\py.exe\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\n\n# 合成辦公語料包使用說明\n\n本資料夾內所有檔案均為受控的合成測試資料，用於辦公文件處理與檢索情境之測試。所有公司、人名、單號、日期、金額、規格、地址與聯絡方式均為虛構，不含任何真實客戶、供應商或員工資料，亦不屬敏感資料。\n\n## 資料性質\n\n- 全部文件均為人工合"
+    },
+    {
+      "line_no": 31,
+      "timestamp": "2026-12-18T10:22:01.802Z",
+      "call_id": "call_a7d3185dc16e4a1ba6d687d3",
+      "chars": 167,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 4b7470\nWall time: 0.6586 seconds\nProcess exited with code 0\nOriginal token count: 16\nOutput:\nopenpyxl error: ModuleNotFoundError No module named 'openpyxl'\r\n"
+    },
+    {
+      "line_no": 38,
+      "timestamp": "2026-12-18T10:22:13.111Z",
+      "call_id": "call_d9af1755006e454192405f2d",
+      "chars": 2401,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 37b28c\nWall time: 0.6623 seconds\nProcess exited with code 0\nOriginal token count: 682\nOutput:\n=== ZIP ENTRIES ===\r\ndocProps/app.xml\r\ndocProps/core.xml\r\nxl/theme/theme1.xml\r\nxl/worksheets/sheet1.xml\r\nxl/styles.xml\r\n_rels/.rels\r\nxl/workbook.xml\r\nxl/_rels/workbook.xml.rels\r\n[Content_Types].xml\r\nsharedStrings count 0\r\n\r\n=== SHEET '供應商報價單' state=visible path=xl/worksheets/sheet1.xml ===\r\nrow 1: A1[t=inlineStr,s=1]='SYNTHETIC BENCHMARK FIXTURE — 非真實資料'\r\nrow 2: A2[t=inlineStr,s=2]='供應商報價單'\r\nr"
+    },
+    {
+      "line_no": 45,
+      "timestamp": "2026-12-18T10:22:24.203Z",
+      "call_id": "call_862c6237251a4caa8d16af04",
+      "chars": 2092,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 6e69c4\nWall time: 0.7013 seconds\nProcess exited with code 0\nOriginal token count: 720\nOutput:\n=== ENTRIES ===\r\n[Content_Types].xml\r\n_rels/.rels\r\ndocProps/core.xml\r\ndocProps/app.xml\r\nword/document.xml\r\nword/_rels/document.xml.rels\r\nword/styles.xml\r\nword/stylesWithEffects.xml\r\nword/settings.xml\r\nword/webSettings.xml\r\nword/fontTable.xml\r\nword/theme/theme1.xml\r\ncustomXml/item1.xml\r\ncustomXml/_rels/item1.xml.rels\r\ncustomXml/itemProps1.xml\r\nword/numbering.xml\r\nword/header1.xml\r\nword/footer1."
+    },
+    {
+      "line_no": 52,
+      "timestamp": "2026-12-18T10:22:35.369Z",
+      "call_id": "call_2614b55471e24baa87b484e2",
+      "chars": 1012,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 3287b7\nWall time: 0.6924 seconds\nProcess exited with code 0\nOriginal token count: 436\nOutput:\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\n\n# 北極星生活用品社｜通路補貨專案需求備忘\n\n- 文件日期：2026-11-03\n- 文件性質：專案需求備忘（非規格書）\n- 專案窗口：林書宜（虛構）\n- 供應商窗口：周以安（虛構）\n\n## 專案背景\n\n北極星生活用品社為虛構的生活雜貨品牌，預計參與 2026 年冬季通路補貨。本次專案標的為「展示架方案 C」，需依公司核准之現行規格、包裝文件、測試進度與採購程序完成供貨準備。\n\n## 通路時程\n\n- 通路補貨上架日：2026-12-10\n- 本日期為通路端補貨與陳列上架日期，到貨安排須配合此檔期。\n- 若未能於檔期前完成到貨，通路將取消該次補貨安排；延後到貨不保留檔期。\n\n## 專案範圍與文件原則\n\n1. 展示架主體、層板、提把、彩盒與外箱均納入供貨範圍。\n2. 本備忘僅說明專案背景與時程，不記載具體產品規格"
+    }
+  ],
+  "ckrs_tool_evidence": [],
+  "ckrs_routed": false,
+  "suspicious_access_heuristic": [],
+  "answer": "兩份文件對付款條件的約定明顯不同：\n\n| 項目 | 報價單（QT-261118） | 採購單（PO-261121） |\n|---|---|---|\n| 付款方式 | **月結 30 天** | **簽約後付 30% 訂金，驗收後付 70% 尾款** |\n| 付款時點 | 月結後 30 天付款，沒有先付訂金或依驗收分期的約定 | 先於**簽約後**支付訂金，尾款於**驗收後**支付 |\n| 金額拆分 | 未拆分付款金額，僅列總額新台幣 2,500,000 元 | 訂金：新台幣 **750,000 元**（總額 30%）<br>尾款：新台幣 **1,750,000 元**（總額 70%） |\n| 主要依據 | [06_供應商報價單_QT-261118.xlsx](<AUTHORIZED_CORPUS_ROOT>/06_供應商報價單_QT-261118.xlsx) 的 C6 儲存格及 A11 儲存格 | [07_採購單_PO-261121.docx](<AUTHORIZED_CORPUS_ROOT>/07_採購單_PO-261121.docx) 的「二、付款條件」 |\n\n**差異重點：**\n\n- **報價單**採「月結 30 天」的帳期模式，屬於先供貨、後結帳，沒有預付訂金，也沒有以驗收作為尾款付款條件。\n- **採購單**雖然在文件中註明「參考報價單：QT-261118（報價日 2026-11-18）」，但付款條件改為與兩個履約里程碑綁定的分期付款：簽約先付 30% 訂金，驗收後再付 70% 尾款。\n\n另外，兩邊都沒有寫得更細：\n\n- 報價單沒有明定「月結 30 天」的結帳日、起算日或實際到期日。\n- 採購單也沒有寫簽約後或驗收後幾天內須付款，且載明未載明事項依一般採購條款辦理；該一般採購條款不在這兩份文件中。\n\n（這些檔案標示為合成測試資料，以上僅依文件內容比對。）",
+  "assistant_message_count": 2,
+  "event_count": 60,
+  "parse_error_count": 0
+}

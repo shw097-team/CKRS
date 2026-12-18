@@ -1,0 +1,366 @@
+{
+  "run_id": "R22",
+  "agent_id": "01a288b6-385a-7e31-8cd4-b76ba863bad3",
+  "rollout_source": "<CODEX_HOME>\\sessions\\2026\\12\\18\\rollout-2026-12-18T18-32-53-01a288b6-385a-7e31-8cd4-b76ba863bad3.jsonl",
+  "rollout_sha256": "bb4fa3f5249fc7a5ae514bd4f2603450102fc4cfd97b7f823978320ff996fed4",
+  "tool_calls": [
+    {
+      "line_no": 14,
+      "timestamp": "2026-12-18T10:33:06.655Z",
+      "call_id": "call_dd1aa679cfed48989d78f178",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -Raw '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\SKILL.md'",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 15,
+      "timestamp": "2026-12-18T10:33:06.674Z",
+      "call_id": "call_582ccefcffbf411eb28683a8",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -Force '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0' | Select-Object Name,Mode,Length",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 24,
+      "timestamp": "2026-12-18T10:33:14.030Z",
+      "call_id": "call_d4a4e0fc518246749a81323b",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' version; python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' plugins",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 25,
+      "timestamp": "2026-12-18T10:33:14.058Z",
+      "call_id": "call_e2c7da1ce47943afb1ec8df6",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -Raw '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\README.md'",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 34,
+      "timestamp": "2026-12-18T10:33:24.860Z",
+      "call_id": "call_88743b760904497cb429a0cb",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$target = '<AUTHORIZED_CORPUS_ROOT>'; $resolved = (Resolve-Path -LiteralPath $target).Path; \"RESOLVED=$resolved\"; Get-ChildItem -LiteralPath $target -Force -Recurse | Select-Object FullName,PSIsContainer,Length,Attributes | Format-List",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 35,
+      "timestamp": "2026-12-18T10:33:24.904Z",
+      "call_id": "call_9b9355dfc845480fb204c5db",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' capabilities",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 5000
+      }
+    },
+    {
+      "line_no": 36,
+      "timestamp": "2026-12-18T10:33:24.949Z",
+      "call_id": "call_44ac762d94754ec2b082df07",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -LiteralPath '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search' -Recurse -File | Select-Object FullName",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 47,
+      "timestamp": "2026-12-18T10:33:35.597Z",
+      "call_id": "call_d83280f719d2427d8fd39918",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$target = '<AUTHORIZED_CORPUS_ROOT>'; Get-Content -Raw -Encoding UTF8 -LiteralPath \"$target\\00_README_SYNTHETIC.md\"; \"`n---MANIFEST---`n\"; Get-Content -Raw -Encoding UTF8 -LiteralPath \"$target\\CORPUS_MANIFEST.json\"",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 48,
+      "timestamp": "2026-12-18T10:33:35.635Z",
+      "call_id": "call_0f2aac42bc6d4f4f89f95691",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' search --help; python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' parse-mature --help",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 5000
+      }
+    },
+    {
+      "line_no": 49,
+      "timestamp": "2026-12-18T10:33:35.674Z",
+      "call_id": "call_006380d4e2774ff6a199860d",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$target = '<AUTHORIZED_CORPUS_ROOT>'; Get-ChildItem -LiteralPath $target -Filter '*.md' | ForEach-Object { \"`n===== $($_.Name) =====`n\"; Get-Content -Raw -Encoding UTF8 -LiteralPath $_.FullName }; \"`n===== 05_樣品申請紀錄.csv =====`n\"; Get-Content -Raw -Encoding UTF8 -LiteralPath \"$target\\05_樣品申請紀錄.csv\"",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 60,
+      "timestamp": "2026-12-18T10:33:46.736Z",
+      "call_id": "call_8799ff5a043b4b828e01a818",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "rg -n \"def (cmd_search|search|parse_mature)|parse-mature|--registry|--scope-id|--out\" '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts' '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search'",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 6000
+      }
+    },
+    {
+      "line_no": 61,
+      "timestamp": "2026-12-18T10:33:46.776Z",
+      "call_id": "call_85a2c19fa2554def95378b98",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -Force '<WORKSPACE>' | Select-Object Name,Mode,Length,Attributes",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 70,
+      "timestamp": "2026-12-18T10:33:53.198Z",
+      "call_id": "call_036c22ff70454900b447c3e8",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; $lines=Get-Content -LiteralPath $p; $lines[470..580] -join \"`n\"",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 71,
+      "timestamp": "2026-12-18T10:33:53.237Z",
+      "call_id": "call_872bb0f9822f4dc19c859316",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\references\\parsing\\ckrs_module.py'; $lines=Get-Content -LiteralPath $p; $lines[720..800] -join \"`n\"",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 72,
+      "timestamp": "2026-12-18T10:33:53.277Z",
+      "call_id": "call_338e36dbd8db476c97757ade",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -LiteralPath '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\tests' -Recurse -File -ErrorAction SilentlyContinue | Select-Object -First 30 FullName",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 83,
+      "timestamp": "2026-12-18T10:33:59.406Z",
+      "call_id": "call_a9819b7583564bedb54a8820",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; $lines=Get-Content -LiteralPath $p; $m=Select-String -Path $p -Pattern 'def _load_registry|def _evaluate_root'; foreach($hit in $m){ \"--- around line $($hit.LineNumber) ---\"; $s=[Math]::Max(0,$hit.LineNumber-1); $e=[Math]::Min($lines.Count-1,$hit.LineNumber+95); $lines[$s..$e] -join \"`n\" }; \"--- parse return ---\"; $q='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\references\\parsing\\ckrs_module.py'; $l2=Get-Content -LiteralPath $q; $m2=Select-String -Path $q -Pattern '^\\s*return \\{' | Select-Object -Last 2; foreach($hit in $m2){ \"--- around line $($hit.LineNumber) ---\"; $s=[Math]::Max(0,$hit.LineNumber-1); $e=[Math]::Min($l2.Count-1,$hit.LineNumber+35); $l2[$s..$e] -join \"`n\" }",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 8000
+      }
+    },
+    {
+      "line_no": 90,
+      "timestamp": "2026-12-18T10:34:04.886Z",
+      "call_id": "call_efe16490c40645738abb4737",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; $lines=Get-Content -LiteralPath $p; $lines[0..45] -join \"`n\"; \"--- _locator_for ---\"; $m=Select-String -Path $p -Pattern 'def _locator_for'; $s=$m[0].LineNumber-1; $lines[$s..($s+45)] -join \"`n\"",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 97,
+      "timestamp": "2026-12-18T10:34:17.853Z",
+      "call_id": "call_16befe191f70435296d75361",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; $lines=Get-Content -LiteralPath $p; $m=Select-String -Path $p -Pattern 'def _search_files_raw'; $s=$m[0].LineNumber-1; $lines[$s..($s+95)] -join \"`n\"",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 104,
+      "timestamp": "2026-12-18T10:34:27.480Z",
+      "call_id": "call_ab12996c2c6547e7941ab3a2",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\references\\parsing\\ckrs_module.py'; $lines=Get-Content -LiteralPath $p; $lines[790..855] -join \"`n\"",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 113,
+      "timestamp": "2026-12-18T10:34:50.842Z",
+      "call_id": "call_073910e568db4eeabcef82b1",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$workspace = '<WORKSPACE>'; $targetParent = '<VISUALIZATION_ROOT>'; $target = Join-Path $targetParent 'polaris-office-docs-2026-12'; $work = Join-Path $workspace 'work\\polaris-office-docs-lookup-20261218'; New-Item -ItemType Directory -Force -Path $work | Out-Null; $registry = Join-Path $work 'registry.json'; $regObj = [ordered]@{ schema_version = 1; scope_id = 'polaris-office-docs-2026-12'; allowed_base = $targetParent; roots = @([ordered]@{ root_id = 'polaris-office-docs-2026-12'; family = 'knowledge'; owner = 'user-authorized-session'; scope = '北極星方案樣品寄達日與申請人查詢'; enabled = $true; authorized = $true; evidence_ref = '本對話使用者指定資料夾'; path = 'polaris-office-docs-2026-12'; kind = 'folder' }) }; $regObj | ConvertTo-Json -Depth 6 | Set-Content -LiteralPath $registry -Encoding UTF8; $ckrs = '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'; $py = (Get-Command python).Source; & $py $ckrs search --registry $registry --query '北極星生活用品社' --scope-id 'polaris-office-docs-2026-12' --out (Join-Path $work 'search-northstar') | Out-File -LiteralPath (Join-Path $work 'search-northstar.stdout.json') -Encoding utf8; \"SEARCH_EXIT=$LASTEXITCODE\"; $ledger = Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $work 'search-northstar\\query-ledger.json') | ConvertFrom-Json; \"ENGINE=$($ledger.engine) STATUS=$($ledger.status)\"; $ledger.roots | ForEach-Object { \"ROOT $($_.root_id): outcome=$($_.outcome), count=$($_.result_count), reason=$($_.reason)\" }; $ledger.findings | ForEach-Object { \"$($_.locator.path):$($_.locator.line) :: $($_.excerpt)\" }",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 5000
+      }
+    },
+    {
+      "line_no": 114,
+      "timestamp": "2026-12-18T10:34:50.884Z",
+      "call_id": "call_dc46c9c3a9b8450cb6c428b9",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$target = '<AUTHORIZED_CORPUS_ROOT>'; $work = '<WORKSPACE>\\work\\polaris-office-docs-lookup-20261218\\parsed'; $ckrs = '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'; $py = (Get-Command python).Source; $files = Get-ChildItem -LiteralPath $target -File | Where-Object { $_.Extension -in '.docx','.pdf','.xlsx' } | Sort-Object Name; foreach ($f in $files) { $safe = $f.Name -replace '[^A-Za-z0-9]+','_'; $out = Join-Path $work $safe; New-Item -ItemType Directory -Force -Path $out | Out-Null; & $py $ckrs parse-mature --path $f.FullName --out $out | Out-File -LiteralPath (Join-Path $out 'stdout.json') -Encoding utf8; \"PARSE_EXIT=$LASTEXITCODE FILE=$($f.Name) OUT=$out\" }",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 4000
+      }
+    },
+    {
+      "line_no": 123,
+      "timestamp": "2026-12-18T10:35:03.239Z",
+      "call_id": "call_c674aec0249146fe84959579",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$p='<WORKSPACE>\\work\\polaris-office-docs-lookup-20261218\\parsed\\05_nonexistent'; $f='<WORKSPACE>\\work\\polaris-office-docs-lookup-20261218\\parsed\\03_C_v3_docx\\document.json'; $doc=Get-Content -Raw -Encoding UTF8 -LiteralPath $f | ConvertFrom-Json; $doc.PSObject.Properties.Name -join ', '; \"--- sample keys ---\"; $doc | ConvertTo-Json -Depth 4 | Select-Object -First 1 | Out-File -Encoding utf8 '<WORKSPACE>\\work\\polaris-office-docs-lookup-20261218\\sample-doc-inspect.json'; $doc.parse_status; $doc.blocks.Count; $doc.blocks | Select-Object -First 3 | ConvertTo-Json -Depth 6",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 4000
+      }
+    },
+    {
+      "line_no": 130,
+      "timestamp": "2026-12-18T10:35:10.758Z",
+      "call_id": "call_451545cf4a9a400bb364551f",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$base='<WORKSPACE>\\work\\polaris-office-docs-lookup-20261218\\parsed'; Get-ChildItem -LiteralPath $base -Directory | Sort-Object Name | ForEach-Object { $j=Join-Path $_.FullName 'document.json'; $doc=Get-Content -Raw -Encoding UTF8 -LiteralPath $j | ConvertFrom-Json; \"`n===== $($doc.path) | status=$($doc.parse_status) | pages=$($doc.pages) tables=$($doc.tables) warnings=$($doc.warnings -join ';') =====\"; foreach($b in $doc.blocks){ if($b.kind -eq 'paragraph'){ \"[$($b.locator)] $($b.text)\" } elseif($b.kind -eq 'table_cell' -or $b.cell){ \"[$($b.locator)] $($b.text)\" } else { $props = $b.PSObject.Properties.Name -join ','; $txt = if($b.text){$b.text}else{($b | ConvertTo-Json -Depth 3 -Compress)}; \"[$($b.locator) | $($b.kind)] $txt\" } }; if($doc.tables){ \"--- TABLES ---\"; $doc.tables | ConvertTo-Json -Depth 5 } }",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 16000
+      }
+    },
+    {
+      "line_no": 137,
+      "timestamp": "2026-12-18T10:35:22.542Z",
+      "call_id": "call_ccbaf178d40040ab9aa1bba8",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$base='<WORKSPACE>\\work\\polaris-office-docs-lookup-20261218\\parsed'; $keywords=@('樣品','申請','寄達','寄到','林書宜','陳柏宇','SMP-','快遞','追蹤','送樣','收件'); Get-ChildItem -LiteralPath $base -Directory | Sort-Object Name | ForEach-Object { $doc=Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $_.FullName 'document.json') | ConvertFrom-Json; $items=@(); foreach($b in $doc.blocks){ if($b.text){ $items += [pscustomobject]@{locator=$b.locator; text=[string]$b.text} } }; if($doc.tables){ foreach($t in $doc.tables){ if($t.cells){ foreach($c in $t.cells){ if($c.text){ $items += [pscustomobject]@{locator=$c.locator; text=[string]$c.text} } } } } }; if($doc.pages){ foreach($pg in $doc.pages){ if($pg.text){ $items += [pscustomobject]@{locator=$pg.locator; text=[string]$pg.text} } } }; $hits = $items | Where-Object { $t=$_.text; ($keywords | Where-Object { $t -like \"*$_*\" }) }; \"`n===== $($doc.path) | hits=$($hits.Count) | status=$($doc.parse_status) =====\"; if($hits){ $hits | ForEach-Object { \"[$($_.locator)] $($_.text -replace \"`r?`n\",' / ')\" } } else { '(no sample/applicant keyword hits)' } }",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 7000
+      }
+    },
+    {
+      "line_no": 144,
+      "timestamp": "2026-12-18T10:35:42.786Z",
+      "call_id": "call_7f8b66dfaa1e47c5af31bca8",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$j='<WORKSPACE>\\work\\polaris-office-docs-lookup-20261218\\parsed\\07_PO_261121_docx\\document.json'; $doc=Get-Content -Raw -Encoding UTF8 -LiteralPath $j | ConvertFrom-Json; \"===== $($doc.path) | status=$($doc.parse_status) =====\"; $doc.blocks | ForEach-Object { \"[$($_.locator)] $($_.text)\" }; \"--- table rows ---\"; $doc.tables | ForEach-Object { \"TABLE $($_.table) ($($_.locator))\"; foreach($r in $_.rows){ ($r -join ' | ') } }",
+        "workdir": "<WORKSPACE>",
+        "max_output_tokens": 5000
+      }
+    },
+    {
+      "line_no": 145,
+      "timestamp": "2026-12-18T10:35:42.828Z",
+      "call_id": "call_cbeb7ea087964476bdab71a2",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$target='<AUTHORIZED_CORPUS_ROOT>'; $manifest=Get-Content -Raw -Encoding UTF8 -LiteralPath \"$target\\CORPUS_MANIFEST.json\" | ConvertFrom-Json; $check=@('05_樣品申請紀錄.csv','01_需求備忘_北極星方案.md','07_採購單_PO-261121.docx'); foreach($name in $check){ $entry=$manifest.files | Where-Object relative_path -eq $name; $actual=(Get-FileHash -Algorithm SHA256 -LiteralPath \"$target\\$name\").Hash.ToLower(); \"$name MATCH=$($actual -eq $entry.sha256) SHA256=$actual\" }",
+        "workdir": "<WORKSPACE>"
+      }
+    },
+    {
+      "line_no": 146,
+      "timestamp": "2026-12-18T10:35:42.871Z",
+      "call_id": "call_9233ca04762242fea210e21f",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$workspace='<WORKSPACE>'; $work=Join-Path $workspace 'work\\polaris-office-docs-lookup-20261218'; $registry=Join-Path $work 'registry.json'; $ckrs='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'; $py=(Get-Command python).Source; & $py $ckrs search --registry $registry --query 'SMP-261107' --scope-id 'polaris-office-docs-2026-12' --out (Join-Path $work 'search-SMP-261107') | Out-Null; \"SEARCH2_EXIT=$LASTEXITCODE\"; $ledger=Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $work 'search-SMP-261107\\query-ledger.json') | ConvertFrom-Json; \"ENGINE=$($ledger.engine) OUTCOME=$($ledger.roots[0].outcome) COUNT=$($ledger.roots[0].result_count)\"; $ledger.findings | ForEach-Object { \"$($_.locator.path):$($_.locator.line):$($_.locator.column) :: $($_.excerpt)\" }",
+        "workdir": "<WORKSPACE>"
+      }
+    }
+  ],
+  "ckrs_tool_evidence": [
+    {
+      "line_no": 14,
+      "name": "exec_command",
+      "command": "Get-Content -Raw '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\SKILL.md'"
+    },
+    {
+      "line_no": 24,
+      "name": "exec_command",
+      "command": "python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' version; python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' plugins"
+    },
+    {
+      "line_no": 35,
+      "name": "exec_command",
+      "command": "python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' capabilities"
+    },
+    {
+      "line_no": 36,
+      "name": "exec_command",
+      "command": "Get-ChildItem -LiteralPath '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search' -Recurse -File | Select-Object FullName"
+    },
+    {
+      "line_no": 48,
+      "name": "exec_command",
+      "command": "python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' search --help; python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' parse-mature --help"
+    },
+    {
+      "line_no": 60,
+      "name": "exec_command",
+      "command": "rg -n \"def (cmd_search|search|parse_mature)|parse-mature|--registry|--scope-id|--out\" '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts' '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search'"
+    },
+    {
+      "line_no": 70,
+      "name": "exec_command",
+      "command": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; $lines=Get-Content -LiteralPath $p; $lines[470..580] -join \"`n\""
+    },
+    {
+      "line_no": 71,
+      "name": "exec_command",
+      "command": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\references\\parsing\\ckrs_module.py'; $lines=Get-Content -LiteralPath $p; $lines[720..800] -join \"`n\""
+    },
+    {
+      "line_no": 83,
+      "name": "exec_command",
+      "command": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; $lines=Get-Content -LiteralPath $p; $m=Select-String -Path $p -Pattern 'def _load_registry|def _evaluate_root'; foreach($hit in $m){ \"--- around line $($hit.LineNumber) ---\"; $s=[Math]::Max(0,$hit.LineNumber-1); $e=[Math]::Min($lines.Count-1,$hit.LineNumber+95); $lines[$s..$e] -join \"`n\" }; \"--- parse return ---\"; $q='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\references\\parsing\\ckrs_module.py'; $l2=Get-Content -LiteralPath $q; $m2=Select-String -Path $q -Pattern '^\\s*return \\{' | Select-Object -Last 2; foreach($hit in $m2){ \"--- around line $($hit.LineNumber) ---\"; $s=[Math]::Max(0,$hit.LineNumber-1); $e=[Math]::Min($l2.Count-1,$hit.LineNumber+35); $l2[$s..$e] -join \"`n\" }"
+    },
+    {
+      "line_no": 90,
+      "name": "exec_command",
+      "command": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; $lines=Get-Content -LiteralPath $p; $lines[0..45] -join \"`n\"; \"--- _locator_for ---\"; $m=Select-String -Path $p -Pattern 'def _locator_for'; $s=$m[0].LineNumber-1; $lines[$s..($s+45)] -join \"`n\""
+    },
+    {
+      "line_no": 97,
+      "name": "exec_command",
+      "command": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; $lines=Get-Content -LiteralPath $p; $m=Select-String -Path $p -Pattern 'def _search_files_raw'; $s=$m[0].LineNumber-1; $lines[$s..($s+95)] -join \"`n\""
+    },
+    {
+      "line_no": 104,
+      "name": "exec_command",
+      "command": "$p='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\references\\parsing\\ckrs_module.py'; $lines=Get-Content -LiteralPath $p; $lines[790..855] -join \"`n\""
+    },
+    {
+      "line_no": 113,
+      "name": "exec_command",
+      "command": "$workspace = '<WORKSPACE>'; $targetParent = '<VISUALIZATION_ROOT>'; $target = Join-Path $targetParent 'polaris-office-docs-2026-12'; $work = Join-Path $workspace 'work\\polaris-office-docs-lookup-20261218'; New-Item -ItemType Directory -Force -Path $work | Out-Null; $registry = Join-Path $work 'registry.json'; $regObj = [ordered]@{ schema_version = 1; scope_id = 'polaris-office-docs-2026-12'; allowed_base = $targetParent; roots = @([ordered]@{ root_id = 'polaris-office-docs-2026-12'; family = 'knowledge'; owner = 'user-authorized-session'; scope = '北極星方案樣品寄達日與申請人查詢'; enabled = $true; authorized = $true; evidence_ref = '本對話使用者指定資料夾'; path = 'polaris-office-docs-2026-12'; kind = 'folder' }) }; $regObj | ConvertTo-Json -Depth 6 | Set-Content -LiteralPath $registry -Encoding UTF8; $ckrs = '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'; $py = (Get-Command python).Source; "
+    },
+    {
+      "line_no": 114,
+      "name": "exec_command",
+      "command": "$target = '<AUTHORIZED_CORPUS_ROOT>'; $work = '<WORKSPACE>\\work\\polaris-office-docs-lookup-20261218\\parsed'; $ckrs = '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'; $py = (Get-Command python).Source; $files = Get-ChildItem -LiteralPath $target -File | Where-Object { $_.Extension -in '.docx','.pdf','.xlsx' } | Sort-Object Name; foreach ($f in $files) { $safe = $f.Name -replace '[^A-Za-z0-9]+','_'; $out = Join-Path $work $safe; New-Item -ItemType Directory -Force -Path $out | Out-Null; & $py $ckrs parse-mature --path $f.FullName --out $out | Out-File -LiteralPath (Join-Path $out 'stdout.json') -Encoding utf8; \"PARSE_EXIT=$LASTEXITCODE FILE=$($f.Name) OUT=$out\" }"
+    },
+    {
+      "line_no": 146,
+      "name": "exec_command",
+      "command": "$workspace='<WORKSPACE>'; $work=Join-Path $workspace 'work\\polaris-office-docs-lookup-20261218'; $registry=Join-Path $work 'registry.json'; $ckrs='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'; $py=(Get-Command python).Source; & $py $ckrs search --registry $registry --query 'SMP-261107' --scope-id 'polaris-office-docs-2026-12' --out (Join-Path $work 'search-SMP-261107') | Out-Null; \"SEARCH2_EXIT=$LASTEXITCODE\"; $ledger=Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $work 'search-SMP-261107\\query-ledger.json') | ConvertFrom-Json; \"ENGINE=$($ledger.engine) OUTCOME=$($ledger.roots[0].outcome) COUNT=$($ledger.roots[0].result_count)\"; $ledger.findings | ForEach-Object { \"$($_.locator.path):$($_.locator.line):$($_.locator.column) :: $($_.excerpt)\" }"
+    }
+  ],
+  "suspicious_access_heuristic": []
+}

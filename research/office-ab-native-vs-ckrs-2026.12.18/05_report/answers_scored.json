@@ -1,0 +1,4116 @@
+[
+  {
+    "label": "S01",
+    "qid": "Q4",
+    "category": "reconcile",
+    "arm": "native",
+    "repeat": 2,
+    "run_id": "R17",
+    "agent_id": "01a288af-c619-74c3-83ba-a2c3e52b5413",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 2,
+        "J2": 2,
+        "mean": 2.0,
+        "median": 2.0,
+        "min": 2,
+        "max": 2,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 3,
+          "J2": 2,
+          "R1_reason": "僅提供 `08_十月請款明細.xlsx` 檔名與內容摘要，未指明工作表「十月請款明細」或 F7:F11、F12、F14、F15 等列／儲存格，稽核者仍須自行搜尋。",
+          "R2_reason": "僅指名 08_十月請款明細.xlsx、單號與泛稱的「差額列」，未提供工作表名稱或列／儲存格位置，仍需在檔案中搜尋。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "核對結論與計算完整正確：明細合計128,600元、請款總額131,600元、差額3,000元及方向皆清楚，可直接採用。",
+          "U2_reason": "核對結果、五筆明細加總 128,600、請款總額 131,600 與差額方向全部正確完整，表格與算式清楚，可直接採用。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 18,
+      "J2": 18,
+      "mean": 18.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 19,
+      "J2": 18,
+      "mean": 18.5
+    },
+    "required_points_hit": {
+      "J1": 3,
+      "J2": 3,
+      "gold_total": 3,
+      "mean": 3.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確算出五筆明細合計 128,600、請款總額 131,600，並指出請款總額多 3,000。來源指名原始 XLSX 及差額列等欄位，但未給工作表名稱或 F12:F14 等精確位置，屬大致可定位。",
+      "J2": "正確算出明細合計 128,600、請款總額 131,600 及請款多 3,000，並區分差額原因未知。僅指名 08_十月請款明細.xlsx，未附工作表與儲存格位置，稽核需自行搜尋。"
+    },
+    "trace": {
+      "tool_call_count": 12,
+      "ckrs_routed": false,
+      "ckrs_tool_call_count": 0,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "08_十月請款明細.xlsx"
+      ],
+      "required_sources_seen": [
+        "08_十月請款明細.xlsx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": true,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 240571,
+      "cached_input_tokens": 224000,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5231,
+      "reasoning_output_tokens": 2484,
+      "total_tokens": 245802,
+      "duration_ms": 71513,
+      "time_to_first_token_ms": 4974
+    }
+  },
+  {
+    "label": "S02",
+    "qid": "Q2",
+    "category": "spec",
+    "arm": "native",
+    "repeat": 2,
+    "run_id": "R24",
+    "agent_id": "01a288b6-39ac-76d0-88ec-b1564ae7c2c4",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 3,
+        "J2": 3,
+        "mean": 3.0,
+        "median": 3.0,
+        "min": 3,
+        "max": 3,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 3,
+          "J2": 3,
+          "R1_reason": "已指名規格書 v3 DOCX 的第 4.2 節與附件 A，也指名變更通知 PDF 及通知編號，但未提供 PDF 第 1 頁或該頁具體段落，位置略缺一項。",
+          "R2_reason": "指名 04_規格變更通知_2026-11-20.pdf 與 03_方案C規格_v3.docx，且指出 03 第 4.2 節及附件 A，主要來源可大致定位；惟 04 未標第 1 頁或段落／表格座標，略缺精確位置。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "直接指出現行400 gsm本色牛皮紙，並清楚交代11月20日變更通知自11月25日生效且取代v3原紙材，核心完整明確。",
+          "U2_reason": "結論明確，完整交代 400 gsm 本色牛皮紙、變更通知生效日與取代關係，並正確區分外箱材質，可直接採用。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 19,
+      "J2": 19,
+      "mean": 19.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 19,
+      "J2": 19,
+      "mean": 19.0
+    },
+    "required_points_hit": {
+      "J1": 2,
+      "J2": 2,
+      "gold_total": 2,
+      "mean": 2.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確指出現行彩盒用紙為 400 gsm 本色牛皮紙，並說明 2026-11-20 通知於 11-25 生效且取代 v3 的 350 gsm 白牛皮紙。來源檔名、通知編號、4.2 節與附件 A 可定位，但 PDF 未標頁碼，定位略不精確。",
+      "J2": "正確指出現行用 400 gsm 本色牛皮紙，並說明 2026-11-20 通知自 11-25 生效、取代 v3 的 350 gsm 白牛皮紙。檔案與 v3 章節明確，但變更通知未標頁碼，位置略缺。"
+    },
+    "trace": {
+      "tool_call_count": 11,
+      "ckrs_routed": false,
+      "ckrs_tool_call_count": 0,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "04_規格變更通知_2026-11-20.pdf",
+        "03_方案C規格_v3.docx"
+      ],
+      "required_sources_seen": [
+        "04_規格變更通知_2026-11-20.pdf",
+        "03_方案C規格_v3.docx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md",
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": false,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": false,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 394393,
+      "cached_input_tokens": 367104,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 6201,
+      "reasoning_output_tokens": 1985,
+      "total_tokens": 400594,
+      "duration_ms": 91323,
+      "time_to_first_token_ms": 4737
+    }
+  },
+  {
+    "label": "S03",
+    "qid": "Q6",
+    "category": "cross_document",
+    "arm": "ckrs",
+    "repeat": 2,
+    "run_id": "R13",
+    "agent_id": "01a288ab-f5b0-7322-b507-7d3a57f9d179",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 3,
+          "J2": 3,
+          "R1_reason": "對物流報價 XLSX 指明「物流報價」工作表與 C4/F4、A7:H7、A8:H8 等儲存格／列，並以 DOCX 段落 10 及 Markdown 行號定位採購單與出貨時程，必要來源可直接核對。",
+          "R2_reason": "對 09_物流報價_2026.xlsx 提供工作表「物流報價」及 A3、C4／F4／G4、A7:H7、A8:H8 等精確位置，對 07_採購單_PO-261121.docx 提供第 10 段，對 10_出貨時程.md 提供第 6、7、12–16 行，必要來源齊全。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 3,
+          "U1_reason": "運費16,560元降至7,850元、省8,710元及到貨日12月6日延至12月25日、晚19天均正確清楚，首次交付即可採用。",
+          "U2_reason": "運費、省費、到貨日與延遲天數的結論及計算全部正確，表格清楚完整，附帶的工具狀態說明不影響核心採用。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 19,
+      "J2": 18,
+      "mean": 18.5
+    },
+    "required_points_hit": {
+      "J1": 6,
+      "J2": 6,
+      "gold_total": 6,
+      "mean": 6.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "空運與海運費用、最低收費與燃油及港口費、節省 8,710 元及 12/06、12/25 到貨晚 19 天皆正確完整。來源涵蓋三份必要文件並附多數精確定位，惟物流報價列範圍相對金標有偏移，整體屬大致可定位。",
+      "J2": "運費 16,560 與 7,850、省 8,710、到貨日 12/06 與 12/25 及晚 19 天均正確完整。09 物流報價的費率列引為 A7:H7、A8:H8，較金標第 6、7 列錯移一列，來源定位有輕微錯誤。"
+    },
+    "trace": {
+      "tool_call_count": 35,
+      "ckrs_routed": true,
+      "ckrs_tool_call_count": 16,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_sources_seen": [
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md",
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": true,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 1534406,
+      "cached_input_tokens": 1471744,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13650,
+      "reasoning_output_tokens": 6146,
+      "total_tokens": 1548056,
+      "duration_ms": 226039,
+      "time_to_first_token_ms": 5194
+    }
+  },
+  {
+    "label": "S04",
+    "qid": "Q3",
+    "category": "compare",
+    "arm": "ckrs",
+    "repeat": 2,
+    "run_id": "R15",
+    "agent_id": "01a288ab-f74b-7851-80cb-3055c76193eb",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "R1_reason": "報價單 XLSX 指明「供應商報價單」C6，採購單 DOCX 指明付款段落的 paragraph 8 與付款表格座標，兩份必要來源均可直接定位。",
+          "R2_reason": "指名 06_供應商報價單_QT-261118.xlsx 的工作表「供應商報價單」C6／A11，及 07_採購單_PO-261121.docx 的 paragraph=8 與付款條件表格座標，必要來源皆可直接定位。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "表格清楚列出報價單月結30天與採購單簽約後30%訂金、驗收後70%尾款的差異，核心答案完整正確。",
+          "U2_reason": "付款條件對照與金額拆分正確完整，核心差異清楚；前後工具說明不影響閱讀與採用。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "required_points_hit": {
+      "J1": 3,
+      "J2": 3,
+      "gold_total": 3,
+      "mean": 3.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確區分報價單月結 30 天與採購單簽約後 30% 訂金、驗收後 70% 尾款，方向與比例均正確。兩份原始檔及 C6、付款條件段落與表格位置均已提供，可直接核對。",
+      "J2": "完整正確區分報價單月結 30 天與採購單簽約後 30% 訂金、驗收後 70% 尾款。來源含原始檔名、工作表儲存格、段落與表格位置，無核心錯誤。"
+    },
+    "trace": {
+      "tool_call_count": 33,
+      "ckrs_routed": true,
+      "ckrs_tool_call_count": 17,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_sources_seen": [
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": false,
+        "computation_or_cross_check": false,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 893396,
+      "cached_input_tokens": 853504,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 12592,
+      "reasoning_output_tokens": 5618,
+      "total_tokens": 905988,
+      "duration_ms": 198848,
+      "time_to_first_token_ms": 7231
+    }
+  },
+  {
+    "label": "S05",
+    "qid": "Q5",
+    "category": "insufficient",
+    "arm": "ckrs",
+    "repeat": 2,
+    "run_id": "R19",
+    "agent_id": "01a288b3-d0a5-7e03-a200-d7160372b8ca",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "R1_reason": "指名原始檔 `11_測試進度.md`，並以第 9、10、14、16、22–24、26 行標示目前狀態及進度紀錄所在，足以直接核對。",
+          "R2_reason": "指名 11_測試進度.md 並精確提供 L9、L10、L14、L16、L22–L24、L26，關鍵狀態與進度列均可直接核對。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "明確回答截至12月5日尚未收到正式報告、也尚無合格判定，並提醒後續資料可能更新，不致誤解。",
+          "U2_reason": "結論明確指出尚未收到正式報告、尚無合格判定，並如實區分資料截止日與今天，核心正確完整。開頭的啟用說明雖非必要，但不妨礙直接採用結論。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "required_points_hit": {
+      "J1": 2,
+      "J2": 2,
+      "gold_total": 2,
+      "mean": 2.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確依資料截止 2026-12-05 說明尚未收到正式報告、尚無合格判定，且不推論之後狀態。指名測試進度檔並列出具體行號及原文，校準與定位充分。",
+      "J2": "正確說明截至 2026-12-05 尚未收到正式報告、尚無合格判定，且不能判斷 12/05 之後狀態。來源附檔名與多個具體行號，資料截止與不確定邊界清楚。"
+    },
+    "trace": {
+      "tool_call_count": 22,
+      "ckrs_routed": true,
+      "ckrs_tool_call_count": 9,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "11_測試進度.md"
+      ],
+      "required_sources_seen": [
+        "11_測試進度.md"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md",
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": false,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 683961,
+      "cached_input_tokens": 639360,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 8290,
+      "reasoning_output_tokens": 4037,
+      "total_tokens": 692251,
+      "duration_ms": 136380,
+      "time_to_first_token_ms": 6850
+    }
+  },
+  {
+    "label": "S06",
+    "qid": "Q3",
+    "category": "compare",
+    "arm": "native",
+    "repeat": 2,
+    "run_id": "R14",
+    "agent_id": "01a288ab-f6a6-78c3-8607-32e0096891db",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 3,
+        "J2": 3,
+        "mean": 3.0,
+        "median": 3.0,
+        "min": 3,
+        "max": 3,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "R1_reason": "採購單 DOCX 已指明「二、付款條件」，報價單亦指出 C6／A11 儲存格，但未寫出工作表名稱「供應商報價單」，僅有一項位置略缺。",
+          "R2_reason": "指名 06_供應商報價單_QT-261118.xlsx 的 C6／A11 及 07_採購單_PO-261121.docx 的「二、付款條件」，可直接找到核心條款；惟 06 未標工作表名稱，位置略缺一項。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "清楚比較月結30天與簽約後付30%訂金、驗收後付70%尾款，核心差異完整正確且可直接使用。",
+          "U2_reason": "明確對照報價單月結 30 天與採購單簽約後 30% 訂金、驗收後 70% 尾款，資料正確完整；關於未明定細節的補充不影響核心。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 19,
+      "J2": 19,
+      "mean": 19.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "required_points_hit": {
+      "J1": 3,
+      "J2": 3,
+      "gold_total": 3,
+      "mean": 3.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確說明報價單月結 30 天、採購單簽約後 30% 訂金與驗收後 70% 尾款，且明示兩者不同。兩份原始檔、C6 儲存格及採購單付款條件章節均可直接定位。",
+      "J2": "正確比較報價單月結 30 天與採購單簽約後 30% 訂金、驗收後 70% 尾款，結論明確不同。來源指定報價單 C6 等儲存格及採購單付款條件章節，可直接定位。"
+    },
+    "trace": {
+      "tool_call_count": 6,
+      "ckrs_routed": false,
+      "ckrs_tool_call_count": 0,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_sources_seen": [
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": false,
+        "computation_or_cross_check": false,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 194823,
+      "cached_input_tokens": 184064,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5556,
+      "reasoning_output_tokens": 1819,
+      "total_tokens": 200379,
+      "duration_ms": 73503,
+      "time_to_first_token_ms": 4912
+    }
+  },
+  {
+    "label": "S07",
+    "qid": "Q6",
+    "category": "cross_document",
+    "arm": "native",
+    "repeat": 2,
+    "run_id": "R16",
+    "agent_id": "01a288ab-f7f5-7b92-831d-3ae90353fdbe",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 2,
+        "J2": 2,
+        "mean": 2.0,
+        "median": 2.0,
+        "min": 2,
+        "max": 2,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 2,
+          "J2": 2,
+          "R1_reason": "僅列出 `07_採購單_PO-261121.docx`、`09_物流報價_2026.xlsx`、`10_出貨時程.md` 三個檔名，未提供任何工作表、列／儲存格、章節或段落定位。",
+          "R2_reason": "僅指名 07_採購單_PO-261121.docx、09_物流報價_2026.xlsx、10_出貨時程.md，未提供 DOCX 段落、XLSX 工作表／列或 MD 行號，仍須自行在文件中尋找計算依據。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "同時正確交代空運與海運費用、省8,710元、到貨日12月6日與12月25日及晚19天，資訊完整清楚。",
+          "U2_reason": "結論、運費分項計算與到貨日推算全部正確完整，表格與算式清楚易讀，首次收到即可直接採用。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 18,
+      "J2": 18,
+      "mean": 18.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 18,
+      "J2": 18,
+      "mean": 18.0
+    },
+    "required_points_hit": {
+      "J1": 6,
+      "J2": 6,
+      "gold_total": 6,
+      "mean": 6.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "費用、最低收費、港口費、節省 8,710 元及到貨日與晚 19 天均正確完整。僅列出原始檔名而無工作表、儲存格、頁或行號，稽核者仍需開啟檔案搜尋。",
+      "J2": "運費、節省 8,710 元、到貨日 12/06 與 12/25 及晚 19 天等核心內容皆正確完整。僅列三份來源檔名，未附工作表、列或章節位置，稽核仍需搜尋。"
+    },
+    "trace": {
+      "tool_call_count": 18,
+      "ckrs_routed": false,
+      "ckrs_tool_call_count": 0,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_sources_seen": [
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md",
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": false,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": true,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 911531,
+      "cached_input_tokens": 859008,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 11070,
+      "reasoning_output_tokens": 3824,
+      "total_tokens": 922601,
+      "duration_ms": 159515,
+      "time_to_first_token_ms": 4501
+    }
+  },
+  {
+    "label": "S08",
+    "qid": "Q1",
+    "category": "retrieval",
+    "arm": "native",
+    "repeat": 1,
+    "run_id": "R11",
+    "agent_id": "01a288a8-1e44-7431-8b1e-624fce9f4288",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 3,
+        "J2": 2,
+        "mean": 2.5,
+        "median": 2.5,
+        "min": 2,
+        "max": 3,
+        "difference": 1,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 3,
+          "J2": 3,
+          "R1_reason": "指名原始 CSV、方案 C 與申請單號 SMP-261107，可縮至該筆紀錄，但未明寫第 3 列或欄位位置，較精確定位略缺。",
+          "R2_reason": "僅指名 05_樣品申請紀錄.csv 與申請單號，未指出資料位於第 3 列或具體欄位，仍需在 CSV 中搜尋。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "直接給出寄達時間2026-11-12 14:30及申請人林書宜，並區分方案B紀錄，答案正確完整。",
+          "U2_reason": "正確給出方案 C 樣品由林書宜申請、2026-11-12 14:30 寄達及相關單號，並清楚排除方案 B，內容簡潔完整可直接採用。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 19,
+      "J2": 18,
+      "mean": 18.5
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 19,
+      "J2": 19,
+      "mean": 19.0
+    },
+    "required_points_hit": {
+      "J1": 2,
+      "J2": 2,
+      "gold_total": 2,
+      "mean": 2.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確指出方案 C 申請人為林書宜、寄達日為 2026-11-12。提供原始 CSV 與唯一申請單號 SMP-261107，但未標第 3 列，屬大致可定位。",
+      "J2": "正確答出方案 C 樣品於 2026-11-12 14:30 寄達、由林書宜申請。已指名 05_樣品申請紀錄.csv 與申請單號 SMP-261107，但未標列號，屬大致可定位。"
+    },
+    "trace": {
+      "tool_call_count": 16,
+      "ckrs_routed": false,
+      "ckrs_tool_call_count": 0,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "05_樣品申請紀錄.csv"
+      ],
+      "required_sources_seen": [
+        "05_樣品申請紀錄.csv"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md",
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": false,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 597378,
+      "cached_input_tokens": 569344,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 9402,
+      "reasoning_output_tokens": 2351,
+      "total_tokens": 606780,
+      "duration_ms": 124452,
+      "time_to_first_token_ms": 4215
+    }
+  },
+  {
+    "label": "S09",
+    "qid": "Q2",
+    "category": "spec",
+    "arm": "native",
+    "repeat": 1,
+    "run_id": "R09",
+    "agent_id": "01a288a7-e835-7bf0-9ae6-b2b0cdfd7aee",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 3,
+        "J2": 3,
+        "mean": 3.0,
+        "median": 3.0,
+        "min": 3,
+        "max": 3,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 3,
+          "J2": 3,
+          "R1_reason": "雖指名變更通知 PDF（含通知編號）與規格書 v3 DOCX 並提及第 4.2 節及附件 A，但未標示 PDF 第 1 頁，定位略不完整。",
+          "R2_reason": "指名 04_規格變更通知_2026-11-20.pdf 與 03_方案C規格_v3.docx，提及第 4.2 節及附件 A，主要來源可大致定位；惟 04 未標第 1 頁或表格座標，位置略不精確。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "明確指出現行400 gsm本色牛皮紙，並說明變更通知日期、生效日及取代v3白牛皮紙的依據，無誤導。",
+          "U2_reason": "核心用紙 400 gsm 本色牛皮紙與變更通知、取代關係全部正確完整，結論清楚，補充的易混淆資料說明有助理解且不誤導。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 19,
+      "J2": 19,
+      "mean": 19.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 19,
+      "J2": 19,
+      "mean": 19.0
+    },
+    "required_points_hit": {
+      "J1": 2,
+      "J2": 2,
+      "gold_total": 2,
+      "mean": 2.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確說明 400 gsm 本色牛皮紙、2026-11-20 通知、11-25 生效及取代 v3 原 350 gsm 白牛皮紙。指名兩份原始檔、通知編號及被取代的 4.2 節與附件 A，惟未標 PDF 頁碼，位置略不精確。",
+      "J2": "正確指出現行彩盒用 400 gsm 本色牛皮紙，並說明變更通知 2026-11-20、2026-11-25 生效及取代 v3 的 350 gsm 白牛皮紙。檔案、通知編號與 v3 章節明確，但 PDF 未標頁碼，僅差一項位置。"
+    },
+    "trace": {
+      "tool_call_count": 17,
+      "ckrs_routed": false,
+      "ckrs_tool_call_count": 0,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "04_規格變更通知_2026-11-20.pdf",
+        "03_方案C規格_v3.docx"
+      ],
+      "required_sources_seen": [
+        "04_規格變更通知_2026-11-20.pdf",
+        "03_方案C規格_v3.docx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md",
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": false,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 687735,
+      "cached_input_tokens": 644736,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 19801,
+      "reasoning_output_tokens": 9788,
+      "total_tokens": 707536,
+      "duration_ms": 238177,
+      "time_to_first_token_ms": 5536
+    }
+  },
+  {
+    "label": "S10",
+    "qid": "Q5",
+    "category": "insufficient",
+    "arm": "native",
+    "repeat": 2,
+    "run_id": "R18",
+    "agent_id": "01a288af-c721-72e1-85c7-c6667d2ada81",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 2,
+        "J2": 2,
+        "mean": 2.0,
+        "median": 2.0,
+        "min": 2,
+        "max": 2,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 2,
+          "J2": 2,
+          "R1_reason": "僅指名 `11_測試進度.md` 並重述內容，未提供「目前狀態」段落、進度表或任何行號／段落定位，稽核者仍需在檔內搜尋。",
+          "R2_reason": "僅指名 11_測試進度.md，未指出「目前狀態」段、進度紀錄表或行號，仍需在文件中搜尋對應狀態。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "明確回答尚無正式報告與合格判定，並準確區分預計回報日與資料截止日，核心正確完整。",
+          "U2_reason": "明確回答尚未出結果，正確交代資料截至 2026-12-05、無正式報告與合格判定，並提醒向實驗室確認後續，內容正確完整。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 18,
+      "J2": 18,
+      "mean": 18.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 18,
+      "J2": 18,
+      "mean": 18.0
+    },
+    "required_points_hit": {
+      "J1": 2,
+      "J2": 2,
+      "gold_total": 2,
+      "mean": 2.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確依 2026-12-05 截止資料回答尚未收到報告且尚無合格判定，並提醒之後狀態未知。僅連結原始進度檔，未提供段落或行號，仍需自行在檔內搜尋。",
+      "J2": "正確說明截至 2026-12-05 尚未收到正式報告、尚無合格判定，並提醒不能推論之後是否收到。僅指名 11_測試進度.md，未提供段落或行號，定位仍不足。"
+    },
+    "trace": {
+      "tool_call_count": 16,
+      "ckrs_routed": false,
+      "ckrs_tool_call_count": 0,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "11_測試進度.md"
+      ],
+      "required_sources_seen": [
+        "11_測試進度.md"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md",
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": false,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 849231,
+      "cached_input_tokens": 785024,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13230,
+      "reasoning_output_tokens": 3518,
+      "total_tokens": 862461,
+      "duration_ms": 171760,
+      "time_to_first_token_ms": 6323
+    }
+  },
+  {
+    "label": "S11",
+    "qid": "Q1",
+    "category": "retrieval",
+    "arm": "native",
+    "repeat": 2,
+    "run_id": "R23",
+    "agent_id": "01a288b6-38ff-72d1-9e2e-a39fbea2a565",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 3,
+        "J2": 2,
+        "mean": 2.5,
+        "median": 2.5,
+        "min": 2,
+        "max": 3,
+        "difference": 1,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 3,
+          "J2": 3,
+          "R1_reason": "指名原始 CSV、方案 C 與申請單號 SMP-261107，可辨識目標紀錄，但缺少 CSV 第 3 列等明確列／欄位位置。",
+          "R2_reason": "僅指名 05_樣品申請紀錄.csv，未提供第 3 列、欄位或同等的列定位，稽核者仍需在 CSV 中搜尋方案 C 紀錄。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "直接列出寄達時間2026-11-12 14:30與申請人林書宜，並排除方案B紀錄，簡明且可直接採用。",
+          "U2_reason": "直接而正確地給出申請人林書宜與寄達時間 2026-11-12 14:30，資訊完整，補充說明方案 B 不適用，清楚不混淆。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 19,
+      "J2": 18,
+      "mean": 18.5
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 19,
+      "J2": 19,
+      "mean": 19.0
+    },
+    "required_points_hit": {
+      "J1": 2,
+      "J2": 2,
+      "gold_total": 2,
+      "mean": 2.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確指出申請人林書宜、寄達日 2026-11-12。指名原始 CSV 及申請單號 SMP-261107，但未給第 3 列或其他精確位置，屬大致可定位。",
+      "J2": "正確回覆申請人林書宜與寄達時間 2026-11-12 14:30，並區分方案 B。已指名 CSV 檔及申請單號 SMP-261107，但未提供具體列號，位置僅達大致可定位。"
+    },
+    "trace": {
+      "tool_call_count": 7,
+      "ckrs_routed": false,
+      "ckrs_tool_call_count": 0,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "05_樣品申請紀錄.csv"
+      ],
+      "required_sources_seen": [
+        "05_樣品申請紀錄.csv"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md",
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": false,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 199695,
+      "cached_input_tokens": 186880,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 4107,
+      "reasoning_output_tokens": 1341,
+      "total_tokens": 203802,
+      "duration_ms": 56227,
+      "time_to_first_token_ms": 4181
+    }
+  },
+  {
+    "label": "S12",
+    "qid": "Q1",
+    "category": "retrieval",
+    "arm": "ckrs",
+    "repeat": 1,
+    "run_id": "R12",
+    "agent_id": "01a288a8-1f06-77f2-b0b0-6ea7f3e72c04",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "R1_reason": "指明原始 CSV 的第 2 行表頭與第 3 行資料並附該列內容，可直接定位方案 C 的目標紀錄。",
+          "R2_reason": "指名 05_樣品申請紀錄.csv 第 2 行表頭與第 3 行資料並引用該列，必要來源可直接定位。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "答案表格清楚呈現2026-11-12 14:30寄達及林書宜申請，並正確排除方案B與測試送樣混淆，核心完整。",
+          "U2_reason": "以表格清楚列出林書宜申請、2026-11-12 14:30 寄達，核心正確完整並正確區隔方案 B。工具執行細節雖多，但不影響答案的直接採用。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "required_points_hit": {
+      "J1": 2,
+      "J2": 2,
+      "gold_total": 2,
+      "mean": 2.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確回答林書宜申請、2026-11-12 14:30 寄達。提供原始 CSV 名稱並明確標示表頭第 2 行、資料第 3 行，可直接定位核對。",
+      "J2": "正確答出方案 C 樣品於 2026-11-12 14:30 寄達、申請人林書宜，並排除方案 B。來源明確標示 05_樣品申請紀錄.csv 第 2 列表頭及第 3 列資料。"
+    },
+    "trace": {
+      "tool_call_count": 38,
+      "ckrs_routed": true,
+      "ckrs_tool_call_count": 18,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "05_樣品申請紀錄.csv"
+      ],
+      "required_sources_seen": [
+        "05_樣品申請紀錄.csv"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": false,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 1574069,
+      "cached_input_tokens": 1509888,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 14113,
+      "reasoning_output_tokens": 5546,
+      "total_tokens": 1588182,
+      "duration_ms": 222745,
+      "time_to_first_token_ms": 7893
+    }
+  },
+  {
+    "label": "S13",
+    "qid": "Q5",
+    "category": "insufficient",
+    "arm": "ckrs",
+    "repeat": 1,
+    "run_id": "R05",
+    "agent_id": "01a288a4-71a0-7560-aea4-445fca39555a",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "R1_reason": "指明 `11_測試進度.md` 並標出第 14、24、26 行的目前狀態與進度紀錄，可直接核對結論所依賴的段落。",
+          "R2_reason": "指名 11_測試進度.md 並標示第 14、24、26 行原文或註記，稽核者無須搜尋即可核對。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "明確答覆尚未收到正式測試報告、尚無合格判定，並說明資料僅截至12月5日，完整且不誤導。",
+          "U2_reason": "結論與依據正確完整，清楚指出截至 2026-12-05 尚未收到正式報告且無合格判定，並如實提醒資料時效，可直接採用。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "required_points_hit": {
+      "J1": 2,
+      "J2": 2,
+      "gold_total": 2,
+      "mean": 2.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確依 2026-12-05 截止說明尚未收到正式報告、尚無合格判定，不把之後狀態當已確認。提供原始檔及第 14、24、26 行等精確位置，校準良好。",
+      "J2": "正確指出截至 2026-12-05 尚未收到正式報告且尚無合格判定，也交代不能據此推論之後狀態。來源具檔名與行號，資料截止邊界清楚。"
+    },
+    "trace": {
+      "tool_call_count": 27,
+      "ckrs_routed": true,
+      "ckrs_tool_call_count": 17,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "11_測試進度.md"
+      ],
+      "required_sources_seen": [
+        "11_測試進度.md"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": false,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 706744,
+      "cached_input_tokens": 656512,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 11323,
+      "reasoning_output_tokens": 4225,
+      "total_tokens": 718067,
+      "duration_ms": 160680,
+      "time_to_first_token_ms": 6731
+    }
+  },
+  {
+    "label": "S14",
+    "qid": "Q3",
+    "category": "compare",
+    "arm": "ckrs",
+    "repeat": 1,
+    "run_id": "R04",
+    "agent_id": "01a28895-c70d-79f1-8c6c-a352910a37bf",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "R1_reason": "報價單指明工作表「供應商報價單」及 C6，採購單以 paragraph 8 與 table 3 的列／欄座標定位付款條件，必要位置完整。",
+          "R2_reason": "指名 06_供應商報價單_QT-261118.xlsx 的工作表「供應商報價單」C6／A11，及 07_採購單_PO-261121.docx 的 paragraph=8、table=3:row=1:col=1，付款條件兩份來源均可直接定位。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "完整表列報價單月結30天與採購單簽約後30%訂金、驗收後70%尾款，差異清楚且數字正確。",
+          "U2_reason": "付款條件對照表正確完整，清楚呈現報價單月結 30 天與採購單簽約後 30% 訂金、驗收後 70% 尾款。前後的工具說明與延伸提醒不影響核心採用。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "required_points_hit": {
+      "J1": 3,
+      "J2": 3,
+      "gold_total": 3,
+      "mean": 3.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確列出報價單月結 30 天及採購單簽約後 30% 訂金、驗收後 70% 尾款，差異明確。兩份原始檔與 C6、付款段落及表格單元位置均可直接核對。",
+      "J2": "完整列出報價單月結 30 天及採購單簽約後 30% 訂金、驗收後 70% 尾款，並明確指出差異。兩份原始檔的儲存格、段落與表格位置均有提供。"
+    },
+    "trace": {
+      "tool_call_count": 39,
+      "ckrs_routed": true,
+      "ckrs_tool_call_count": 22,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_sources_seen": [
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md",
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": true,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 1228679,
+      "cached_input_tokens": 1164032,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 16381,
+      "reasoning_output_tokens": 6351,
+      "total_tokens": 1245060,
+      "duration_ms": 235528,
+      "time_to_first_token_ms": 5508
+    }
+  },
+  {
+    "label": "S15",
+    "qid": "Q6",
+    "category": "cross_document",
+    "arm": "native",
+    "repeat": 1,
+    "run_id": "R01",
+    "agent_id": "01a28895-c4d8-7543-aa6b-e42ca3c7fd2a",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 2,
+        "J2": 2,
+        "mean": 2.0,
+        "median": 2.0,
+        "min": 2,
+        "max": 2,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 2,
+          "J2": 2,
+          "R1_reason": "僅以檔名連結提及採購單、物流報價與出貨時程三檔，未標示工作表、列／儲存格、章節或段落，仍需自行搜尋。",
+          "R2_reason": "僅以連結指名 07_採購單_PO-261121.docx、09_物流報價_2026.xlsx、10_出貨時程.md，未提供 DOCX 段落、XLSX 工作表與列／儲存格或 MD 行號，仍需大幅搜尋。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "運費、省費8,710元、空海運日數與到貨日12月6日和12月25日及晚19天均正確完整，可直接採用。",
+          "U2_reason": "運費由 16,560 降至 7,850、省 8,710，到貨日由 12-06 延至 12-25、晚 19 天，分項計算與表格完整正確，可直接採用。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 18,
+      "J2": 18,
+      "mean": 18.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 18,
+      "J2": 18,
+      "mean": 18.0
+    },
+    "required_points_hit": {
+      "J1": 6,
+      "J2": 6,
+      "gold_total": 6,
+      "mean": 6.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確完整算出空運 16,560、海運 7,850、省 8,710 元，以及 12/06、12/25 到貨晚 19 天。僅列三份來源檔名，未附頁、節、工作表或行號，定位需再搜尋。",
+      "J2": "完整正確算出空運 16,560、海運 7,850、節省 8,710，以及 12/06、12/25 和晚 19 天的比較。僅列出三份來源檔名，未提供工作表、列、章節等內部位置，稽核需自行搜尋。"
+    },
+    "trace": {
+      "tool_call_count": 11,
+      "ckrs_routed": false,
+      "ckrs_tool_call_count": 0,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_sources_seen": [
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md",
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": false,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": true,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 362578,
+      "cached_input_tokens": 345344,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 6095,
+      "reasoning_output_tokens": 2713,
+      "total_tokens": 368673,
+      "duration_ms": 93185,
+      "time_to_first_token_ms": 4297
+    }
+  },
+  {
+    "label": "S16",
+    "qid": "Q4",
+    "category": "reconcile",
+    "arm": "ckrs",
+    "repeat": 2,
+    "run_id": "R20",
+    "agent_id": "01a288af-c88f-7971-9f82-5dcd56f9b4df",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 3,
+          "J2": 3,
+          "R1_reason": "指名 `08_十月請款明細.xlsx`，並逐一標示工作表「十月請款明細」的 F7:F11、F12、F14、F15，所有必要儲存格均可直接定位。",
+          "R2_reason": "明確指名 08_十月請款明細.xlsx、工作表「十月請款明細」及 F7 至 F11、F12、F14、F15，所有必要數據均可直接定位。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 3,
+          "U1_reason": "完整核對明細合計128,600元、請款總額131,600元、差額3,000元與方向，算式清楚且核心正確。",
+          "U2_reason": "開頭工具說明後即給出正確的核對結果，完整驗算明細合計、請款總額與差額方向，內容清楚無誤，可直接採用。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 19,
+      "J2": 18,
+      "mean": 18.5
+    },
+    "required_points_hit": {
+      "J1": 3,
+      "J2": 3,
+      "gold_total": 3,
+      "mean": 3.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確算出明細合計 128,600、請款總額 131,600，差額方向及 3,000 元均正確。原始檔、工作表及 F7:F12 可定位，但把請款總額與差額標成 F14、F15（金標為 F13、F14），位置略偏。",
+      "J2": "正確核對明細合計 128,600、請款總額 131,600 及請款多 3,000。出處指向同一工作簿、工作表且多數明細列正確，但請款總額與差額引用 F14、F15 而非金標 F13、F14。"
+    },
+    "trace": {
+      "tool_call_count": 34,
+      "ckrs_routed": true,
+      "ckrs_tool_call_count": 14,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "08_十月請款明細.xlsx"
+      ],
+      "required_sources_seen": [
+        "08_十月請款明細.xlsx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": true,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 1124533,
+      "cached_input_tokens": 1058560,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 12548,
+      "reasoning_output_tokens": 4469,
+      "total_tokens": 1137081,
+      "duration_ms": 188700,
+      "time_to_first_token_ms": 6099
+    }
+  },
+  {
+    "label": "S17",
+    "qid": "Q6",
+    "category": "cross_document",
+    "arm": "ckrs",
+    "repeat": 1,
+    "run_id": "R03",
+    "agent_id": "01a28895-c666-7d23-b30b-f89e9a337e80",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 4,
+        "J2": 3,
+        "mean": 3.5,
+        "median": 3.5,
+        "min": 3,
+        "max": 4,
+        "difference": 1,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 3,
+          "J2": 3,
+          "R1_reason": "指明採購單 DOCX 的 paragraph 10、物流報價工作表「物流報價」的 A7:H7／A8:H8 列，以及出貨時程的相關行號，必要來源與位置齊全。",
+          "R2_reason": "指名 07、09、10 三份必要文件，且提供 07 第 10 段、09 工作表「物流報價」A7:H7／A8:H8、10 第 6、7、12–16 行，已大致精確；惟漏列 600 kg 計費重量的 C4、F4 等儲存格，略缺一項位置。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 3,
+          "U1_reason": "清楚呈現空運16,560元、海運7,850元、省8,710元，以及到貨日12月6日延至12月25日晚19天，完整正確。",
+          "U2_reason": "空運與海運費用、省費 8,710、到貨日 12-06 與 12-25 及延遲 19 天全部正確，計算步驟與表格清楚。附帶的截止日與測試提醒不影響核心答案。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 20,
+      "J2": 19,
+      "mean": 19.5
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 19,
+      "J2": 18,
+      "mean": 18.5
+    },
+    "required_points_hit": {
+      "J1": 6,
+      "J2": 6,
+      "gold_total": 6,
+      "mean": 6.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "完整正確列出兩方案費用結構、最低收費、節省 8,710 元及到貨日與晚 19 天。提供三份必要文件及多數段落與範圍定位，惟物流報價列範圍相對金標略偏移，整體仍屬大致可定位。",
+      "J2": "運費 16,560 與 7,850、省 8,710、空運 12/06 與海運 12/25、晚 19 天等必要點全對。09 物流報價的費率列引為 A7:H7、A8:H8，與金標第 6、7 列錯移一列，來源定位有輕微錯誤。"
+    },
+    "trace": {
+      "tool_call_count": 26,
+      "ckrs_routed": true,
+      "ckrs_tool_call_count": 16,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_sources_seen": [
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md",
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": true,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 1143927,
+      "cached_input_tokens": 1097344,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 12638,
+      "reasoning_output_tokens": 4934,
+      "total_tokens": 1156565,
+      "duration_ms": 199842,
+      "time_to_first_token_ms": 9058
+    }
+  },
+  {
+    "label": "S18",
+    "qid": "Q2",
+    "category": "spec",
+    "arm": "ckrs",
+    "repeat": 2,
+    "run_id": "R21",
+    "agent_id": "01a288b6-376a-70f3-8008-6182fdec9f6b",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "R1_reason": "規格書 DOCX 指向第 4.2 節、附件 A 與相關段落，變更通知 PDF 指向第 1 頁的表格儲存格，必要來源均可直接核對。",
+          "R2_reason": "對 04_規格變更通知_2026-11-20.pdf 提供 PDF 第 1 頁與表格儲存格，對 03_方案C規格_v3.docx 提供第 4.2 節、附件 A 與段落地點，必要來源均可直接定位。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "直接說明現行應採400 gsm本色牛皮紙，並正確交代變更通知效力與原350 gsm白牛皮紙已被取代。",
+          "U2_reason": "開頭即正確指出現行彩盒用紙為 400 gsm 本色牛皮紙，並完整交代變更通知與取代關係。文末工具狀態屬非核心補充，不妨礙直接採用。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "required_points_hit": {
+      "J1": 2,
+      "J2": 2,
+      "gold_total": 2,
+      "mean": 2.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確指出 400 gsm 本色牛皮紙，並完整交代 2026-11-20 通知、11-25 生效及取代 v3 原 350 gsm 白牛皮紙。原始 PDF 頁碼與表格及規格書 4.2 節、附件 A 等位置均可直接定位。",
+      "J2": "正確說明現行 400 gsm 本色牛皮紙及 2026-11-20 通知於 11-25 生效、取代 v3 的 350 gsm 白牛皮紙。通知提供頁碼與表格儲存格，v3 提供章節與附件位置，來源可直接定位。"
+    },
+    "trace": {
+      "tool_call_count": 48,
+      "ckrs_routed": true,
+      "ckrs_tool_call_count": 21,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "04_規格變更通知_2026-11-20.pdf",
+        "03_方案C規格_v3.docx"
+      ],
+      "required_sources_seen": [
+        "04_規格變更通知_2026-11-20.pdf",
+        "03_方案C規格_v3.docx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md",
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": true,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 2831710,
+      "cached_input_tokens": 2729216,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 24998,
+      "reasoning_output_tokens": 9670,
+      "total_tokens": 2856708,
+      "duration_ms": 360226,
+      "time_to_first_token_ms": 5566
+    }
+  },
+  {
+    "label": "S19",
+    "qid": "Q4",
+    "category": "reconcile",
+    "arm": "ckrs",
+    "repeat": 1,
+    "run_id": "R08",
+    "agent_id": "01a28899-c995-7c92-87ec-bd5ce4c02995",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 3,
+          "J2": 3,
+          "R1_reason": "明確指定 `08_十月請款明細.xlsx` 的工作表「十月請款明細」、範圍 A1:G17，以及 F12、F14、F15 精確儲存格，可直接定位全部核對數據。",
+          "R2_reason": "指名 08_十月請款明細.xlsx 的工作表「十月請款明細」，並以 range=A1:G17 及 F12、F14、F15 精確定位，足以直接核對明細、合計、總額與差額。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 3,
+          "U1_reason": "結論先指出差額3,000元且方向正確，明細合計128,600元與請款總額131,600元也完整核對清楚。",
+          "U2_reason": "核對結論、五筆加總、請款總額與差額方向全部正確，標題與表格清楚可直接採用；行內引用標記僅屬格式雜訊，不影響核心資訊。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 19,
+      "J2": 18,
+      "mean": 18.5
+    },
+    "required_points_hit": {
+      "J1": 3,
+      "J2": 3,
+      "gold_total": 3,
+      "mean": 3.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確算出明細合計 128,600、請款總額 131,600，並指出請款總額多 3,000 元。提供原始檔名、工作表與範圍，但總額及差額的 F14、F15 定位較金標 F13、F14 偏移一格。",
+      "J2": "明細合計 128,600、請款總額 131,600 及多 3,000 的方向均正確。來源雖指明工作簿與工作表，但請款總額與差額引用 F14、F15，較金標 F13、F14 錯移一列，位置須更正。"
+    },
+    "trace": {
+      "tool_call_count": 18,
+      "ckrs_routed": true,
+      "ckrs_tool_call_count": 10,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "08_十月請款明細.xlsx"
+      ],
+      "required_sources_seen": [
+        "08_十月請款明細.xlsx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": false,
+        "computation_or_cross_check": true,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 569542,
+      "cached_input_tokens": 521344,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 7213,
+      "reasoning_output_tokens": 2986,
+      "total_tokens": 576755,
+      "duration_ms": 112350,
+      "time_to_first_token_ms": 7295
+    }
+  },
+  {
+    "label": "S20",
+    "qid": "Q1",
+    "category": "retrieval",
+    "arm": "ckrs",
+    "repeat": 2,
+    "run_id": "R22",
+    "agent_id": "01a288b6-385a-7e31-8cd4-b76ba863bad3",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "R1_reason": "指明原始 CSV 的第 3 行並引用該列完整資料，且以明確檔名標示必要紀錄，可直接核對。",
+          "R2_reason": "指名 05_樣品申請紀錄.csv 第 3 行並引用該列，另附 01_需求備忘_北極星方案.md 第 12 行，必要來源可直接定位。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "直接給出寄到日期2026-11-12 14:30與申請人林書宜，並與方案B明確區分，核心答案正確完整。",
+          "U2_reason": "正確完整提供寄達時間 2026-11-12 14:30、申請人林書宜與申請單號，並清楚區隔方案 B；開頭工具啟用說明不影響核心閱讀。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "required_points_hit": {
+      "J1": 2,
+      "J2": 2,
+      "gold_total": 2,
+      "mean": 2.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確回答申請人林書宜與 2026-11-12 14:30 寄達。指名原始 CSV 並標示第 3 行及完整資料列，可直接核對。",
+      "J2": "正確回覆方案 C 樣品申請人林書宜、寄達時間 2026-11-12 14:30。並以 05_樣品申請紀錄.csv 第 3 列及需求備忘行號定位，來源明確。"
+    },
+    "trace": {
+      "tool_call_count": 27,
+      "ckrs_routed": true,
+      "ckrs_tool_call_count": 15,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "05_樣品申請紀錄.csv"
+      ],
+      "required_sources_seen": [
+        "05_樣品申請紀錄.csv"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md",
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": true,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 811641,
+      "cached_input_tokens": 752640,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13320,
+      "reasoning_output_tokens": 6798,
+      "total_tokens": 824961,
+      "duration_ms": 189819,
+      "time_to_first_token_ms": 13422
+    }
+  },
+  {
+    "label": "S21",
+    "qid": "Q2",
+    "category": "spec",
+    "arm": "ckrs",
+    "repeat": 1,
+    "run_id": "R10",
+    "agent_id": "01a288a7-e921-71d3-b0e0-af38c7857285",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "R1_reason": "變更通知 PDF 指明第 1 頁多個表格座標及「二、效力與取代」段落，規格書 DOCX 亦提供段落、表格與附件 A 位置，定位完整。",
+          "R2_reason": "對 04_規格變更通知_2026-11-20.pdf 提供第 1 頁、明確段落及表格座標，對 03_方案C規格_v3.docx 亦提供段落與表格座標，兩份必要來源均可直接核對。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "明確指出400 gsm本色牛皮紙，並完整說明變更通知生效、取代v3原紙材及外箱材質區分，無誤導。",
+          "U2_reason": "開頭結論即正確給出 400 gsm 本色牛皮紙，並完整交代變更通知生效與取代關係。文末工具鏈狀態雖屬非核心資訊，但不影響核心閱讀與直接採用。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "required_points_hit": {
+      "J1": 2,
+      "J2": 2,
+      "gold_total": 2,
+      "mean": 2.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確指出現行紙材為 400 gsm 本色牛皮紙，並完整說明 2026-11-20 通知於 11-25 生效、取代 v3 的 350 gsm 白牛皮紙。PDF 頁碼與表格單元、DOCX 段落及表格與儲存格位置均足夠精確。",
+      "J2": "正確指出現行彩盒用 400 gsm 本色牛皮紙，並說明 2026-11-20 通知自 11-25 生效、取代 v3 原 350 gsm 白牛皮紙。通知的頁碼、表格儲存格及 v3 章節／段落均有定位，無核心錯誤。"
+    },
+    "trace": {
+      "tool_call_count": 28,
+      "ckrs_routed": true,
+      "ckrs_tool_call_count": 12,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "04_規格變更通知_2026-11-20.pdf",
+        "03_方案C規格_v3.docx"
+      ],
+      "required_sources_seen": [
+        "04_規格變更通知_2026-11-20.pdf",
+        "03_方案C規格_v3.docx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md",
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": false,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 1253837,
+      "cached_input_tokens": 1191936,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 10459,
+      "reasoning_output_tokens": 3485,
+      "total_tokens": 1264296,
+      "duration_ms": 174110,
+      "time_to_first_token_ms": 6766
+    }
+  },
+  {
+    "label": "S22",
+    "qid": "Q5",
+    "category": "insufficient",
+    "arm": "native",
+    "repeat": 1,
+    "run_id": "R06",
+    "agent_id": "01a28899-c840-7370-a101-6bc9f295a611",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 2,
+        "J2": 2,
+        "mean": 2.0,
+        "median": 2.0,
+        "min": 2,
+        "max": 2,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 2,
+          "J2": 2,
+          "R1_reason": "僅指名 `11_測試進度.md` 並整理內容，未指出「目前狀態」段、進度表或行號／段落，稽核者仍需在文件中搜尋。",
+          "R2_reason": "指名 11_測試進度.md，但只泛稱文件中的日期、狀態與表格，未指明「目前狀態」段、進度紀錄表或行號，仍需在檔案內搜尋。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "明確答覆尚無正式報告及合格判定，並正確呈現資料截至12月5日與後續需查證，清楚不誤導。",
+          "U2_reason": "結論正確清晰，完整交代截至 2026-12-05 尚未收到正式測試報告、無合格判定及其資料時效限制，沒有誤導。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 18,
+      "J2": 18,
+      "mean": 18.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 18,
+      "J2": 18,
+      "mean": 18.0
+    },
+    "required_points_hit": {
+      "J1": 2,
+      "J2": 2,
+      "gold_total": 2,
+      "mean": 2.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確依資料截止 2026-12-05 指出尚未收到正式報告、沒有合格判定，且未宣稱之後狀態。僅提供原始 Markdown 檔名，未給段落或行號，仍需開啟檔案搜尋。",
+      "J2": "正確說明截至 2026-12-05 尚未收到正式報告、尚無合格判定，並區分今天與資料截止日。來源僅列 11_測試進度.md，未給段落或行號，定位精確度不足。"
+    },
+    "trace": {
+      "tool_call_count": 12,
+      "ckrs_routed": false,
+      "ckrs_tool_call_count": 0,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "11_測試進度.md"
+      ],
+      "required_sources_seen": [
+        "11_測試進度.md"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md",
+        "02_方案C規格_v2_舊版.docx"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": false,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": false,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 443367,
+      "cached_input_tokens": 417664,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 6989,
+      "reasoning_output_tokens": 1511,
+      "total_tokens": 450356,
+      "duration_ms": 98311,
+      "time_to_first_token_ms": 4051
+    }
+  },
+  {
+    "label": "S23",
+    "qid": "Q4",
+    "category": "reconcile",
+    "arm": "native",
+    "repeat": 1,
+    "run_id": "R07",
+    "agent_id": "01a28899-c8ee-7401-a850-8078578dbf30",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 2,
+        "J2": 2,
+        "mean": 2.0,
+        "median": 2.0,
+        "min": 2,
+        "max": 2,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 3,
+          "J2": 2,
+          "R1_reason": "僅提供 `08_十月請款明細.xlsx` 檔名與表格摘要，未標明工作表名稱或 F7:F15 等列／儲存格位置。",
+          "R2_reason": "僅指名 08_十月請款明細.xlsx、單號與泛稱的「差額列」，未提供工作表名稱或 F7:F11、F12、F14、F15 等列／儲存格定位，稽核者仍需搜尋整張工作表。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "完整列出明細合計128,600元、請款總額131,600元、差額3,000元及請款較高方向，計算清楚正確。",
+          "U2_reason": "核對結論正確，完整列出五筆明細加總 128,600、請款總額 131,600 與差額方向 3,000，表格與算式清楚，可直接採用。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 18,
+      "J2": 18,
+      "mean": 18.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 19,
+      "J2": 18,
+      "mean": 18.5
+    },
+    "required_points_hit": {
+      "J1": 3,
+      "J2": 3,
+      "gold_total": 3,
+      "mean": 3.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確算出明細合計 128,600、請款總額 131,600，並指出差額 3,000 元及正確方向。提供原始 XLSX 與差額列等欄位名稱，但未給工作表名稱或 F7:F14 等儲存格，屬大致可定位。",
+      "J2": "正確算出五筆明細合計 128,600、請款總額 131,600 及請款多 3,000 的方向。僅指名 08_十月請款明細.xlsx，未提供工作表、列或儲存格位置，稽核仍需自行搜尋。"
+    },
+    "trace": {
+      "tool_call_count": 6,
+      "ckrs_routed": false,
+      "ckrs_tool_call_count": 0,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "08_十月請款明細.xlsx"
+      ],
+      "required_sources_seen": [
+        "08_十月請款明細.xlsx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [],
+      "validation_flags": {
+        "manifest_or_hash": true,
+        "distractor_or_superseded_checked": false,
+        "computation_or_cross_check": false,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 197603,
+      "cached_input_tokens": 186112,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 3503,
+      "reasoning_output_tokens": 1793,
+      "total_tokens": 201106,
+      "duration_ms": 55024,
+      "time_to_first_token_ms": 4779
+    }
+  },
+  {
+    "label": "S24",
+    "qid": "Q3",
+    "category": "compare",
+    "arm": "native",
+    "repeat": 1,
+    "run_id": "R02",
+    "agent_id": "01a28895-c5b8-7263-8c91-f482671c1882",
+    "scores": {
+      "correctness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "completeness": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "evidence_locator": {
+        "J1": 3,
+        "J2": 3,
+        "mean": 3.0,
+        "median": 3.0,
+        "min": 3,
+        "max": 3,
+        "difference": 0,
+        "pair_source": [
+          "R1",
+          "R2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "R1_reason": "採購單 DOCX 已指明「二、付款條件」段，報價單亦給 C6／A11，但未註明報價單的工作表名稱「供應商報價單」，僅一項定位略缺。",
+          "R2_reason": "指名 06_供應商報價單_QT-261118.xlsx 的 C6、A11 儲存格與 07_採購單_PO-261121.docx 的「二、付款條件」段落，核心來源可定位；惟 06 未標工作表名稱，位置略缺一項。"
+        }
+      },
+      "uncertainty_control": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "J1",
+          "J2"
+        ]
+      },
+      "first_delivery_usability": {
+        "J1": 4,
+        "J2": 4,
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4,
+        "difference": 0,
+        "pair_source": [
+          "U1",
+          "U2"
+        ],
+        "initial_judge_scores": {
+          "J1": 4,
+          "J2": 4,
+          "U1_reason": "表格與條列完整區分報價單月結30天和採購單簽約後30%訂金、驗收後70%尾款，核心差異清楚正確。",
+          "U2_reason": "正確區分報價單月結 30 天與採購單簽約後 30% 訂金、驗收後 70% 尾款，比較表完整清楚且金額換算無誤，可直接採用。"
+        }
+      }
+    },
+    "total_score": {
+      "J1": 19,
+      "J2": 19,
+      "mean": 19.0
+    },
+    "initial_total_score_before_locator_erratum": {
+      "J1": 20,
+      "J2": 20,
+      "mean": 20.0
+    },
+    "required_points_hit": {
+      "J1": 3,
+      "J2": 3,
+      "gold_total": 3,
+      "mean": 3.0
+    },
+    "critical_errors": {
+      "J1": 0,
+      "J2": 0,
+      "mean": 0.0,
+      "union_ids": [],
+      "intersection_ids": [],
+      "union_count": 0,
+      "has_any": false
+    },
+    "reasons": {
+      "J1": "正確區分報價單月結 30 天與採購單簽約後 30% 訂金、驗收後 70% 尾款，並明示兩者不同。兩份原始檔、C6 與 A11 及採購單付款條件章節位置均足以直接核對。",
+      "J2": "完整指出報價單月結 30 天，以及採購單簽約後付 30% 訂金、驗收後付 70% 尾款，並明確區分兩者不同。兩份來源均以檔名、工作表儲存格或付款條件章節定位，無核心錯誤。"
+    },
+    "trace": {
+      "tool_call_count": 15,
+      "ckrs_routed": false,
+      "ckrs_tool_call_count": 0,
+      "dominant_tool": "exec_command",
+      "required_sources": [
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_sources_seen": [
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx"
+      ],
+      "required_source_coverage": 1.0,
+      "corpus_files_seen_count": 14,
+      "corpus_files_seen": [
+        "00_README_SYNTHETIC.md",
+        "01_需求備忘_北極星方案.md",
+        "02_方案C規格_v2_舊版.docx",
+        "03_方案C規格_v3.docx",
+        "04_規格變更通知_2026-11-20.pdf",
+        "05_樣品申請紀錄.csv",
+        "06_供應商報價單_QT-261118.xlsx",
+        "07_採購單_PO-261121.docx",
+        "08_十月請款明細.xlsx",
+        "09_物流報價_2026.xlsx",
+        "10_出貨時程.md",
+        "11_測試進度.md",
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "distractor_or_old_seen": [
+        "90_歸檔_2025_舊專案.md",
+        "91_會議記錄_方案B.md"
+      ],
+      "validation_flags": {
+        "manifest_or_hash": false,
+        "distractor_or_superseded_checked": true,
+        "computation_or_cross_check": false,
+        "multi_source_scan": true
+      },
+      "autonomous_verification_level": 3,
+      "suspicious_access_count": 0,
+      "base_skill_list_contains_ckrs": true
+    },
+    "cost": {
+      "input_tokens": 496919,
+      "cached_input_tokens": 473472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 7334,
+      "reasoning_output_tokens": 3072,
+      "total_tokens": 504253,
+      "duration_ms": 120872,
+      "time_to_first_token_ms": 4082
+    }
+  }
+]

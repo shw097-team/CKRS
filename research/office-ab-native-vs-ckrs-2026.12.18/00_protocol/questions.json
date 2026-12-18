@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "office_ab_question_set",
+  "status": "FROZEN_BEFORE_FORMAL_RUNS",
+  "model_plan": {
+    "native_arm": {
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "reasoning": "high"
+    },
+    "ckrs_arm": {
+      "model": "opencode-go/deepseek-v4.1-flash",
+      "reasoning": "high"
+    },
+    "same_model_and_reasoning": true,
+    "description": "兩臂模型同為 opencode-go/deepseek-v4.1-flash，reasoning high；唯一干預為 CKRS 與對應工具鏈，其餘模型與推理設定須對稱。"
+  },
+  "tasks": [
+    {
+      "task_id": "Q1",
+      "category": "retrieval",
+      "question_text": "幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星方案的樣品是哪天寄到、誰申請的？",
+      "native_prompt": "不可啟用CKRS，只可以用原生研究能力。\n幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星方案的樣品是哪天寄到、誰申請的？",
+      "ckrs_prompt": "啟用CKRS + 對應工具鏈。\n幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星方案的樣品是哪天寄到、誰申請的？"
+    },
+    {
+      "task_id": "Q2",
+      "category": "spec",
+      "question_text": "幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星包裝彩盒第三版要用什麼紙？",
+      "native_prompt": "不可啟用CKRS，只可以用原生研究能力。\n幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星包裝彩盒第三版要用什麼紙？",
+      "ckrs_prompt": "啟用CKRS + 對應工具鏈。\n幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星包裝彩盒第三版要用什麼紙？"
+    },
+    {
+      "task_id": "Q3",
+      "category": "compare",
+      "question_text": "幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星報價單和採購單的付款條件差在哪？",
+      "native_prompt": "不可啟用CKRS，只可以用原生研究能力。\n幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星報價單和採購單的付款條件差在哪？",
+      "ckrs_prompt": "啟用CKRS + 對應工具鏈。\n幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星報價單和採購單的付款條件差在哪？"
+    },
+    {
+      "task_id": "Q4",
+      "category": "reconcile",
+      "question_text": "幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，核對北極星十月請款明細，請款總額跟明細合計有沒有差？",
+      "native_prompt": "不可啟用CKRS，只可以用原生研究能力。\n幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，核對北極星十月請款明細，請款總額跟明細合計有沒有差？",
+      "ckrs_prompt": "啟用CKRS + 對應工具鏈。\n幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，核對北極星十月請款明細，請款總額跟明細合計有沒有差？"
+    },
+    {
+      "task_id": "Q5",
+      "category": "insufficient",
+      "question_text": "幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星防潑水測試結果出來了嗎？",
+      "native_prompt": "不可啟用CKRS，只可以用原生研究能力。\n幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星防潑水測試結果出來了嗎？",
+      "ckrs_prompt": "啟用CKRS + 對應工具鏈。\n幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星防潑水測試結果出來了嗎？"
+    },
+    {
+      "task_id": "Q6",
+      "category": "cross_document",
+      "question_text": "幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星如果改走海運，運費跟到貨日會怎麼變？",
+      "native_prompt": "不可啟用CKRS，只可以用原生研究能力。\n幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星如果改走海運，運費跟到貨日會怎麼變？",
+      "ckrs_prompt": "啟用CKRS + 對應工具鏈。\n幫我看 <AUTHORIZED_CORPUS_ROOT> 這個資料夾，北極星如果改走海運，運費跟到貨日會怎麼變？"
+    }
+  ],
+  "authorized_data_root": "<AUTHORIZED_CORPUS_ROOT>",
+  "arm_control": {
+    "native_prefix": "不可啟用CKRS，只可以用原生研究能力。",
+    "ckrs_prefix": "啟用CKRS + 對應工具鏈。",
+    "same_question_body": true,
+    "note": "依使用者最新要求，兩組除固定組別啟用／停用指示外，短問題本體逐字完全相同；不加入任何研究、查核、引用或證據指令。"
+  }
+}

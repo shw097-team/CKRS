@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "kind": "office_ab_final_manifest",
+  "created_at_utc": "2026-12-18T11:07:48+00:00",
+  "status": "COMPLETE",
+  "control_root_workspace": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18",
+  "authorized_data_root": "<AUTHORIZED_CORPUS_ROOT>",
+  "valid_runs": 24,
+  "invalidated_attempts_excluded": 2,
+  "pilot_v1_excluded": 6,
+  "key_files": [
+    {
+      "key": "final_report",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\05_report\\FINAL_REPORT.md",
+      "bytes": 15328,
+      "sha256": "3393743687572e2591065cc9ea6bd06783914ce21465895b87b2cdff46338a50"
+    },
+    {
+      "key": "metrics",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\05_report\\metrics.json",
+      "bytes": 18931,
+      "sha256": "5aa02ef09438d9a416c42e93a3fd856b500d1783ef14e0752748ec20ccd27843"
+    },
+    {
+      "key": "answers_scored",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\05_report\\answers_scored.json",
+      "bytes": 124029,
+      "sha256": "d7a392dce42f8238040cd884fb8d4346e223e8178d4268555e388a3cef2ca763"
+    },
+    {
+      "key": "questions",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\00_protocol\\questions.json",
+      "bytes": 6271,
+      "sha256": "246c195b1e3e235766208c6cd06459152b05cf1f3c6d9dd9929285719fae08a4"
+    },
+    {
+      "key": "gold_frozen_original",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\00_protocol\\gold.json",
+      "bytes": 28369,
+      "sha256": "c45e3d77ec7595ce2e8471999420ff567b155b193e2108f15539ff363e67dd8c"
+    },
+    {
+      "key": "gold_corrected_erratum",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\04_judging\\errata\\gold_v2_corrected.json",
+      "bytes": 28595,
+      "sha256": "03a37e3ca1e8cd754b0b5b9588647808634bb1f9a4c1981e462ab5bb419e25a7"
+    },
+    {
+      "key": "errata",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\04_judging\\errata\\ERRATA.json",
+      "bytes": 1084,
+      "sha256": "edc222b01af0a2782ad699259a921acd890850eff96969e2e4889e92ee9cd7c1"
+    },
+    {
+      "key": "scoring_rubric",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\00_protocol\\scoring_rubric.json",
+      "bytes": 16244,
+      "sha256": "6805147c793d1d2ae37435eae90967c3f59b08a10c410d7050afb1be0ca17b78"
+    },
+    {
+      "key": "protocol",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\00_protocol\\PROTOCOL.md",
+      "bytes": 7184,
+      "sha256": "333d77eda02ac4ff9a3a3c60fff8561cb90962256da5f2e706068043b07af2db"
+    },
+    {
+      "key": "route_audit",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\00_protocol\\ROUTE_AUDIT.md",
+      "bytes": 18338,
+      "sha256": "f4197e2c90a4c71657df95100721c7751d48ccc5f88ba85c16932d5beb3b5543"
+    },
+    {
+      "key": "isolation_log",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\02_control\\ISOLATION_LOG.md",
+      "bytes": 2218,
+      "sha256": "8cf9939cc2c4ec14d499a2aa0f88a1d68fede42a461bb2f0fa34c6c85ffa8d56"
+    },
+    {
+      "key": "integrity_before",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\02_control\\integrity_before.json",
+      "bytes": 34656,
+      "sha256": "83f909b4ba2963f91e25ea4252d3fa511c26aa792f40b8c862771cf9e38d5995"
+    },
+    {
+      "key": "integrity_after",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\02_control\\integrity_after.json",
+      "bytes": 34623,
+      "sha256": "f827090cf3906b70c4426dacadb67757c2b34b89ac91d0727c559f2c442bdb23"
+    },
+    {
+      "key": "blinding_map",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\04_judging\\blinding-map.json",
+      "bytes": 6742,
+      "sha256": "57199ed6c881cc61e5209fa6a7270c2ca3ca4e52d1ed0ccb0c34a5158da2aa71"
+    },
+    {
+      "key": "judge1_initial",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\04_judging\\raw\\judge-1.json",
+      "bytes": 14029,
+      "sha256": "0ce73b00b00874118758daa6cfa4734d03c84000c893ddde906f7b91d02a851e"
+    },
+    {
+      "key": "judge2_initial",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\04_judging\\raw\\judge-2.json",
+      "bytes": 13976,
+      "sha256": "a0b07e8a421a33645ade933ddf7e9a41800f03b6c55fa0fdd1de2d2cd614075f"
+    },
+    {
+      "key": "locator_judge1",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\04_judging\\raw\\evidence-locator-judge-1.json",
+      "bytes": 5797,
+      "sha256": "d25575edf3eb7286004185b80ab80f772abfad9013bfcb75c37f490416f4526d"
+    },
+    {
+      "key": "locator_judge2",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\04_judging\\raw\\evidence-locator-judge-2.json",
+      "bytes": 6283,
+      "sha256": "74ae416060eedc82636a31c4adf79c2b4cbca8bd01776f9ec75c3f704c10d66d"
+    },
+    {
+      "key": "usability_judge1",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\04_judging\\raw\\usability-judge-1.json",
+      "bytes": 4922,
+      "sha256": "bd949283eee28c33f60c1a5ae14732ecf7ff3ca8c9d9ac4ef8c1bbd930cf900a"
+    },
+    {
+      "key": "usability_judge2",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\04_judging\\raw\\usability-judge-2.json",
+      "bytes": 5849,
+      "sha256": "d0ddd4da5bfa1918f9b4d5acad8b542373e338ca424e19373a6f405d00dc615e"
+    },
+    {
+      "key": "aggregate_script",
+      "path": "<WORKSPACE>\\work\\office-ab-native-vs-ckrs-2026.12.18\\02_control\\aggregate.py",
+      "bytes": 26548,
+      "sha256": "3038bb3ca5bd3a77b3ef27a078756e35fff87b4510c22e3a7cb2a0f35fd1a520"
+    },
+    {
+      "key": "corpus_manifest",
+      "path": "<AUTHORIZED_CORPUS_ROOT>\\CORPUS_MANIFEST.json",
+      "bytes": 2582,
+      "sha256": "3e714c843293197205d081ba4d547a0cda418cb16e3a4f0a40d86cc2b551e579"
+    }
+  ],
+  "headline": {
+    "native_total_mean": 18.4167,
+    "ckrs_total_mean": 19.9583,
+    "paired_total_diff": 1.5417,
+    "paired_total_ci95": [
+      1.2917,
+      1.7917
+    ],
+    "native_tokens_mean": 472861.92,
+    "ckrs_tokens_mean": 1209497.5,
+    "native_duration_mean_ms": 112821.83,
+    "ckrs_duration_mean_ms": 200438.92,
+    "ckrs_route_success": "12/12",
+    "critical_errors_both": 0
+  }
+}

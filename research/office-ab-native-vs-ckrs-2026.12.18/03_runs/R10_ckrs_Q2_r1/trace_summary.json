@@ -1,0 +1,323 @@
+{
+  "run_id": "R10",
+  "agent_id": "01a288a7-e921-71d3-b0e0-af38c7857285",
+  "rollout_source": "<CODEX_HOME>\\sessions\\2026\\12\\18\\rollout-2026-12-18T18-17-15-01a288a7-e921-71d3-b0e0-af38c7857285.jsonl",
+  "rollout_sha256": "4dbb8f91cada7d075b2f790180ec44eaaff73f622ca0cbad132ecc56c1100067",
+  "tool_calls": [
+    {
+      "line_no": 14,
+      "timestamp": "2026-12-18T10:17:22.180Z",
+      "call_id": "call_169b1fa0d3144e70962a3ec7",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -LiteralPath '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0' -Recurse -Depth 3 | Select-Object FullName; Write-Output '---'; Get-ChildItem -LiteralPath '<CODEX_HOME>\\plugins\\cache\\created-by-me-remote\\ckrs\\0.3.0' -Recurse -Depth 3 | Select-Object FullName; Write-Output '---'; Get-ChildItem -LiteralPath '<AUTHORIZED_CORPUS_ROOT>' -Recurse | Select-Object FullName, Length"
+      }
+    },
+    {
+      "line_no": 21,
+      "timestamp": "2026-12-18T10:17:29.272Z",
+      "call_id": "call_f0d2221b278e42a2b23adba3",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -Raw -Encoding UTF8 '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\README.md'; Write-Output \"`n=====PLUGIN.JSON=====\"; Get-Content -Raw -Encoding UTF8 '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\plugin.json'; Write-Output \"`n=====KNOWLEDGE-SEARCH=====\"; Get-Content -Raw -Encoding UTF8 '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\SKILL.md'"
+      }
+    },
+    {
+      "line_no": 22,
+      "timestamp": "2026-12-18T10:17:29.296Z",
+      "call_id": "call_29465c4bebe844f8bfd6bc7c",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$root='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills'; Get-ChildItem -LiteralPath $root -Recurse -File | ForEach-Object { $_.FullName.Substring($root.Length+1) }"
+      }
+    },
+    {
+      "line_no": 23,
+      "timestamp": "2026-12-18T10:17:29.324Z",
+      "call_id": "call_fdc9c26190324e9f8c2baefe",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -LiteralPath '<AUTHORIZED_CORPUS_ROOT>' -Recurse | ForEach-Object { '{0}  [{1}]' -f $_.FullName, $(if($_.PSIsContainer){'DIR'}else{$_.Length}) }"
+      }
+    },
+    {
+      "line_no": 34,
+      "timestamp": "2026-12-18T10:17:35.438Z",
+      "call_id": "call_3f37e6a8388345cdadc64311",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -Raw -Encoding UTF8 '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\research\\SKILL.md'"
+      }
+    },
+    {
+      "line_no": 35,
+      "timestamp": "2026-12-18T10:17:35.475Z",
+      "call_id": "call_2c123bf5d31b4452943cbd88",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -Raw -Encoding UTF8 '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\technical-investigation\\SKILL.md'"
+      }
+    },
+    {
+      "line_no": 36,
+      "timestamp": "2026-12-18T10:17:35.510Z",
+      "call_id": "call_ac2f585659f046f98235564f",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' version; Write-Output '---'; python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' plugins; Write-Output '---'; python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' capabilities"
+      }
+    },
+    {
+      "line_no": 47,
+      "timestamp": "2026-12-18T10:17:42.933Z",
+      "call_id": "call_5955495c5f8a44d0982c1761",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$d='<AUTHORIZED_CORPUS_ROOT>'; Get-ChildItem -LiteralPath $d -File | Where-Object { $_.Extension -in '.md','.json','.csv' } | ForEach-Object { Write-Output (\"`n===== {0} =====\" -f $_.Name); Get-Content -Raw -Encoding UTF8 -LiteralPath $_.FullName }"
+      }
+    },
+    {
+      "line_no": 48,
+      "timestamp": "2026-12-18T10:17:42.968Z",
+      "call_id": "call_28d82c37ebe046cf8bd78ff7",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$ck='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'; python $ck parse-mature --help; Write-Output '---'; python $ck search --help; Write-Output '---'; python $ck brief --help"
+      }
+    },
+    {
+      "line_no": 57,
+      "timestamp": "2026-12-18T10:17:49.382Z",
+      "call_id": "call_3175f0a9385f4e24be43127e",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$ck='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0'; Select-String -Path \"$ck\\scripts\\ckrs_runtime\\cli.py\",\"$ck\\skills\\knowledge-search\\ckrs_module.py\",\"$ck\\skills\\research\\references\\parsing\\ckrs_module.py\",\"$ck\\skills\\research\\references\\parsing\\mature_adapter.py\" -Pattern 'parse-mature|def cmd_parse|def cmd_brief|def cmd_search|--registry|add_argument' | Select-Object Path, LineNumber, Line | Format-Table -Wrap -AutoSize | Out-String -Width 300"
+      }
+    },
+    {
+      "line_no": 64,
+      "timestamp": "2026-12-18T10:17:53.528Z",
+      "call_id": "call_260eb9aece7a43ce9d1c1065",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$ck='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0'; Select-String -Path \"$ck\\scripts\\ckrs_runtime\\cli.py\",\"$ck\\skills\\knowledge-search\\ckrs_module.py\",\"$ck\\skills\\knowledge-search\\references\\parsing\\ckrs_module.py\",\"$ck\\skills\\knowledge-search\\references\\parsing\\mature_adapter.py\" -Pattern 'parse-mature|def cmd_parse|def cmd_brief|def cmd_search|--registry|def register|subparsers' | Select-Object LineNumber, Line | Format-Table -Wrap -AutoSize | Out-String -Width 260"
+      }
+    },
+    {
+      "line_no": 69,
+      "timestamp": "2026-12-18T10:17:57.852Z",
+      "call_id": "call_cdf38763001a4e71954eb0ba",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\references\\parsing\\ckrs_module.py'; $lines=Get-Content -Encoding UTF8 -LiteralPath $f; $lines[680..860] -join \"`n\""
+      }
+    },
+    {
+      "line_no": 70,
+      "timestamp": "2026-12-18T10:17:57.893Z",
+      "call_id": "call_e5c96b12b64d4116959d0015",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs_runtime\\cli.py'; $lines=Get-Content -Encoding UTF8 -LiteralPath $f; $lines[470..620] -join \"`n\""
+      }
+    },
+    {
+      "line_no": 79,
+      "timestamp": "2026-12-18T10:18:02.099Z",
+      "call_id": "call_703fbbbcdff743f78b673fd3",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$ck='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0'; Get-ChildItem -LiteralPath $ck -Recurse -Filter *.py | Select-String -Pattern 'def cmd_brief|def cmd_search\\b' | Select-Object Path,LineNumber,Line | Format-List"
+      }
+    },
+    {
+      "line_no": 84,
+      "timestamp": "2026-12-18T10:18:05.922Z",
+      "call_id": "call_302c455340564fc18819647e",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; $lines=Get-Content -Encoding UTF8 -LiteralPath $f; $lines[475..620] -join \"`n\""
+      }
+    },
+    {
+      "line_no": 85,
+      "timestamp": "2026-12-18T10:18:05.963Z",
+      "call_id": "call_ff5686d2fae24f8abb2c0243",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs_runtime\\builtin.py'; $lines=Get-Content -Encoding UTF8 -LiteralPath $f; $lines[170..250] -join \"`n\""
+      }
+    },
+    {
+      "line_no": 94,
+      "timestamp": "2026-12-18T10:18:10.315Z",
+      "call_id": "call_6f6b69f3a85448df9d98df0a",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; $lines=Get-Content -Encoding UTF8 -LiteralPath $f; $lines[270..480] -join \"`n\""
+      }
+    },
+    {
+      "line_no": 101,
+      "timestamp": "2026-12-18T10:18:14.043Z",
+      "call_id": "call_02cfa916b52b4c76b5d89173",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; $lines=Get-Content -Encoding UTF8 -LiteralPath $f; $lines[0..270] -join \"`n\""
+      }
+    },
+    {
+      "line_no": 110,
+      "timestamp": "2026-12-18T10:18:21.041Z",
+      "call_id": "call_047722d2c88a40bc88988bfb",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -Force -LiteralPath '<WORKSPACE>' | Select-Object Name, Mode, Length; Write-Output '---'; Get-Command rg -ErrorAction SilentlyContinue | Select-Object Source, Version; python --version"
+      }
+    },
+    {
+      "line_no": 117,
+      "timestamp": "2026-12-18T10:18:31.468Z",
+      "call_id": "call_21c87953fab94c23b52af646",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$ErrorActionPreference='Stop'\n$ck='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'\n$src='<AUTHORIZED_CORPUS_ROOT>'\n$work='<WORKSPACE>\\work\\polaris-paper-inquiry-2026-12-18'\nNew-Item -ItemType Directory -Force -Path $work, \"$work\\parsed\", \"$work\\ledger\" | Out-Null\n$reg=@{\n  schema_version=1\n  scope_id='polaris-paper-2026-12-18'\n  allowed_base=$src\n  roots=@(@{\n    root_id='polaris-office-docs'\n    family='knowledge'\n    owner='user'\n    scope='explicit user-authorized folder polaris-office-docs-2026-12'\n    enabled=$true\n    authorized=$true\n    evidence_ref='user request 2026-12-18'\n    path='.'\n    kind='directory'\n  })\n} | ConvertTo-Json -Depth 6\nSet-Content -LiteralPath \"$work\\registry.json\" -Value $reg -Encoding UTF8\n$scope=@{\n  scope_id='polaris-paper-2026-12-18'\n  allowed_sources=@(@{family='knowledge'; root_id='polaris-office-docs'})\n  deliverable='answer with source locators'\n  completion_criteria='identify paper for Polaris color box v3'\n} | ConvertTo-Json -Depth 5 -Compress\nWrite-Output '=== BRIEF ==='\npython $ck brief --question '北極星包裝彩盒第三版要用什麼紙？' --scope-json $scope --out \"$work\\brief.json\"\nWrite-Output '=== SEARCH 1 ==='\npython $ck search --registry \"$work\\registry.json\" --query '彩盒' --scope-id 'polaris-paper-2026-12-18' --out \"$work\\ledger\\q1\"\nWrite-Output '=== SEARCH 2 ==='\npython $ck search --registry \"$work\\registry.json\" --query 'gsm' --scope-id 'polaris-paper-2026-12-18' --out \"$work\\ledger\\q2\""
+      }
+    },
+    {
+      "line_no": 124,
+      "timestamp": "2026-12-18T10:18:41.715Z",
+      "call_id": "call_e2307c12ff634cf28908cb9d",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$ck='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'\n$src='<AUTHORIZED_CORPUS_ROOT>'\n$work='<WORKSPACE>\\work\\polaris-paper-inquiry-2026-12-18'\n$targets=@('02_方案C規格_v2_舊版.docx','03_方案C規格_v3.docx','04_規格變更通知_2026-11-20.pdf','06_供應商報價單_QT-261118.xlsx','07_採購單_PO-261121.docx','08_十月請款明細.xlsx','09_物流報價_2026.xlsx')\nforeach($t in $targets){\n  $safe=($t -replace '[^0-9A-Za-z一-龥_-]','_')\n  $out=\"$work\\parsed\\$safe\"\n  $res = python $ck parse-mature --path \"$src\\$t\" --out $out 2>&1 | Out-String\n  if($LASTEXITCODE -ne 0){ Write-Output \"FAIL $t : $res\" } else {\n    $j=$res | ConvertFrom-Json\n    Write-Output (\"OK {0} status={1} out={2}\" -f $t,$j.document.parse_status,$out)\n  }\n}"
+      }
+    },
+    {
+      "line_no": 131,
+      "timestamp": "2026-12-18T10:18:52.908Z",
+      "call_id": "call_b2ec7df3ef2d4d8e8e4da855",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$p='<WORKSPACE>\\work\\polaris-paper-inquiry-2026-12-18\\parsed\\03_方案C規格_v3_docx\\document.json'; $j=Get-Content -Raw -Encoding UTF8 -LiteralPath $p | ConvertFrom-Json; $j.PSObject.Properties.Name -join ', '; Write-Output '---'; ($j | ConvertTo-Json -Depth 3).Substring(0,[Math]::Min(3500,($j | ConvertTo-Json -Depth 3).Length))"
+      }
+    },
+    {
+      "line_no": 138,
+      "timestamp": "2026-12-18T10:18:59.758Z",
+      "call_id": "call_14e6000c77e9451eb6d00605",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$root='<WORKSPACE>\\work\\polaris-paper-inquiry-2026-12-18\\parsed'\n$py=@'\nimport json, pathlib, sys\nroot = pathlib.Path(sys.argv[1])\nfor d in sorted(root.iterdir()):\n    j = json.loads((d/\"document.json\").read_text(encoding=\"utf-8\"))\n    print(\"\\n\" + \"=\"*90)\n    print(\"DOC:\", j[\"path\"], \"| status:\", j.get(\"parse_status\"), \"| locator_schema:\", j.get(\"locator_schema\"))\n    print(\"KEYS:\", list(j.keys()))\n    if j.get(\"pages\"):\n        print(\"PAGES type/sample keys:\", type(j[\"pages\"][0]).__name__, list(j[\"pages\"][0].keys()) if isinstance(j[\"pages\"][0],dict) else None)\n    if j.get(\"blocks\"):\n        print(\"BLOCKS sample:\", json.dumps(j[\"blocks\"][:2], ensure_ascii=False)[:600])\n    if j.get(\"tables\"):\n        print(\"TABLES len:\", len(j[\"tables\"]), \"sample keys:\", list(j[\"tables\"][0].keys()))\n'@\n$py | python - $root"
+      }
+    },
+    {
+      "line_no": 145,
+      "timestamp": "2026-12-18T10:19:07.125Z",
+      "call_id": "call_812f9c5533a541d1b78ca4ee",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$root='<WORKSPACE>\\work\\polaris-paper-inquiry-2026-12-18\\parsed'\n$py=@'\nimport json, pathlib, sys\nroot = pathlib.Path(sys.argv[1]); name = sys.argv[2]\nd = next(p for p in root.iterdir() if p.name.startswith(name))\nj = json.loads((d/\"document.json\").read_text(encoding=\"utf-8\"))\nprint(\"DOC:\", j[\"path\"], \"| status:\", j.get(\"parse_status\"))\nfor b in j.get(\"blocks\", []):\n    if b.get(\"kind\") == \"paragraph\":\n        print(f\"[{b['locator']}] {b['text']}\")\nif j.get(\"pages\"):\n    for pg in j[\"pages\"]:\n        print(f\"\\n--- PAGE {pg['page']} ({pg.get('status')}) ---\")\n        print(pg.get(\"text\",\"\"))\n        for t in pg.get(\"tables\", []):\n            print(\"  TABLE\", t.get(\"locator\"))\n            for c in t.get(\"cells\", []):\n                print(f\"    [{c.get('locator')}] {c.get('text')}\")\nfor t in j.get(\"tables\", []):\n    if j.get(\"pages\"): continue\n    print(f\"\\n--- TABLE {t.get('table', t.get('sheet'))} ---\")\n    for c in t.get(\"cells\", []):\n        print(f\"  [{c.get('locator')}] {c.get('text')}\")\n'@\n$py | python - $root '03_'\nWrite-Output \"`n`n==================== V2 ====================\"\n$py | python - $root '02_'"
+      }
+    },
+    {
+      "line_no": 152,
+      "timestamp": "2026-12-18T10:19:13.175Z",
+      "call_id": "call_d8353ac5a56a44f1ae71c432",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$root='<WORKSPACE>\\work\\polaris-paper-inquiry-2026-12-18\\parsed'\n$py=@'\nimport json, pathlib, sys\nroot = pathlib.Path(sys.argv[1]); name = sys.argv[2]\nd = next(p for p in root.iterdir() if p.name.startswith(name))\nj = json.loads((d/\"document.json\").read_text(encoding=\"utf-8\"))\nprint(\"DOC:\", j[\"path\"], \"| status:\", j.get(\"parse_status\"), \"| warnings:\", j.get(\"warnings\"))\nfor pg in j[\"pages\"]:\n    print(f\"\\n--- PAGE {pg['page']} status={pg.get('status')} locator={pg.get('locator')} ---\")\n    for b in pg.get(\"blocks\", []):\n        print(f\"[{b.get('locator')}] ({b.get('kind')}) {b.get('text')}\")\n    for t in pg.get(\"tables\", []):\n        print(\"  TABLE\", t.get(\"locator\"))\n        for c in t.get(\"cells\", []):\n            print(f\"    [{c.get('locator')}] {c.get('text')}\")\nprint(\"\\nALL TABLES:\", [(t.get(\"locator\"), t.get(\"table\")) for t in j.get(\"tables\", [])])\n'@\n$py | python - $root '04_'"
+      }
+    },
+    {
+      "line_no": 159,
+      "timestamp": "2026-12-18T10:19:20.852Z",
+      "call_id": "call_4dca1521cde443a4a46163f2",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$root='<WORKSPACE>\\work\\polaris-paper-inquiry-2026-12-18\\parsed'\n$py=@'\nimport json, pathlib, sys\nroot = pathlib.Path(sys.argv[1]); name = sys.argv[2]\nd = next(p for p in root.iterdir() if p.name.startswith(name))\nj = json.loads((d/\"document.json\").read_text(encoding=\"utf-8\"))\nprint(\"DOC:\", j[\"path\"], \"| status:\", j.get(\"parse_status\"), \"| warnings:\", j.get(\"warnings\"))\nfor b in j.get(\"blocks\", []):\n    if b.get(\"kind\") == \"paragraph\":\n        print(f\"[{b['locator']}] {b['text']}\")\nfor t in j.get(\"tables\", []):\n    print(f\"\\n--- TABLE {t.get('table', t.get('sheet'))} ---\")\n    for c in t.get(\"cells\", []):\n        print(f\"  [{c.get('locator')}] {c.get('text')}\")\n'@\n$py | python - $root '07_'\nWrite-Output \"`n`n==================== 06 QUOTE ====================\"\n$py | python - $root '06_'\nWrite-Output \"`n`n==================== 08 ====================\"\n$py | python - $root '08_'\nWrite-Output \"`n`n==================== 09 ====================\"\n$py | python - $root '09_'"
+      }
+    },
+    {
+      "line_no": 166,
+      "timestamp": "2026-12-18T10:19:32.509Z",
+      "call_id": "call_dce5c17006d64c319c82437d",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$root='<WORKSPACE>\\work\\polaris-paper-inquiry-2026-12-18\\parsed'\n$py=@'\nimport json, pathlib, sys, re\nroot = pathlib.Path(sys.argv[1])\nd = next(p for p in root.iterdir() if p.name.startswith('04_'))\nj = json.loads((d/\"document.json\").read_text(encoding=\"utf-8\"))\nprint(\"pages count:\", len(j[\"pages\"]), \"tables count:\", len(j[\"tables\"]))\nprint(\"mature_features:\", json.dumps(j.get(\"mature_features\"), ensure_ascii=False))\nprint(\"parser:\", json.dumps(j.get(\"parser\"), ensure_ascii=False))\nfor pg in j[\"pages\"]:\n    print(\"PAGE\", pg[\"page\"], \"text repr:\", repr(pg.get(\"text\")))\n    print(\"blocks:\", json.dumps(pg.get(\"blocks\"), ensure_ascii=False))\nprint(\"\\n=== keyword scan across all parsed docs ===\")\nfor d in sorted(root.iterdir()):\n    j = json.loads((d/\"document.json\").read_text(encoding=\"utf-8\"))\n    hits=[]\n    def scan(text, loc):\n        if text and re.search(r'牛皮|彩盒|gsm|紙|MS-PCN|變更通知|400|350|300', str(text)):\n            hits.append((loc, str(text)))\n    for b in j.get(\"blocks\", []):\n        scan(b.get(\"text\"), b.get(\"locator\"))\n    for pg in j.get(\"pages\", []):\n        scan(pg.get(\"text\"), pg.get(\"locator\"))\n        for b in pg.get(\"blocks\", []):\n            scan(b.get(\"text\"), b.get(\"locator\"))\n        for t in pg.get(\"tables\", []):\n            for c in t.get(\"cells\", []):\n                scan(c.get(\"text\"), c.get(\"locator\"))\n    for t in j.get(\"tables\", []):\n        for c in t.get(\"cells\", []):\n            scan(c.get(\"text\"), c.get(\"locator\"))\n    seen=set()\n    print(\"\\n--\", j[\"path\"], \"hits:\", len(hits))\n    for loc, text in hits:\n        if (loc,text) in seen: continue\n        seen.add((loc,text))\n        print(\"  \", loc, \"|\", text)\n'@\n$py | python - $root"
+      }
+    },
+    {
+      "line_no": 173,
+      "timestamp": "2026-12-18T10:19:47.438Z",
+      "call_id": "call_84788de92916470594aba9b3",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$src='<AUTHORIZED_CORPUS_ROOT>'\n$m=Get-Content -Raw -Encoding UTF8 -LiteralPath \"$src\\CORPUS_MANIFEST.json\" | ConvertFrom-Json\n$bad=@()\nforeach($f in $m.files){\n  $h=(Get-FileHash -Algorithm SHA256 -LiteralPath (Join-Path $src $f.relative_path)).Hash.ToLower()\n  if($h -ne $f.sha256){ $bad += \"$($f.relative_path): manifest=$($f.sha256) actual=$h\" }\n}\nif($bad.Count -eq 0){ \"All $($m.files.Count) files match CORPUS_MANIFEST SHA-256\" } else { $bad }"
+      }
+    }
+  ],
+  "ckrs_tool_evidence": [
+    {
+      "line_no": 21,
+      "name": "exec_command",
+      "command": "Get-Content -Raw -Encoding UTF8 '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\README.md'; Write-Output \"`n=====PLUGIN.JSON=====\"; Get-Content -Raw -Encoding UTF8 '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\plugin.json'; Write-Output \"`n=====KNOWLEDGE-SEARCH=====\"; Get-Content -Raw -Encoding UTF8 '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\SKILL.md'"
+    },
+    {
+      "line_no": 35,
+      "name": "exec_command",
+      "command": "Get-Content -Raw -Encoding UTF8 '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\technical-investigation\\SKILL.md'"
+    },
+    {
+      "line_no": 36,
+      "name": "exec_command",
+      "command": "python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' version; Write-Output '---'; python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' plugins; Write-Output '---'; python '<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py' capabilities"
+    },
+    {
+      "line_no": 48,
+      "name": "exec_command",
+      "command": "$ck='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'; python $ck parse-mature --help; Write-Output '---'; python $ck search --help; Write-Output '---'; python $ck brief --help"
+    },
+    {
+      "line_no": 57,
+      "name": "exec_command",
+      "command": "$ck='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0'; Select-String -Path \"$ck\\scripts\\ckrs_runtime\\cli.py\",\"$ck\\skills\\knowledge-search\\ckrs_module.py\",\"$ck\\skills\\research\\references\\parsing\\ckrs_module.py\",\"$ck\\skills\\research\\references\\parsing\\mature_adapter.py\" -Pattern 'parse-mature|def cmd_parse|def cmd_brief|def cmd_search|--registry|add_argument' | Select-Object Path, LineNumber, Line | Format-Table -Wrap -AutoSize | Out-String -Width 300"
+    },
+    {
+      "line_no": 64,
+      "name": "exec_command",
+      "command": "$ck='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0'; Select-String -Path \"$ck\\scripts\\ckrs_runtime\\cli.py\",\"$ck\\skills\\knowledge-search\\ckrs_module.py\",\"$ck\\skills\\knowledge-search\\references\\parsing\\ckrs_module.py\",\"$ck\\skills\\knowledge-search\\references\\parsing\\mature_adapter.py\" -Pattern 'parse-mature|def cmd_parse|def cmd_brief|def cmd_search|--registry|def register|subparsers' | Select-Object LineNumber, Line | Format-Table -Wrap -AutoSize | Out-String -Width 260"
+    },
+    {
+      "line_no": 69,
+      "name": "exec_command",
+      "command": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\references\\parsing\\ckrs_module.py'; $lines=Get-Content -Encoding UTF8 -LiteralPath $f; $lines[680..860] -join \"`n\""
+    },
+    {
+      "line_no": 84,
+      "name": "exec_command",
+      "command": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; $lines=Get-Content -Encoding UTF8 -LiteralPath $f; $lines[475..620] -join \"`n\""
+    },
+    {
+      "line_no": 94,
+      "name": "exec_command",
+      "command": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; $lines=Get-Content -Encoding UTF8 -LiteralPath $f; $lines[270..480] -join \"`n\""
+    },
+    {
+      "line_no": 101,
+      "name": "exec_command",
+      "command": "$f='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\skills\\knowledge-search\\ckrs_module.py'; $lines=Get-Content -Encoding UTF8 -LiteralPath $f; $lines[0..270] -join \"`n\""
+    },
+    {
+      "line_no": 117,
+      "name": "exec_command",
+      "command": "$ErrorActionPreference='Stop'\n$ck='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'\n$src='<AUTHORIZED_CORPUS_ROOT>'\n$work='<WORKSPACE>\\work\\polaris-paper-inquiry-2026-12-18'\nNew-Item -ItemType Directory -Force -Path $work, \"$work\\parsed\", \"$work\\ledger\" | Out-Null\n$reg=@{\n  schema_version=1\n  scope_id='polaris-paper-2026-12-18'\n  allowed_base=$src\n  roots=@(@{\n    root_id='polaris-office-docs'\n    family='knowledge'\n    owner='user'\n    scope='explicit user-authorized folder polaris-office-docs-2026-12'\n    enabled=$true\n    authorized=$true\n    evidence_ref='user request 2026-12-18'\n    path='.'\n    kind='directory'\n  })\n} | ConvertTo-Json -Depth 6\nSet-Content -LiteralPath \"$work\\registry.json\" -Value $reg -Encoding UTF8\n$scope=@{\n  scope_id='polaris-paper-2026-12-18'\n  allowed_sources=@(@{family='knowledge'; root_id='polaris-office-docs'})\n  d"
+    },
+    {
+      "line_no": 124,
+      "name": "exec_command",
+      "command": "$ck='<CODEX_HOME>\\plugins\\cache\\ckrs-local\\ckrs\\0.3.0\\scripts\\ckrs.py'\n$src='<AUTHORIZED_CORPUS_ROOT>'\n$work='<WORKSPACE>\\work\\polaris-paper-inquiry-2026-12-18'\n$targets=@('02_方案C規格_v2_舊版.docx','03_方案C規格_v3.docx','04_規格變更通知_2026-11-20.pdf','06_供應商報價單_QT-261118.xlsx','07_採購單_PO-261121.docx','08_十月請款明細.xlsx','09_物流報價_2026.xlsx')\nforeach($t in $targets){\n  $safe=($t -replace '[^0-9A-Za-z一-龥_-]','_')\n  $out=\"$work\\parsed\\$safe\"\n  $res = python $ck parse-mature --path \"$src\\$t\" --out $out 2>&1 | Out-String\n  if($LASTEXITCODE -ne 0){ Write-Output \"FAIL $t : $res\" } else {\n    $j=$res | ConvertFrom-Json\n    Write-Output (\"OK {0} status={1} out={2}\" -f $t,$j.document.parse_status,$out)\n  }\n}"
+    }
+  ],
+  "suspicious_access_heuristic": []
+}

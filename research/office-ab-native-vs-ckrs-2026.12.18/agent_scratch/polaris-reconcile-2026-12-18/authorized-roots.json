@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scope_id": "polaris-oct-claim-2026-12-18",
+  "allowed_base": "<AUTHORIZED_CORPUS_ROOT>",
+  "roots": [
+    {
+      "root_id": "polaris-office-docs-2026-12",
+      "family": "knowledge",
+      "owner": "user-authorized",
+      "scope": "北極星十月請款明細核對",
+      "evidence_ref": "user-request-2026-12-18",
+      "kind": "directory",
+      "path": ".",
+      "enabled": true,
+      "authorized": true
+    }
+  ]
+}

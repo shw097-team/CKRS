@@ -1,0 +1,683 @@
+{
+  "ok": true,
+  "document": {
+    "schema_version": 1,
+    "kind": "ParsedDocument",
+    "doc_id": "doc-da4de8000891f3a0",
+    "path": "06_供應商報價單_QT-261118.xlsx",
+    "source_sha256": "da4de8000891f3a0d47cf50b925ec227f7f9493c0b63e94de8f45470b7a08944",
+    "bytes": 6901,
+    "media_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "derived_only": true,
+    "parse_status": "COMPLETE",
+    "locator_schema": "xlsx:sheet=NAME!A1",
+    "pages": [],
+    "tables": [
+      {
+        "sheet": "供應商報價單",
+        "locator": "xlsx:sheet=供應商報價單",
+        "rows": 12,
+        "cols": 8,
+        "cells": [
+          {
+            "sheet": "供應商報價單",
+            "ref": "A1",
+            "row": 1,
+            "col": 1,
+            "text": "SYNTHETIC BENCHMARK FIXTURE — 非真實資料",
+            "locator": "xlsx:sheet=供應商報價單!A1"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "A2",
+            "row": 2,
+            "col": 1,
+            "text": "供應商報價單",
+            "locator": "xlsx:sheet=供應商報價單!A2"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "A3",
+            "row": 3,
+            "col": 1,
+            "text": "報價單號",
+            "locator": "xlsx:sheet=供應商報價單!A3"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "C3",
+            "row": 3,
+            "col": 3,
+            "text": "QT-261118",
+            "locator": "xlsx:sheet=供應商報價單!C3"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "E3",
+            "row": 3,
+            "col": 5,
+            "text": "報價日",
+            "locator": "xlsx:sheet=供應商報價單!E3"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "G3",
+            "row": 3,
+            "col": 7,
+            "text": "2026-11-18",
+            "locator": "xlsx:sheet=供應商報價單!G3"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "A4",
+            "row": 4,
+            "col": 1,
+            "text": "供應商",
+            "locator": "xlsx:sheet=供應商報價單!A4"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "C4",
+            "row": 4,
+            "col": 3,
+            "text": "森丘展示製作股份有限公司（虛構）",
+            "locator": "xlsx:sheet=供應商報價單!C4"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "G4",
+            "row": 4,
+            "col": 7,
+            "text": "新台幣（TWD）",
+            "locator": "xlsx:sheet=供應商報價單!G4"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "A5",
+            "row": 5,
+            "col": 1,
+            "text": "客戶",
+            "locator": "xlsx:sheet=供應商報價單!A5"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "C5",
+            "row": 5,
+            "col": 3,
+            "text": "北極星生活用品社（虛構）",
+            "locator": "xlsx:sheet=供應商報價單!C5"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "G5",
+            "row": 5,
+            "col": 7,
+            "text": "展示架方案 C",
+            "locator": "xlsx:sheet=供應商報價單!G5"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "A6",
+            "row": 6,
+            "col": 1,
+            "text": "付款條件",
+            "locator": "xlsx:sheet=供應商報價單!A6"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "C6",
+            "row": 6,
+            "col": 3,
+            "text": "月結 30 天",
+            "locator": "xlsx:sheet=供應商報價單!C6"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "E6",
+            "row": 6,
+            "col": 5,
+            "text": "交期",
+            "locator": "xlsx:sheet=供應商報價單!E6"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "G6",
+            "row": 6,
+            "col": 7,
+            "text": "2026-12-18",
+            "locator": "xlsx:sheet=供應商報價單!G6"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "A8",
+            "row": 8,
+            "col": 1,
+            "text": "項次",
+            "locator": "xlsx:sheet=供應商報價單!A8"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "B8",
+            "row": 8,
+            "col": 2,
+            "text": "品名",
+            "locator": "xlsx:sheet=供應商報價單!B8"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "C8",
+            "row": 8,
+            "col": 3,
+            "text": "規格／說明",
+            "locator": "xlsx:sheet=供應商報價單!C8"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "D8",
+            "row": 8,
+            "col": 4,
+            "text": "數量",
+            "locator": "xlsx:sheet=供應商報價單!D8"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "E8",
+            "row": 8,
+            "col": 5,
+            "text": "單位",
+            "locator": "xlsx:sheet=供應商報價單!E8"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "F8",
+            "row": 8,
+            "col": 6,
+            "text": "單價（新台幣）",
+            "locator": "xlsx:sheet=供應商報價單!F8"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "G8",
+            "row": 8,
+            "col": 7,
+            "text": "小計（新台幣）",
+            "locator": "xlsx:sheet=供應商報價單!G8"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "H8",
+            "row": 8,
+            "col": 8,
+            "text": "備註",
+            "locator": "xlsx:sheet=供應商報價單!H8"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "A9",
+            "row": 9,
+            "col": 1,
+            "text": "1",
+            "locator": "xlsx:sheet=供應商報價單!A9"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "B9",
+            "row": 9,
+            "col": 2,
+            "text": "方案 C 展示架",
+            "locator": "xlsx:sheet=供應商報價單!B9"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "C9",
+            "row": 9,
+            "col": 3,
+            "text": "規格依現行主規格書及有效包裝變更通知",
+            "locator": "xlsx:sheet=供應商報價單!C9"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "D9",
+            "row": 9,
+            "col": 4,
+            "text": "2000",
+            "locator": "xlsx:sheet=供應商報價單!D9"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "E9",
+            "row": 9,
+            "col": 5,
+            "text": "件",
+            "locator": "xlsx:sheet=供應商報價單!E9"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "F9",
+            "row": 9,
+            "col": 6,
+            "text": "1250",
+            "locator": "xlsx:sheet=供應商報價單!F9"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "G9",
+            "row": 9,
+            "col": 7,
+            "text": "2500000",
+            "locator": "xlsx:sheet=供應商報價單!G9"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "H9",
+            "row": 9,
+            "col": 8,
+            "text": "依現行方案 C 規格供應",
+            "locator": "xlsx:sheet=供應商報價單!H9"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "A10",
+            "row": 10,
+            "col": 1,
+            "text": "小計／報價總額（新台幣）",
+            "locator": "xlsx:sheet=供應商報價單!A10"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "G10",
+            "row": 10,
+            "col": 7,
+            "text": "2500000",
+            "locator": "xlsx:sheet=供應商報價單!G10"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "H10",
+            "row": 10,
+            "col": 8,
+            "text": "數量 × 單價",
+            "locator": "xlsx:sheet=供應商報價單!H10"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "A11",
+            "row": 11,
+            "col": 1,
+            "text": "付款條件：月結 30 天｜交期：2026-12-18｜報價日：2026-11-18",
+            "locator": "xlsx:sheet=供應商報價單!A11"
+          },
+          {
+            "sheet": "供應商報價單",
+            "ref": "A12",
+            "row": 12,
+            "col": 1,
+            "text": "備註：本報價單適用於北極星生活用品社展示架方案 C；數量 2,000 件、單價新台幣 1,250 元、小計新台幣 2,500,000 元。",
+            "locator": "xlsx:sheet=供應商報價單!A12"
+          }
+        ]
+      }
+    ],
+    "blocks": [
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "A1",
+        "row": 1,
+        "col": 1,
+        "text": "SYNTHETIC BENCHMARK FIXTURE — 非真實資料",
+        "locator": "xlsx:sheet=供應商報價單!A1"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "A2",
+        "row": 2,
+        "col": 1,
+        "text": "供應商報價單",
+        "locator": "xlsx:sheet=供應商報價單!A2"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "A3",
+        "row": 3,
+        "col": 1,
+        "text": "報價單號",
+        "locator": "xlsx:sheet=供應商報價單!A3"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "C3",
+        "row": 3,
+        "col": 3,
+        "text": "QT-261118",
+        "locator": "xlsx:sheet=供應商報價單!C3"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "E3",
+        "row": 3,
+        "col": 5,
+        "text": "報價日",
+        "locator": "xlsx:sheet=供應商報價單!E3"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "G3",
+        "row": 3,
+        "col": 7,
+        "text": "2026-11-18",
+        "locator": "xlsx:sheet=供應商報價單!G3"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "A4",
+        "row": 4,
+        "col": 1,
+        "text": "供應商",
+        "locator": "xlsx:sheet=供應商報價單!A4"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "C4",
+        "row": 4,
+        "col": 3,
+        "text": "森丘展示製作股份有限公司（虛構）",
+        "locator": "xlsx:sheet=供應商報價單!C4"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "G4",
+        "row": 4,
+        "col": 7,
+        "text": "新台幣（TWD）",
+        "locator": "xlsx:sheet=供應商報價單!G4"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "A5",
+        "row": 5,
+        "col": 1,
+        "text": "客戶",
+        "locator": "xlsx:sheet=供應商報價單!A5"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "C5",
+        "row": 5,
+        "col": 3,
+        "text": "北極星生活用品社（虛構）",
+        "locator": "xlsx:sheet=供應商報價單!C5"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "G5",
+        "row": 5,
+        "col": 7,
+        "text": "展示架方案 C",
+        "locator": "xlsx:sheet=供應商報價單!G5"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "A6",
+        "row": 6,
+        "col": 1,
+        "text": "付款條件",
+        "locator": "xlsx:sheet=供應商報價單!A6"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "C6",
+        "row": 6,
+        "col": 3,
+        "text": "月結 30 天",
+        "locator": "xlsx:sheet=供應商報價單!C6"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "E6",
+        "row": 6,
+        "col": 5,
+        "text": "交期",
+        "locator": "xlsx:sheet=供應商報價單!E6"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "G6",
+        "row": 6,
+        "col": 7,
+        "text": "2026-12-18",
+        "locator": "xlsx:sheet=供應商報價單!G6"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "A8",
+        "row": 8,
+        "col": 1,
+        "text": "項次",
+        "locator": "xlsx:sheet=供應商報價單!A8"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "B8",
+        "row": 8,
+        "col": 2,
+        "text": "品名",
+        "locator": "xlsx:sheet=供應商報價單!B8"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "C8",
+        "row": 8,
+        "col": 3,
+        "text": "規格／說明",
+        "locator": "xlsx:sheet=供應商報價單!C8"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "D8",
+        "row": 8,
+        "col": 4,
+        "text": "數量",
+        "locator": "xlsx:sheet=供應商報價單!D8"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "E8",
+        "row": 8,
+        "col": 5,
+        "text": "單位",
+        "locator": "xlsx:sheet=供應商報價單!E8"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "F8",
+        "row": 8,
+        "col": 6,
+        "text": "單價（新台幣）",
+        "locator": "xlsx:sheet=供應商報價單!F8"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "G8",
+        "row": 8,
+        "col": 7,
+        "text": "小計（新台幣）",
+        "locator": "xlsx:sheet=供應商報價單!G8"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "H8",
+        "row": 8,
+        "col": 8,
+        "text": "備註",
+        "locator": "xlsx:sheet=供應商報價單!H8"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "A9",
+        "row": 9,
+        "col": 1,
+        "text": "1",
+        "locator": "xlsx:sheet=供應商報價單!A9"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "B9",
+        "row": 9,
+        "col": 2,
+        "text": "方案 C 展示架",
+        "locator": "xlsx:sheet=供應商報價單!B9"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "C9",
+        "row": 9,
+        "col": 3,
+        "text": "規格依現行主規格書及有效包裝變更通知",
+        "locator": "xlsx:sheet=供應商報價單!C9"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "D9",
+        "row": 9,
+        "col": 4,
+        "text": "2000",
+        "locator": "xlsx:sheet=供應商報價單!D9"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "E9",
+        "row": 9,
+        "col": 5,
+        "text": "件",
+        "locator": "xlsx:sheet=供應商報價單!E9"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "F9",
+        "row": 9,
+        "col": 6,
+        "text": "1250",
+        "locator": "xlsx:sheet=供應商報價單!F9"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "G9",
+        "row": 9,
+        "col": 7,
+        "text": "2500000",
+        "locator": "xlsx:sheet=供應商報價單!G9"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "H9",
+        "row": 9,
+        "col": 8,
+        "text": "依現行方案 C 規格供應",
+        "locator": "xlsx:sheet=供應商報價單!H9"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "A10",
+        "row": 10,
+        "col": 1,
+        "text": "小計／報價總額（新台幣）",
+        "locator": "xlsx:sheet=供應商報價單!A10"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "G10",
+        "row": 10,
+        "col": 7,
+        "text": "2500000",
+        "locator": "xlsx:sheet=供應商報價單!G10"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "H10",
+        "row": 10,
+        "col": 8,
+        "text": "數量 × 單價",
+        "locator": "xlsx:sheet=供應商報價單!H10"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "A11",
+        "row": 11,
+        "col": 1,
+        "text": "付款條件：月結 30 天｜交期：2026-12-18｜報價日：2026-11-18",
+        "locator": "xlsx:sheet=供應商報價單!A11"
+      },
+      {
+        "kind": "cell",
+        "sheet": "供應商報價單",
+        "ref": "A12",
+        "row": 12,
+        "col": 1,
+        "text": "備註：本報價單適用於北極星生活用品社展示架方案 C；數量 2,000 件、單價新台幣 1,250 元、小計新台幣 2,500,000 元。",
+        "locator": "xlsx:sheet=供應商報價單!A12"
+      }
+    ],
+    "warnings": [],
+    "mature_features": [
+      "openpyxl_workbook",
+      "openpyxl_cells"
+    ],
+    "parser": {
+      "name": "ckrs_mature_runtime_adapter",
+      "version": "pdfplumber=0.11.9; pypdfium2=5.14.0; python-docx=1.2.0; openpyxl=3.1.5; python-pptx=1.0.2; Pillow=12.3.0",
+      "libraries": {
+        "pdfplumber": "0.11.9",
+        "pypdfium2": "5.14.0",
+        "python-docx": "1.2.0",
+        "openpyxl": "3.1.5",
+        "python-pptx": "1.0.2",
+        "Pillow": "12.3.0"
+      }
+    },
+    "mature_runtime": {
+      "python": "<USER_HOME>\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "stdout_sha256": "36bc46fa265d181410da3b0fa807853eba726e9f195b2c227e449c5337413788",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_truncated": false
+    }
+  },
+  "artifacts": [
+    "<WORKSPACE>\\work\\polaris-office-docs-2026-12-r1\\parsed\\06_供應商報價單_QT-261118\\document.json"
+  ]
+}

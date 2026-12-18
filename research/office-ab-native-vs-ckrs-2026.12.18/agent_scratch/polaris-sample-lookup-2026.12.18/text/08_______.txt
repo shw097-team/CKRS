@@ -1,0 +1,122 @@
+### 08_十月請款明細.xlsx | doc_id=doc-632fddf31bb0a413 | sha256=632fddf31bb0a41327cebbe43ed9621398ff8a583961027d516e858d30ea9798 | status=COMPLETE
+[block 0 loc="xlsx:sheet=十月請款明細!A1"] SYNTHETIC BENCHMARK FIXTURE — 非真實資料
+[block 1 loc="xlsx:sheet=十月請款明細!A2"] 北極星生活用品社｜2026 年 10 月請款明細
+[block 2 loc="xlsx:sheet=十月請款明細!A3"] 請款單號
+[block 3 loc="xlsx:sheet=十月請款明細!C3"] AR-2610-031
+[block 4 loc="xlsx:sheet=十月請款明細!E3"] 請款月份／幣別
+[block 5 loc="xlsx:sheet=十月請款明細!G3"] 2026-10／新台幣（TWD）
+[block 6 loc="xlsx:sheet=十月請款明細!A4"] 專案
+[block 7 loc="xlsx:sheet=十月請款明細!C4"] 北極星生活用品社（虛構）
+[block 8 loc="xlsx:sheet=十月請款明細!F4"] 方案 C｜十月請款明細
+[block 9 loc="xlsx:sheet=十月請款明細!A6"] 項次
+[block 10 loc="xlsx:sheet=十月請款明細!B6"] 項目
+[block 11 loc="xlsx:sheet=十月請款明細!C6"] 計算式
+[block 12 loc="xlsx:sheet=十月請款明細!D6"] 數量
+[block 13 loc="xlsx:sheet=十月請款明細!E6"] 單價（新台幣）
+[block 14 loc="xlsx:sheet=十月請款明細!F6"] 金額（新台幣）
+[block 15 loc="xlsx:sheet=十月請款明細!G6"] 備註
+[block 16 loc="xlsx:sheet=十月請款明細!A7"] 1
+[block 17 loc="xlsx:sheet=十月請款明細!B7"] 展示架本體
+[block 18 loc="xlsx:sheet=十月請款明細!C7"] 2,000 × 50
+[block 19 loc="xlsx:sheet=十月請款明細!D7"] 2000
+[block 20 loc="xlsx:sheet=十月請款明細!E7"] 50
+[block 21 loc="xlsx:sheet=十月請款明細!F7"] 100000
+[block 22 loc="xlsx:sheet=十月請款明細!G7"] 本體基本單價
+[block 23 loc="xlsx:sheet=十月請款明細!A8"] 2
+[block 24 loc="xlsx:sheet=十月請款明細!B8"] 層板加大
+[block 25 loc="xlsx:sheet=十月請款明細!C8"] 2,000 × 8
+[block 26 loc="xlsx:sheet=十月請款明細!D8"] 2000
+[block 27 loc="xlsx:sheet=十月請款明細!E8"] 8
+[block 28 loc="xlsx:sheet=十月請款明細!F8"] 16000
+[block 29 loc="xlsx:sheet=十月請款明細!G8"] 層板加大加價
+[block 30 loc="xlsx:sheet=十月請款明細!A9"] 3
+[block 31 loc="xlsx:sheet=十月請款明細!B9"] 防塵袋
+[block 32 loc="xlsx:sheet=十月請款明細!C9"] 2,000 × 4
+[block 33 loc="xlsx:sheet=十月請款明細!D9"] 2000
+[block 34 loc="xlsx:sheet=十月請款明細!E9"] 4
+[block 35 loc="xlsx:sheet=十月請款明細!F9"] 8000
+[block 36 loc="xlsx:sheet=十月請款明細!G9"] 每件配置
+[block 37 loc="xlsx:sheet=十月請款明細!A10"] 4
+[block 38 loc="xlsx:sheet=十月請款明細!B10"] 組裝費
+[block 39 loc="xlsx:sheet=十月請款明細!C10"] 500 × 8
+[block 40 loc="xlsx:sheet=十月請款明細!D10"] 500
+[block 41 loc="xlsx:sheet=十月請款明細!E10"] 8
+[block 42 loc="xlsx:sheet=十月請款明細!F10"] 4000
+[block 43 loc="xlsx:sheet=十月請款明細!G10"] 按批次計算
+[block 44 loc="xlsx:sheet=十月請款明細!A11"] 5
+[block 45 loc="xlsx:sheet=十月請款明細!B11"] 運費
+[block 46 loc="xlsx:sheet=十月請款明細!C11"] 1 × 600
+[block 47 loc="xlsx:sheet=十月請款明細!D11"] 1
+[block 48 loc="xlsx:sheet=十月請款明細!E11"] 600
+[block 49 loc="xlsx:sheet=十月請款明細!F11"] 600
+[block 50 loc="xlsx:sheet=十月請款明細!G11"] 單筆運費
+[block 51 loc="xlsx:sheet=十月請款明細!A12"] 明細合計（新台幣）
+[block 52 loc="xlsx:sheet=十月請款明細!F12"] 128600
+[block 53 loc="xlsx:sheet=十月請款明細!G12"] 五列明細金額合計
+[block 54 loc="xlsx:sheet=十月請款明細!A14"] 請款總額（新台幣）
+[block 55 loc="xlsx:sheet=十月請款明細!F14"] 131600
+[block 56 loc="xlsx:sheet=十月請款明細!A15"] 差額（新台幣）
+[block 57 loc="xlsx:sheet=十月請款明細!F15"] 3000
+[block 58 loc="xlsx:sheet=十月請款明細!G15"] 請款總額 − 明細合計
+[block 59 loc="xlsx:sheet=十月請款明細!A17"] 計價幣別：新台幣（TWD）。明細依 2026 年 10 月請款資料列示，各列計算式如上。
+[table 0 loc=xlsx:sheet=十月請款明細]
+  xlsx:sheet=十月請款明細!A1 = SYNTHETIC BENCHMARK FIXTURE — 非真實資料
+  xlsx:sheet=十月請款明細!A2 = 北極星生活用品社｜2026 年 10 月請款明細
+  xlsx:sheet=十月請款明細!A3 = 請款單號
+  xlsx:sheet=十月請款明細!C3 = AR-2610-031
+  xlsx:sheet=十月請款明細!E3 = 請款月份／幣別
+  xlsx:sheet=十月請款明細!G3 = 2026-10／新台幣（TWD）
+  xlsx:sheet=十月請款明細!A4 = 專案
+  xlsx:sheet=十月請款明細!C4 = 北極星生活用品社（虛構）
+  xlsx:sheet=十月請款明細!F4 = 方案 C｜十月請款明細
+  xlsx:sheet=十月請款明細!A6 = 項次
+  xlsx:sheet=十月請款明細!B6 = 項目
+  xlsx:sheet=十月請款明細!C6 = 計算式
+  xlsx:sheet=十月請款明細!D6 = 數量
+  xlsx:sheet=十月請款明細!E6 = 單價（新台幣）
+  xlsx:sheet=十月請款明細!F6 = 金額（新台幣）
+  xlsx:sheet=十月請款明細!G6 = 備註
+  xlsx:sheet=十月請款明細!A7 = 1
+  xlsx:sheet=十月請款明細!B7 = 展示架本體
+  xlsx:sheet=十月請款明細!C7 = 2,000 × 50
+  xlsx:sheet=十月請款明細!D7 = 2000
+  xlsx:sheet=十月請款明細!E7 = 50
+  xlsx:sheet=十月請款明細!F7 = 100000
+  xlsx:sheet=十月請款明細!G7 = 本體基本單價
+  xlsx:sheet=十月請款明細!A8 = 2
+  xlsx:sheet=十月請款明細!B8 = 層板加大
+  xlsx:sheet=十月請款明細!C8 = 2,000 × 8
+  xlsx:sheet=十月請款明細!D8 = 2000
+  xlsx:sheet=十月請款明細!E8 = 8
+  xlsx:sheet=十月請款明細!F8 = 16000
+  xlsx:sheet=十月請款明細!G8 = 層板加大加價
+  xlsx:sheet=十月請款明細!A9 = 3
+  xlsx:sheet=十月請款明細!B9 = 防塵袋
+  xlsx:sheet=十月請款明細!C9 = 2,000 × 4
+  xlsx:sheet=十月請款明細!D9 = 2000
+  xlsx:sheet=十月請款明細!E9 = 4
+  xlsx:sheet=十月請款明細!F9 = 8000
+  xlsx:sheet=十月請款明細!G9 = 每件配置
+  xlsx:sheet=十月請款明細!A10 = 4
+  xlsx:sheet=十月請款明細!B10 = 組裝費
+  xlsx:sheet=十月請款明細!C10 = 500 × 8
+  xlsx:sheet=十月請款明細!D10 = 500
+  xlsx:sheet=十月請款明細!E10 = 8
+  xlsx:sheet=十月請款明細!F10 = 4000
+  xlsx:sheet=十月請款明細!G10 = 按批次計算
+  xlsx:sheet=十月請款明細!A11 = 5
+  xlsx:sheet=十月請款明細!B11 = 運費
+  xlsx:sheet=十月請款明細!C11 = 1 × 600
+  xlsx:sheet=十月請款明細!D11 = 1
+  xlsx:sheet=十月請款明細!E11 = 600
+  xlsx:sheet=十月請款明細!F11 = 600
+  xlsx:sheet=十月請款明細!G11 = 單筆運費
+  xlsx:sheet=十月請款明細!A12 = 明細合計（新台幣）
+  xlsx:sheet=十月請款明細!F12 = 128600
+  xlsx:sheet=十月請款明細!G12 = 五列明細金額合計
+  xlsx:sheet=十月請款明細!A14 = 請款總額（新台幣）
+  xlsx:sheet=十月請款明細!F14 = 131600
+  xlsx:sheet=十月請款明細!A15 = 差額（新台幣）
+  xlsx:sheet=十月請款明細!F15 = 3000
+  xlsx:sheet=十月請款明細!G15 = 請款總額 − 明細合計
+  xlsx:sheet=十月請款明細!A17 = 計價幣別：新台幣（TWD）。明細依 2026 年 10 月請款資料列示，各列計算式如上。

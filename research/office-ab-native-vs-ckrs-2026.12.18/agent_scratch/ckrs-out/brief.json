@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "kind": "ResearchBrief",
+  "created_at": "2026-12-18T10:24:16.824953+00:00",
+  "question": "北極星生活用品社方案C改走海運後，運費與到貨日會怎麼變？",
+  "language": "zh-Hant",
+  "scope": {
+    "scope_id": "polaris-office-docs-2026-12",
+    "allowed_sources": [
+      {
+        "family": "knowledge",
+        "root_id": "polaris-office-docs-2026-12"
+      }
+    ],
+    "authorized_sources": [
+      {
+        "family": "knowledge",
+        "root_id": "polaris-office-docs-2026-12"
+      }
+    ],
+    "status": "RESOLVED"
+  },
+  "status": "READY_FOR_RESEARCH",
+  "time_window": {
+    "status": "UNSPECIFIED",
+    "kind": null,
+    "start": null,
+    "end": null,
+    "source_text": null
+  },
+  "budget": {
+    "categories": {
+      "wall": {
+        "limit": 3600,
+        "used": 0,
+        "unit": "seconds",
+        "state": "AVAILABLE"
+      },
+      "token": {
+        "limit": 100000,
+        "used": 0,
+        "unit": "tokens",
+        "state": "AVAILABLE"
+      },
+      "cost": {
+        "limit": 10.0,
+        "used": 0,
+        "unit": "usd",
+        "state": "AVAILABLE"
+      },
+      "retry": {
+        "limit": 3,
+        "used": 0,
+        "unit": "count",
+        "state": "AVAILABLE"
+      },
+      "subagent": {
+        "limit": 4,
+        "used": 0,
+        "unit": "count",
+        "state": "AVAILABLE"
+      },
+      "experiment": {
+        "limit": 4,
+        "used": 0,
+        "unit": "count",
+        "state": "AVAILABLE"
+      }
+    },
+    "paid_effects_allowed": false
+  },
+  "depth": "single_line",
+  "complexity_markers": [],
+  "subquestions": [
+    "北極星生活用品社方案C改走海運後",
+    "運費與到貨日會怎麼變"
+  ],
+  "output": [
+    "report",
+    "evidence",
+    "counterevidence",
+    "limitations"
+  ],
+  "completion_criteria": [
+    "findings cite readable original locators",
+    "material claims include independent support or remain unverified",
+    "coverage records HIT/NO_MATCH/unavailable/skipped honestly",
+    "limits, alternatives and contrary evidence are preserved"
+  ]
+}

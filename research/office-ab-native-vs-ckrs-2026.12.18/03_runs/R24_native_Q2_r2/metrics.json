@@ -1,0 +1,361 @@
+{
+  "rollout_file": "<LOCAL_TEMP>\\office-ab-control-2026.12.18\\03_runs\\R24_native_Q2_r2\\rollout.jsonl",
+  "rollout_sha256": "50b4da49eb17dc4d382f76d41e510873d20b3d6dc836765d9ff8c8c67d811976",
+  "rollout_bytes": 244882,
+  "session_meta": {
+    "session_id": "01a288b6-39ac-76d0-88ec-b1564ae7c2c4",
+    "parent_thread_id": "01a2886e-c712-78e1-b84f-9e51817c5d64",
+    "cwd": "<WORKSPACE>",
+    "model_provider": "desktop_router",
+    "agent_nickname": "Faraday",
+    "source": {
+      "subagent": {
+        "thread_spawn": {
+          "parent_thread_id": "01a2886e-c712-78e1-b84f-9e51817c5d64",
+          "depth": 1,
+          "agent_path": null,
+          "agent_nickname": "Faraday",
+          "agent_role": null
+        }
+      }
+    },
+    "cli_version": "0.178.0-alpha.5"
+  },
+  "turn_context": {
+    "model": "opencode-go/deepseek-v4.1-flash",
+    "effort": "high",
+    "cwd": "<WORKSPACE>",
+    "approval_policy": "on-request",
+    "permission_profile": {
+      "type": "managed",
+      "file_system": {
+        "type": "restricted",
+        "entries": [
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "root"
+              }
+            },
+            "access": "read"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>"
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>"
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "slash_tmp"
+              }
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "special",
+              "value": {
+                "kind": "tmpdir"
+              }
+            },
+            "access": "write"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.git"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.git"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.agents"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.agents"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.codex"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.codex"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<WORKSPACE>\\.aws"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          },
+          {
+            "path": {
+              "type": "path",
+              "path": "<VISUALIZATION_ROOT>\\.aws"
+            },
+            "access": "read",
+            "missing_path_behavior": "skip"
+          }
+        ]
+      },
+      "network": "restricted"
+    },
+    "collaboration_mode": null
+  },
+  "developer_ckrs_plugin_instruction": false,
+  "base_skill_list_contains_ckrs": true,
+  "usage": {
+    "input_tokens": 394393,
+    "cached_input_tokens": 367104,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 6201,
+    "reasoning_output_tokens": 1985,
+    "total_tokens": 400594
+  },
+  "task_complete": {
+    "timestamp": "2026-12-18T10:34:24.789Z",
+    "started_at": 1797589973,
+    "completed_at": 1797590064,
+    "duration_ms": 91323,
+    "time_to_first_token_ms": 4737
+  },
+  "tool_call_count": 11,
+  "tool_calls": [
+    {
+      "line_no": 14,
+      "timestamp": "2026-12-18T10:32:58.297Z",
+      "call_id": "call_0a7f53c586c34a279104b270",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -LiteralPath '<AUTHORIZED_CORPUS_ROOT>' -Recurse | Select-Object FullName, Length, LastWriteTime | Format-Table -AutoSize"
+      }
+    },
+    {
+      "line_no": 21,
+      "timestamp": "2026-12-18T10:33:01.872Z",
+      "call_id": "call_2470a13180084b6889a40f1a",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$root='<AUTHORIZED_CORPUS_ROOT>'; Get-ChildItem -LiteralPath $root -Recurse | ForEach-Object { '{0} | {1}' -f $_.FullName.Substring($root.Length+1), $_.Length }"
+      }
+    },
+    {
+      "line_no": 28,
+      "timestamp": "2026-12-18T10:33:05.408Z",
+      "call_id": "call_e88114b84ef948d182e0c203",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$root='<AUTHORIZED_CORPUS_ROOT>'; Get-ChildItem -LiteralPath $root -Include *.md,*.json,*.csv -Recurse | ForEach-Object { \"`n===== $($_.Name) =====\"; Get-Content -LiteralPath $_.FullName -Raw -Encoding UTF8 }"
+      }
+    },
+    {
+      "line_no": 35,
+      "timestamp": "2026-12-18T10:33:12.958Z",
+      "call_id": "call_539398580f804b9082fa6473",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$root='<AUTHORIZED_CORPUS_ROOT>'\nAdd-Type -AssemblyName System.IO.Compression.FileSystem\nforeach ($name in @('02_方案C規格_v2_舊版.docx','03_方案C規格_v3.docx','07_採購單_PO-261121.docx')) {\n  \"`n===== $name =====\"\n  $zip=[System.IO.Compression.ZipFile]::OpenRead((Join-Path $root $name))\n  $entry=$zip.GetEntry('word/document.xml')\n  $reader=New-Object System.IO.StreamReader($entry.Open(),[System.Text.Encoding]::UTF8)\n  [xml]$xml=$reader.ReadToEnd(); $reader.Close(); $zip.Dispose()\n  $ns=New-Object System.Xml.XmlNamespaceManager($xml.NameTable); $ns.AddNamespace('w','http://schemas.openxmlformats.org/wordprocessingml/2006/main')\n  foreach($p in $xml.SelectNodes('//w:body//w:p',$ns)){\n    $parts=@()\n    foreach($node in $p.SelectNodes('.//w:t | .//w:tab | .//w:br',$ns)){\n      if($node.LocalName -eq 't'){$parts+=$node.InnerText} elseif($node.LocalName -eq 'tab'){$parts+=\"`t\"} else {$parts+=\"`n\"}\n    }\n    $line=($parts -join '')\n    if($line.Trim()){ $line }\n  }\n}"
+      }
+    },
+    {
+      "line_no": 42,
+      "timestamp": "2026-12-18T10:33:17.296Z",
+      "call_id": "call_77524eb39cb243449c8e0544",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$pdf='<AUTHORIZED_CORPUS_ROOT>\\04_規格變更通知_2026-11-20.pdf'\n$cmd=Get-Command pdftotext -ErrorAction SilentlyContinue\nif($cmd){ & pdftotext -layout -enc UTF-8 $pdf - } else { 'pdftotext not found'; Get-Command python,py -ErrorAction SilentlyContinue | Select-Object Name,Source }"
+      }
+    },
+    {
+      "line_no": 49,
+      "timestamp": "2026-12-18T10:33:22.191Z",
+      "call_id": "call_d8c3e6cde6094350bf5ccf49",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "python -c \"import importlib.util; print({m: bool(importlib.util.find_spec(m)) for m in ['pypdf','PyPDF2','pdfplumber','fitz','pdfminer']})\""
+      }
+    },
+    {
+      "line_no": 56,
+      "timestamp": "2026-12-18T10:33:28.078Z",
+      "call_id": "call_159618c980ae4b7983fd8854",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$pdf='<AUTHORIZED_CORPUS_ROOT>\\04_規格變更通知_2026-11-20.pdf'\npython -c \"import sys,re; d=open(sys.argv[1],'rb').read(); print(d[:1200]); print('--- objects ---'); print([m.group(0)[:100] for m in list(re.finditer(rb'\\d+\\s+\\d+\\s+obj', d))][:50]); print('streams', len(re.findall(rb'stream', d)))\" $pdf"
+      }
+    },
+    {
+      "line_no": 63,
+      "timestamp": "2026-12-18T10:33:36.289Z",
+      "call_id": "call_c5fbfbb8d96646b0ba7cef31",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "@'\nimport re, zlib, sys\np = r'<AUTHORIZED_CORPUS_ROOT>\\04_規格變更通知_2026-11-20.pdf'\nd = open(p,'rb').read()\nfor m in re.finditer(rb'(\\d+)\\s+0\\s+obj\\b(.*?)\\bendobj', d, re.S):\n    num = int(m.group(1)); body = m.group(2)\n    if b'stream' in body:\n        head, rest = body.split(b'stream',1)\n        stream = rest.lstrip(b'\\r\\n').rsplit(b'endstream',1)[0].rstrip(b'\\r\\n')\n        print('OBJ', num, 'HEAD', head.decode('latin1').strip()[:300])\n        if b'FlateDecode' in head:\n            try:\n                dec = zlib.decompress(stream)\n                print('  DECOMPRESSED len', len(dec), 'preview:', dec[:500])\n            except Exception as e:\n                print('  ERR', e, 'rawlen', len(stream))\n    else:\n        if num >= 7:\n            print('OBJ', num, body.decode('latin1').strip()[:600])\n'@ | Set-Content -LiteralPath \"$env:TEMP\\inspect_pdf.py\" -Encoding UTF8\npython \"$env:TEMP\\inspect_pdf.py\""
+      }
+    },
+    {
+      "line_no": 70,
+      "timestamp": "2026-12-18T10:33:42.949Z",
+      "call_id": "call_02a2ea292fcc4332824ca051",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "@'\nimport re, zlib, sys, base64\np = r'<AUTHORIZED_CORPUS_ROOT>\\04_規格變更通知_2026-11-20.pdf'\nd = open(p,'rb').read()\nobjs = {}\nfor m in re.finditer(rb'(\\d+)\\s+0\\s+obj\\b(.*?)\\bendobj', d, re.S):\n    objs[int(m.group(1))] = m.group(2)\ndef getstream(body):\n    head, rest = body.split(b'stream',1)\n    s = rest.lstrip(b'\\r\\n').rsplit(b'endstream',1)[0].rstrip(b'\\r\\n')\n    return head, s\nhead, s = getstream(objs[15])\nprint(head)\nraw = base64.a85decode(s, adobe=True)\ndec = zlib.decompress(raw)\nprint(dec.decode('latin1'))\n'@ | Set-Content -LiteralPath \"$env:TEMP\\decode_pdf_content.py\" -Encoding UTF8\npython \"$env:TEMP\\decode_pdf_content.py\""
+      }
+    },
+    {
+      "line_no": 77,
+      "timestamp": "2026-12-18T10:33:57.815Z",
+      "call_id": "call_6d9b79f4277a4c51af1b74fc",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "@'\nimport re, zlib, base64\np = r'<AUTHORIZED_CORPUS_ROOT>\\04_規格變更通知_2026-11-20.pdf'\nd = open(p,'rb').read()\nobjs = {}\nfor m in re.finditer(rb'(\\d+)\\s+0\\s+obj\\b(.*?)\\bendobj', d, re.S):\n    objs[int(m.group(1))] = m.group(2)\ndef stream(body):\n    head, rest = body.split(b'stream',1)\n    s = rest.lstrip(b'\\r\\n').rsplit(b'endstream',1)[0].rstrip(b'\\r\\n')\n    filters = re.search(rb'/Filter\\s*\\[(.*?)\\]', head, re.S)\n    if filters and b'ASCII85Decode' in filters.group(1):\n        s = base64.a85decode(s, adobe=True)\n    if (filters and b'FlateDecode' in filters.group(1)) or b'/FlateDecode' in head:\n        s = zlib.decompress(s)\n    return s\ndef cmap(objnum):\n    txt = stream(objs[objnum]).decode('latin1')\n    mp = {}\n    for block in re.findall(r'beginbfchar(.*?)endbfchar', txt, re.S):\n        for a,b in re.findall(r'<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>', block):\n            mp[int(a,16)] = ''.join(chr(int(b[i:i+4],16)) for i in range(0,len(b),4))\n    for block in re.findall(r'beginbfrange(.*?)endbfrange', txt, re.S):\n        for a,b,c in re.findall(r'<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>\\s*<([0-9A-Fa-f]+)>', block):\n            sa, sb, sc = int(a,16), int(b,16), int(c,16)\n            for k in range(sa, sb+1): mp[k] = chr(sc+k-sa)\n    return mp\nmaps = {'F2+0': cmap(4), 'F3+0': cmap(8)}\ncontent = stream(objs[15]).decode('latin1')\ndef unescape(s):\n    out = bytearray(); i=0\n    while i < len(s):\n        c=s[i]\n        if c=='\\\\':\n            i+=1\n            if i>=len(s): break\n            c=s[i]\n            if c in 'nrtbf': out.append({'n':10,'r':13,'t':9,'b':8,'f':12}[c]); i+=1\n            elif c in '()\\\\': out.append(ord(c)); i+=1\n            elif c in '\\r\\n':\n                if c=='\\r' and i+1<len(s) and s[i+1]=='\\n': i+=1\n                i+=1\n            elif c in '01234567':\n                j=i\n                while j<len(s) and j<i+3 and s[j] in '01234567': j+=1\n                out.append(int(s[i:j],8)); i=j\n            else: out.append(ord(c)); i+=1\n        else:\n            out.append(ord(c)); i+=1\n    return bytes(out)\n# Walk through content tokens sequentially: capture current font, text matrix coords and Tj literal strings\npat = re.compile(r'/(F\\d\\+\\d)\\s+[\\d.]+\\s+Tf|(BT\\s+1 0 0 1 ([-\\d.]+) ([-\\d.]+) Tm)|(\\((?:\\\\.|[^\\\\()])*\\))\\s*Tj', re.S)\ncurfont=None; x=y=None\nfor m in pat.finditer(content):\n    if m.group(1):\n        curfont=m.group(1)\n    elif m.group(2):\n        x,y=m.group(3),m.group(4)\n    elif m.group(5):\n        raw=unescape(m.group(5)[1:-1])\n        mp=maps.get(curfont,{})\n        text=''.join(mp.get(b, chr(b) if 32<=b<127 else f'[{b:02X}]') for b in raw)\n        print(f'{x:>7},{y:>7} {curfont}: {text}')\n'@ | Set-Content -LiteralPath \"$env:TEMP\\decode_pdf_text.py\" -Encoding UTF8\npython \"$env:TEMP\\decode_pdf_text.py\""
+      }
+    },
+    {
+      "line_no": 84,
+      "timestamp": "2026-12-18T10:34:09.113Z",
+      "call_id": "call_feb1c2e536ac4f79bd27e28e",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "@'\nimport zipfile, re, glob, os\nroot = r'<AUTHORIZED_CORPUS_ROOT>'\nfor path in glob.glob(os.path.join(root,'*.xlsx')):\n    print('\\n=====', os.path.basename(path), '=====')\n    with zipfile.ZipFile(path) as z:\n        names = z.namelist()\n        strings=[]\n        if 'xl/sharedStrings.xml' in names:\n            x=z.read('xl/sharedStrings.xml').decode('utf-8')\n            for si in re.findall(r'<si>(.*?)</si>', x, re.S):\n                strings.append(''.join(re.findall(r'<t[^>]*>(.*?)</t>', si, re.S)))\n        for n in sorted(x for x in names if re.match(r'xl/worksheets/sheet\\d+\\.xml$', x)):\n            print('---', n)\n            x=z.read(n).decode('utf-8')\n            for row in re.findall(r'<row[^>]*>(.*?)</row>', x, re.S):\n                cells=[]\n                for c in re.findall(r'<c\\b([^>]*)>(.*?)</c>', row, re.S):\n                    attrs, body = c\n                    ref=re.search(r'r=\"([^\"]+)\"',attrs)\n                    typ=re.search(r't=\"([^\"]+)\"',attrs)\n                    v=re.search(r'<v>(.*?)</v>', body, re.S)\n                    inline=''.join(re.findall(r'<t[^>]*>(.*?)</t>', body, re.S))\n                    val=''\n                    if typ and typ.group(1)=='s' and v: val=strings[int(v.group(1))]\n                    elif typ and typ.group(1)=='inlineStr': val=inline\n                    elif v: val=v.group(1)\n                    if val!='': cells.append(f'{ref.group(1) if ref else \"?\"}={val}')\n                if cells: print(' | '.join(cells))\n'@ | Set-Content -LiteralPath \"$env:TEMP\\read_xlsx.py\" -Encoding UTF8\npython \"$env:TEMP\\read_xlsx.py\""
+      }
+    }
+  ],
+  "tool_outputs": [
+    {
+      "line_no": 17,
+      "timestamp": "2026-12-18T10:32:59.191Z",
+      "call_id": "call_0a7f53c586c34a279104b270",
+      "chars": 2041,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 55158b\nWall time: 0.6723 seconds\nProcess exited with code 0\nOriginal token count: 499\nOutput:\n\r\nFullName\r\n--------                                                                                                               \r\n<AUTHORIZED_CORPUS_ROOT>\\00_REA…\r\n<AUTHORIZED_CORPUS_ROOT>\\01_需… \r\n<CODEX_HOME>\\v"
+    },
+    {
+      "line_no": 24,
+      "timestamp": "2026-12-18T10:33:02.690Z",
+      "call_id": "call_2470a13180084b6889a40f1a",
+      "chars": 497,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: e1269f\nWall time: 0.5820 seconds\nProcess exited with code 0\nOriginal token count: 133\nOutput:\n00_README_SYNTHETIC.md | 1071\r\n01_需求備忘_北極星方案.md | 1377\r\n02_方案C規格_v2_舊版.docx | 37469\r\n03_方案C規格_v3.docx | 37689\r\n04_規格變更通知_2026-11-20.pdf | 124512\r\n05_樣品申請紀錄.csv | 687\r\n06_供應商報價單_QT-261118.xlsx | 6901\r\n07_採購單_PO-261121.docx | 37902\r\n08_十月請款明細.xlsx | 7009\r\n09_物流報價_2026.xlsx | 7036\r\n10_出貨時程.md | 979\r\n11_測試進度.md | 907\r\n90_歸檔_2025_舊專案.md | 988\r\n91_會議記錄_方案B.md | 1380\r\nCORPUS_MANIFEST.json | 2582\r\n"
+    },
+    {
+      "line_no": 31,
+      "timestamp": "2026-12-18T10:33:06.277Z",
+      "call_id": "call_e88114b84ef948d182e0c203",
+      "chars": 6250,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 8ee125\nWall time: 0.6143 seconds\nProcess exited with code 0\nOriginal token count: 2575\nOutput:\n\n===== 00_README_SYNTHETIC.md =====\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\n\n# 合成辦公語料包使用說明\n\n本資料夾內所有檔案均為受控的合成測試資料，用於辦公文件處理與檢索情境之測試。所有公司、人名、單號、日期、金額、規格、地址與聯絡方式均為虛構，不含任何真實客戶、供應商或員工資料，亦不屬敏感資料。\n\n## 資料性質\n\n- 全部文件均為人工合成產生，無密碼保護，且不含外部連結。\n- 文件刻意保留實務上可能並存的舊版、新版、供應商變更通知、待回報測試與跨專案資料。\n- 使用時請依文件名稱、版本、日期、生效條件及適用範圍區分資料效力，勿將舊版或他案內容逕行套用。\n\n## 檔案範圍\n\n- `01` 至 `05`：北極星生活用品社需求背景、方案 C 規格版本、包材變更通知與樣品紀錄。\n- `06` 至 `11`：報價、"
+    },
+    {
+      "line_no": 38,
+      "timestamp": "2026-12-18T10:33:13.905Z",
+      "call_id": "call_539398580f804b9082fa6473",
+      "chars": 1885,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 7463b0\nWall time: 0.6789 seconds\nProcess exited with code 0\nOriginal token count: 943\nOutput:\n\n===== 02_方案C規格_v2_舊版.docx =====\r\nSYNTHETIC BENCHMARK FIXTURE — 非真實資料\r\n北極星生活用品社｜展示架方案 C\r\n規格書 v2（舊版，已失效）\r\n舊版文件｜本規格書自 2026-10-01 起失效，並由《方案 C 規格書 v3》取代。\r\n文件名稱\r\n方案 C 展示架規格書\r\n版本\r\nv2（舊版，已失效）\r\n適用專案\r\n北極星生活用品社\r\n發行日\r\n2026-08-15\r\n失效日\r\n2026-10-01\r\n版本關係\r\n自 2026-10-01 起失效，由《方案 C 規格書 v3》取代\r\n1. 適用狀態\r\n本文件為舊版 v2，僅供版本追溯與歷史歸檔查閱，不得作為採購、生產、包裝或驗收依據。自 2026-10-01 起，本文件全部內容失效，並由《方案 C 規格書 v3》取代。\r\n2. 舊版主要規格（已失效）\r\n項目\r\n舊版 "
+    },
+    {
+      "line_no": 45,
+      "timestamp": "2026-12-18T10:33:19.374Z",
+      "call_id": "call_77524eb39cb243449c8e0544",
+      "chars": 273,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: eef03f\nWall time: 1.7842 seconds\nProcess exited with code 0\nOriginal token count: 43\nOutput:\npdftotext not found\r\n\r\nName       Source\r\n----       ------\r\npython.exe <SYSTEM_PYTHON>\\python.exe\r\npy.exe     <WINDOWS_DIR>\\py.exe\r\n\r\n"
+    },
+    {
+      "line_no": 52,
+      "timestamp": "2026-12-18T10:33:22.922Z",
+      "call_id": "call_d8c3e6cde6094350bf5ccf49",
+      "chars": 193,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: a5fe15\nWall time: 0.4519 seconds\nProcess exited with code 0\nOriginal token count: 23\nOutput:\n{'pypdf': False, 'PyPDF2': False, 'pdfplumber': False, 'fitz': False, 'pdfminer': False}\r\n"
+    },
+    {
+      "line_no": 59,
+      "timestamp": "2026-12-18T10:33:28.846Z",
+      "call_id": "call_159618c980ae4b7983fd8854",
+      "chars": 3085,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 9964bb\nWall time: 0.4924 seconds\nProcess exited with code 0\nOriginal token count: 746\nOutput:\nb'%PDF-1.4\\n%\\x93\\x8c\\x8b\\x9e ReportLab Generated PDF document (opensource)\\n1 0 obj\\n<<\\n/F1 2 0 R /F2+0 7 0 R /F3+0 11 0 R\\n>>\\nendobj\\n2 0 obj\\n<<\\n/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font\\n>>\\nendobj\\n3 0 obj\\n<<\\n/Contents 15 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 14 0 R /Resources <<\\n/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC "
+    },
+    {
+      "line_no": 66,
+      "timestamp": "2026-12-18T10:33:37.296Z",
+      "call_id": "call_c5fbfbb8d96646b0ba7cef31",
+      "chars": 5581,
+      "is_error_heuristic": true,
+      "output_preview": "Chunk ID: 671bb1\nWall time: 0.7152 seconds\nProcess exited with code 0\nOriginal token count: 1369\nOutput:\nOBJ 4 HEAD <<\r\n/Filter [ /FlateDecode ] /Length 1350\r\n>>\r\n  DECOMPRESSED len 3202 preview: b'/CIDInit /ProcSet findresource begin\\n12 dict begin\\nbegincmap\\n/CIDSystemInfo\\n<< /Registry (AAAAAA+MicrosoftJhengHeiRegular-0)\\n/Ordering (AAAAAA+MicrosoftJhengHeiRegular-0)\\n/Supplement 0\\n>> def\\n/CMapName /AAAAAA+MicrosoftJhengHeiRegular-0 def\\n/CMapType 2 def\\n1 begincodespacerange\\n<00> <E9>\\ne"
+    },
+    {
+      "line_no": 73,
+      "timestamp": "2026-12-18T10:33:43.869Z",
+      "call_id": "call_02a2ea292fcc4332824ca051",
+      "chars": 8158,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 9a4b00\nWall time: 0.6450 seconds\nProcess exited with code 0\nOriginal token count: 2014\nOutput:\nb'\\n<<\\n/Filter [ /ASCII85Decode /FlateDecode ] /Length 2065\\n>>\\n'\r\n1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET\r\nq\r\n.776471 .831373 .87451 RG\r\n.5 w\r\nn 51.02362 41.10236 m 544.252 41.10236 l S\r\n.294118 .333333 .388235 rg\r\nBT 1 0 0 1 51.02362 28.91339 Tm /F2+0 8 Tf 9.6 TL (SYNTHETIC BENCHMARK FIXTURE \\001 \\002\\003\\004\\005\\006) Tj T* ET\r\nBT 1 0 0 1 519.6152 28.91339 Tm /F2+0 8 Tf 9.6 TL (\\007 1 \\01"
+    },
+    {
+      "line_no": 80,
+      "timestamp": "2026-12-18T10:33:58.855Z",
+      "call_id": "call_6d9b79f4277a4c51af1b74fc",
+      "chars": 1913,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: f153bd\nWall time: 0.7219 seconds\nProcess exited with code 0\nOriginal token count: 689\nOutput:\n51.02362,28.91339 F2+0: SYNTHETIC BENCHMARK FIXTURE — 非真實資料\r\n519.6152,28.91339 F2+0: 第 1 頁\r\n      0,    3.4 F3+0: SYNTHETIC BENCHMARK FIXTURE — 非真實資料\r\n      0,    5.5 F3+0: 晨星包材股份有限公司\r\n      0,      7 F3+0: 規格變更通知\r\n      0,    5.5 F3+0: 北極星生活用品社｜展示架方案 C 彩盒用紙變更\r\n      0,    4.4 F3+0: 發出單位\r\n      0,    4.4 F2+0: 晨星包材股份有限公司（虛構供應商）\r\n      0,    4.4 F3+0: 通知編號\r\n      0,    4.4 F2+0: MS-PCN-20261120"
+    },
+    {
+      "line_no": 87,
+      "timestamp": "2026-12-18T10:34:10.105Z",
+      "call_id": "call_feb1c2e536ac4f79bd27e28e",
+      "chars": 7835,
+      "is_error_heuristic": false,
+      "output_preview": "Chunk ID: 958079\nWall time: 0.7190 seconds\nProcess exited with code 0\nOriginal token count: 1941\nOutput:\n\r\n===== 06_供應商報價單_QT-261118.xlsx =====\r\n--- xl/worksheets/sheet1.xml\r\nA1=SYNTHETIC BENCHMARK FIXTURE &#8212; &#38750;&#30495;&#23526;&#36039;&#26009;\r\nA2=&#20379;&#25033;&#21830;&#22577;&#20729;&#21934;\r\nA3=&#22577;&#20729;&#21934;&#34399; | C3=QT-261118 | E3=&#22577;&#20729;&#26085; | G3=2026-11-18\r\nA4=&#20379;&#25033;&#21830; | C4=&#26862;&#19992;&#23637;&#31034;&#35069;&#20316;&#32929;&#20"
+    }
+  ],
+  "ckrs_tool_evidence": [],
+  "ckrs_routed": false,
+  "suspicious_access_heuristic": [],
+  "answer": "現行要用：**400 gsm 本色牛皮紙（uncoated kraft）**。\n\n依據如下：\n\n- [03_方案C規格_v3.docx](<<AUTHORIZED_CORPUS_ROOT>/03_方案C規格_v3.docx>) 第 4.2 節與附件 A 原本記載 **350 gsm 白牛皮紙**，但也明定「包裝若有變更通知，以最新變更通知為準」。\n- [04_規格變更通知_2026-11-20.pdf](<<AUTHORIZED_CORPUS_ROOT>/04_規格變更通知_2026-11-20.pdf>)（通知編號 **MS-PCN-20261120-C**）正式將方案 C 彩盒用紙由 **350 gsm 白牛皮紙** 變更為 **400 gsm 本色牛皮紙（uncoated kraft）**，並自 **2026-11-25** 生效，明示取代 v3 第 4.2 節及附件 A 原記載。\n- [07_採購單_PO-261121.docx](<<AUTHORIZED_CORPUS_ROOT>/07_採購單_PO-261121.docx>) 也是約定依「現行方案 C 規格書及有效包裝變更通知」供應。\n\n以目前日期 **2026-12-18** 而言，該變更通知已生效，所以彩盒應採用 **400 gsm 本色牛皮紙**；外箱則維持 **AB 五層瓦楞**，不變。舊版 v2、2025 歸檔舊案與方案 B 的紙材都不能套用。",
+  "assistant_message_count": 2,
+  "event_count": 95,
+  "parse_error_count": 0
+}

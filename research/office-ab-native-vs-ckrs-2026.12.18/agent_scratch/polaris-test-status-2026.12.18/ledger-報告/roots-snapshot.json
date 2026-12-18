@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-18T10:14:48.138719+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "query": "報告",
+  "roots": [
+    {
+      "root_id": "polaris-folder",
+      "family": "knowledge",
+      "owner": "user-authorized-current-session",
+      "scope": "project",
+      "evidence_ref": "User request 2026-12-18: inspect polaris-office-docs-2026-12",
+      "kind": "project_files",
+      "enabled": true,
+      "authorized": true,
+      "query": "報告",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 4,
+      "locators": [
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 14,
+          "column": 45
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 16,
+          "column": 88
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 24,
+          "column": 58
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 26,
+          "column": 31
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ]
+}

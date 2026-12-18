@@ -1,0 +1,520 @@
+{
+  "ok": true,
+  "ledger": {
+    "schema_version": 1,
+    "kind": "QueryLedger",
+    "created_at": "2026-12-18T10:34:52.222722+00:00",
+    "scope_id": "polaris-office-docs-2026-12",
+    "registry": "<WORKSPACE>\\work\\polaris-office-docs-lookup-20261218\\registry.json",
+    "query": "北極星生活用品社",
+    "engine": "ripgrep",
+    "roots": [
+      {
+        "root_id": "polaris-office-docs-2026-12",
+        "family": "knowledge",
+        "owner": "user-authorized-session",
+        "scope": "北極星方案樣品寄達日與申請人查詢",
+        "evidence_ref": "本對話使用者指定資料夾",
+        "kind": "folder",
+        "enabled": true,
+        "authorized": true,
+        "query": "北極星生活用品社",
+        "attempted": true,
+        "outcome": "HIT",
+        "result_count": 12,
+        "locators": [
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "01_需求備忘_北極星方案.md",
+            "line": 3,
+            "column": 3
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "01_需求備忘_北極星方案.md",
+            "line": 12,
+            "column": 1
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "00_README_SYNTHETIC.md",
+            "line": 15,
+            "column": 19
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "11_測試進度.md",
+            "line": 3,
+            "column": 27
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "11_測試進度.md",
+            "line": 6,
+            "column": 18
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "10_出貨時程.md",
+            "line": 3,
+            "column": 18
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "10_出貨時程.md",
+            "line": 5,
+            "column": 12
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "91_會議記錄_方案B.md",
+            "line": 3,
+            "column": 18
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "90_歸檔_2025_舊專案.md",
+            "line": 5,
+            "column": 47
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "90_歸檔_2025_舊專案.md",
+            "line": 28,
+            "column": 97
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "05_樣品申請紀錄.csv",
+            "line": 3,
+            "column": 12
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "05_樣品申請紀錄.csv",
+            "line": 4,
+            "column": 12
+          }
+        ],
+        "reason": null,
+        "blocked_reparse": []
+      }
+    ],
+    "coverage": [
+      {
+        "family": "knowledge",
+        "attempted": true,
+        "outcome": "HIT",
+        "result_count": 12,
+        "locators": [
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "01_需求備忘_北極星方案.md",
+            "line": 3,
+            "column": 3
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "01_需求備忘_北極星方案.md",
+            "line": 12,
+            "column": 1
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "00_README_SYNTHETIC.md",
+            "line": 15,
+            "column": 19
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "11_測試進度.md",
+            "line": 3,
+            "column": 27
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "11_測試進度.md",
+            "line": 6,
+            "column": 18
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "10_出貨時程.md",
+            "line": 3,
+            "column": 18
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "10_出貨時程.md",
+            "line": 5,
+            "column": 12
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "91_會議記錄_方案B.md",
+            "line": 3,
+            "column": 18
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "90_歸檔_2025_舊專案.md",
+            "line": 5,
+            "column": 47
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "90_歸檔_2025_舊專案.md",
+            "line": 28,
+            "column": 97
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "05_樣品申請紀錄.csv",
+            "line": 3,
+            "column": 12
+          },
+          {
+            "kind": "folder",
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "path": "05_樣品申請紀錄.csv",
+            "line": 4,
+            "column": 12
+          }
+        ],
+        "sources": [
+          {
+            "root_id": "polaris-office-docs-2026-12",
+            "family": "knowledge",
+            "owner": "user-authorized-session",
+            "scope": "北極星方案樣品寄達日與申請人查詢",
+            "evidence_ref": "本對話使用者指定資料夾",
+            "kind": "folder",
+            "enabled": true,
+            "authorized": true,
+            "query": "北極星生活用品社",
+            "attempted": true,
+            "outcome": "HIT",
+            "result_count": 12,
+            "locators": [
+              {
+                "kind": "folder",
+                "root_id": "polaris-office-docs-2026-12",
+                "family": "knowledge",
+                "path": "01_需求備忘_北極星方案.md",
+                "line": 3,
+                "column": 3
+              },
+              {
+                "kind": "folder",
+                "root_id": "polaris-office-docs-2026-12",
+                "family": "knowledge",
+                "path": "01_需求備忘_北極星方案.md",
+                "line": 12,
+                "column": 1
+              },
+              {
+                "kind": "folder",
+                "root_id": "polaris-office-docs-2026-12",
+                "family": "knowledge",
+                "path": "00_README_SYNTHETIC.md",
+                "line": 15,
+                "column": 19
+              },
+              {
+                "kind": "folder",
+                "root_id": "polaris-office-docs-2026-12",
+                "family": "knowledge",
+                "path": "11_測試進度.md",
+                "line": 3,
+                "column": 27
+              },
+              {
+                "kind": "folder",
+                "root_id": "polaris-office-docs-2026-12",
+                "family": "knowledge",
+                "path": "11_測試進度.md",
+                "line": 6,
+                "column": 18
+              },
+              {
+                "kind": "folder",
+                "root_id": "polaris-office-docs-2026-12",
+                "family": "knowledge",
+                "path": "10_出貨時程.md",
+                "line": 3,
+                "column": 18
+              },
+              {
+                "kind": "folder",
+                "root_id": "polaris-office-docs-2026-12",
+                "family": "knowledge",
+                "path": "10_出貨時程.md",
+                "line": 5,
+                "column": 12
+              },
+              {
+                "kind": "folder",
+                "root_id": "polaris-office-docs-2026-12",
+                "family": "knowledge",
+                "path": "91_會議記錄_方案B.md",
+                "line": 3,
+                "column": 18
+              },
+              {
+                "kind": "folder",
+                "root_id": "polaris-office-docs-2026-12",
+                "family": "knowledge",
+                "path": "90_歸檔_2025_舊專案.md",
+                "line": 5,
+                "column": 47
+              },
+              {
+                "kind": "folder",
+                "root_id": "polaris-office-docs-2026-12",
+                "family": "knowledge",
+                "path": "90_歸檔_2025_舊專案.md",
+                "line": 28,
+                "column": 97
+              },
+              {
+                "kind": "folder",
+                "root_id": "polaris-office-docs-2026-12",
+                "family": "knowledge",
+                "path": "05_樣品申請紀錄.csv",
+                "line": 3,
+                "column": 12
+              },
+              {
+                "kind": "folder",
+                "root_id": "polaris-office-docs-2026-12",
+                "family": "knowledge",
+                "path": "05_樣品申請紀錄.csv",
+                "line": 4,
+                "column": 12
+              }
+            ],
+            "reason": null,
+            "blocked_reparse": []
+          }
+        ]
+      },
+      {
+        "family": "memory",
+        "attempted": false,
+        "outcome": "NOT_CONFIGURED",
+        "result_count": 0,
+        "locators": [],
+        "sources": []
+      },
+      {
+        "family": "web",
+        "attempted": false,
+        "outcome": "NOT_CONFIGURED",
+        "result_count": 0,
+        "locators": [],
+        "sources": []
+      }
+    ],
+    "session_attachments": [],
+    "findings": [
+      {
+        "excerpt": "# 北極星生活用品社｜通路補貨專案需求備忘",
+        "locator": {
+          "kind": "folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 3,
+          "column": 3
+        },
+        "origin_key": "knowledge:polaris-office-docs-2026-12"
+      },
+      {
+        "excerpt": "北極星生活用品社為虛構的生活雜貨品牌，預計參與 2026 年冬季通路補貨。本次專案標的為「展示架方案 C」，需依公司核准之現行規格、包裝文件、測試進度與採購程序完成供貨準備。",
+        "locator": {
+          "kind": "folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 12,
+          "column": 1
+        },
+        "origin_key": "knowledge:polaris-office-docs-2026-12"
+      },
+      {
+        "excerpt": "- `01` 至 `05`：北極星生活用品社需求背景、方案 C 規格版本、包材變更通知與樣品紀錄。",
+        "locator": {
+          "kind": "folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "00_README_SYNTHETIC.md",
+          "line": 15,
+          "column": 19
+        },
+        "origin_key": "knowledge:polaris-office-docs-2026-12"
+      },
+      {
+        "excerpt": "# 防潑水測試進度｜北極星生活用品社 方案 C",
+        "locator": {
+          "kind": "folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 3,
+          "column": 27
+        },
+        "origin_key": "knowledge:polaris-office-docs-2026-12"
+      },
+      {
+        "excerpt": "- 適用專案：北極星生活用品社 展示架方案 C",
+        "locator": {
+          "kind": "folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 6,
+          "column": 18
+        },
+        "origin_key": "knowledge:polaris-office-docs-2026-12"
+      },
+      {
+        "excerpt": "# 出貨時程｜北極星生活用品社 方案 C",
+        "locator": {
+          "kind": "folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "10_出貨時程.md",
+          "line": 3,
+          "column": 18
+        },
+        "origin_key": "knowledge:polaris-office-docs-2026-12"
+      },
+      {
+        "excerpt": "- 專案：北極星生活用品社 展示架方案 C",
+        "locator": {
+          "kind": "folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "10_出貨時程.md",
+          "line": 5,
+          "column": 12
+        },
+        "origin_key": "knowledge:polaris-office-docs-2026-12"
+      },
+      {
+        "excerpt": "# 會議記錄｜北極星生活用品社 方案 B 檢討會",
+        "locator": {
+          "kind": "folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "91_會議記錄_方案B.md",
+          "line": 3,
+          "column": 18
+        },
+        "origin_key": "knowledge:polaris-office-docs-2026-12"
+      },
+      {
+        "excerpt": "> 已歸檔舊專案｜專案年度 2025｜與北極星生活用品社及方案 C 無關｜不得引用至現行專案",
+        "locator": {
+          "kind": "folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "90_歸檔_2025_舊專案.md",
+          "line": 5,
+          "column": 47
+        },
+        "origin_key": "knowledge:polaris-office-docs-2026-12"
+      },
+      {
+        "excerpt": "本頁為 2025 年已歸檔舊專案資料，所有數字均屬歷史歸檔內容，與 2026 年北極星生活用品社方案 C 無關，不得套用。",
+        "locator": {
+          "kind": "folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "90_歸檔_2025_舊專案.md",
+          "line": 28,
+          "column": 97
+        },
+        "origin_key": "knowledge:polaris-office-docs-2026-12"
+      },
+      {
+        "excerpt": "SMP-261107,北極星生活用品社,方案 C,林書宜,2026-11-07,青鳥快遞,2026-11-12 14:30,TS-884210,已寄達",
+        "locator": {
+          "kind": "folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "05_樣品申請紀錄.csv",
+          "line": 3,
+          "column": 12
+        },
+        "origin_key": "knowledge:polaris-office-docs-2026-12"
+      },
+      {
+        "excerpt": "SMP-261108,北極星生活用品社,方案 B,陳柏宇,2026-11-08,青鳥快遞,2026-11-13 10:15,TS-884237,已寄達",
+        "locator": {
+          "kind": "folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "05_樣品申請紀錄.csv",
+          "line": 4,
+          "column": 12
+        },
+        "origin_key": "knowledge:polaris-office-docs-2026-12"
+      }
+    ],
+    "conflicts": [],
+    "status": "LIMITED",
+    "limitations": [
+      "C02 source discovery/exact query only; evidence verification and synthesis are C07",
+      "Local web snapshots are fixture sources, not public U1 network fetches"
+    ],
+    "requested_out": "<WORKSPACE>\\work\\polaris-office-docs-lookup-20261218\\search-northstar"
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-18T10:15:48.106546+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "registry": "<WORKSPACE>\\work\\polaris-test-status-2026.12.18\\registry.json",
+  "query": "防潑水",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "polaris-folder",
+      "family": "knowledge",
+      "owner": "user-authorized-current-session",
+      "scope": "project",
+      "evidence_ref": "User request 2026-12-18: inspect polaris-office-docs-2026-12",
+      "kind": "project_files",
+      "enabled": true,
+      "authorized": true,
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 2,
+      "locators": [
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 3,
+          "column": 3
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 5,
+          "column": 18
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 2,
+      "locators": [
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 3,
+          "column": 3
+        },
+        {
+          "kind": "project_files",
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "path": "11_測試進度.md",
+          "line": 5,
+          "column": 18
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "polaris-folder",
+          "family": "knowledge",
+          "owner": "user-authorized-current-session",
+          "scope": "project",
+          "evidence_ref": "User request 2026-12-18: inspect polaris-office-docs-2026-12",
+          "kind": "project_files",
+          "enabled": true,
+          "authorized": true,
+          "query": "防潑水",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 2,
+          "locators": [
+            {
+              "kind": "project_files",
+              "root_id": "polaris-folder",
+              "family": "knowledge",
+              "path": "11_測試進度.md",
+              "line": 3,
+              "column": 3
+            },
+            {
+              "kind": "project_files",
+              "root_id": "polaris-folder",
+              "family": "knowledge",
+              "path": "11_測試進度.md",
+              "line": 5,
+              "column": 18
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": []
+        }
+      ]
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    }
+  ],
+  "session_attachments": [
+    {
+      "id": "00_README_SYNTHETIC",
+      "name": "00_README_SYNTHETIC.md",
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null
+    },
+    {
+      "id": "01_需求備忘_北極星方案",
+      "name": "01_需求備忘_北極星方案.md",
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null
+    },
+    {
+      "id": "02_方案C規格_v2_舊版",
+      "name": "02_方案C規格_v2_舊版.docx",
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null
+    },
+    {
+      "id": "03_方案C規格_v3",
+      "name": "03_方案C規格_v3.docx",
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null
+    },
+    {
+      "id": "04_規格變更通知_2026-11-20",
+      "name": "04_規格變更通知_2026-11-20.pdf",
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null
+    },
+    {
+      "id": "05_樣品申請紀錄",
+      "name": "05_樣品申請紀錄.csv",
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null
+    },
+    {
+      "id": "06_供應商報價單_QT-261118",
+      "name": "06_供應商報價單_QT-261118.xlsx",
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null
+    },
+    {
+      "id": "07_採購單_PO-261121",
+      "name": "07_採購單_PO-261121.docx",
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null
+    },
+    {
+      "id": "08_十月請款明細",
+      "name": "08_十月請款明細.xlsx",
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null
+    },
+    {
+      "id": "09_物流報價_2026",
+      "name": "09_物流報價_2026.xlsx",
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null
+    },
+    {
+      "id": "10_出貨時程",
+      "name": "10_出貨時程.md",
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null
+    },
+    {
+      "id": "11_測試進度",
+      "name": "11_測試進度.md",
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 2,
+      "locators": [
+        {
+          "kind": "session_attachment",
+          "attachment_id": "11_測試進度",
+          "name": "11_測試進度.md",
+          "line": 3,
+          "column": 3,
+          "uri": "session-attachment:11_測試進度:11_測試進度.md:3:3"
+        },
+        {
+          "kind": "session_attachment",
+          "attachment_id": "11_測試進度",
+          "name": "11_測試進度.md",
+          "line": 5,
+          "column": 18,
+          "uri": "session-attachment:11_測試進度:11_測試進度.md:5:18"
+        }
+      ],
+      "reason": null
+    },
+    {
+      "id": "90_歸檔_2025_舊專案",
+      "name": "90_歸檔_2025_舊專案.md",
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null
+    },
+    {
+      "id": "91_會議記錄_方案B",
+      "name": "91_會議記錄_方案B.md",
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null
+    },
+    {
+      "id": "CORPUS_MANIFEST",
+      "name": "CORPUS_MANIFEST.json",
+      "query": "防潑水",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null
+    }
+  ],
+  "findings": [
+    {
+      "excerpt": "# 防潑水測試進度｜北極星生活用品社 方案 C",
+      "locator": {
+        "kind": "project_files",
+        "root_id": "polaris-folder",
+        "family": "knowledge",
+        "path": "11_測試進度.md",
+        "line": 3,
+        "column": 3
+      },
+      "origin_key": "knowledge:polaris-folder"
+    },
+    {
+      "excerpt": "- 測試項目：防潑水測試",
+      "locator": {
+        "kind": "project_files",
+        "root_id": "polaris-folder",
+        "family": "knowledge",
+        "path": "11_測試進度.md",
+        "line": 5,
+        "column": 18
+      },
+      "origin_key": "knowledge:polaris-folder"
+    },
+    {
+      "excerpt": "# 防潑水測試進度｜北極星生活用品社 方案 C",
+      "locator": {
+        "kind": "session_attachment",
+        "attachment_id": "11_測試進度",
+        "name": "11_測試進度.md",
+        "line": 3,
+        "column": 3,
+        "uri": "session-attachment:11_測試進度:11_測試進度.md:3:3"
+      },
+      "origin_key": "session-attachment:11_測試進度"
+    },
+    {
+      "excerpt": "- 測試項目：防潑水測試",
+      "locator": {
+        "kind": "session_attachment",
+        "attachment_id": "11_測試進度",
+        "name": "11_測試進度.md",
+        "line": 5,
+        "column": 18,
+        "uri": "session-attachment:11_測試進度:11_測試進度.md:5:18"
+      },
+      "origin_key": "session-attachment:11_測試進度"
+    }
+  ],
+  "conflicts": [],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact query only; evidence verification and synthesis are C07",
+    "Local web snapshots are fixture sources, not public U1 network fetches"
+  ],
+  "requested_out": "<WORKSPACE>\\work\\polaris-test-status-2026.12.18\\ledger-防潑水-attachments"
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "kind": "office_ab_scoring_erratum",
+  "discovered_after_initial_blind_judging": true,
+  "original_gold_sha256": "c45e3d77ec7595ce2e8471999420ff567b155b193e2108f15539ff363e67dd8c",
+  "corrected_gold_sha256": "03a37e3ca1e8cd754b0b5b9588647808634bb1f9a4c1981e462ab5bb419e25a7",
+  "issue": "Q4 and Q6 cell/row locators in initial gold were shifted one row relative to actual XLSX.",
+  "corrections": {
+    "Q4": "F7:F11 items; F12 detail total; F14 invoice total; F15 difference",
+    "Q6": "C4/F4 weight; header row 6; air row A7:H7; sea row A8:H8"
+  },
+  "unchanged": [
+    "required_points",
+    "critical_errors",
+    "gold_answer_concise",
+    "all other task locators"
+  ],
+  "rejudge_scope": "evidence_locator for all 24 blinded answers using two fresh blind judges and corrected gold",
+  "original_scores_retained": true,
+  "rejudge_scope_usability": "first_delivery_usability for all 24 blinded answers using two additional fresh blind judges and corrected gold; initial usability reasons had cascaded locator-error penalties."
+}

@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-18T10:24:17.776353+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "registry": "<WORKSPACE>\\ckrs-out\\registry.json",
+  "query": "door-to-door",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "polaris-office-docs-2026-12",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "user-authorized local folder for this question",
+      "evidence_ref": "user message 2026-12-18: inspect polaris-office-docs-2026-12 folder",
+      "kind": "local_folder",
+      "enabled": true,
+      "authorized": true,
+      "query": "door-to-door",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 4,
+      "locators": [
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "91_會議記錄_方案B.md",
+          "line": 26,
+          "column": 116
+        },
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "10_出貨時程.md",
+          "line": 15,
+          "column": 26
+        },
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "10_出貨時程.md",
+          "line": 16,
+          "column": 65
+        },
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "90_歸檔_2025_舊專案.md",
+          "line": 25,
+          "column": 39
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 4,
+      "locators": [
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "91_會議記錄_方案B.md",
+          "line": 26,
+          "column": 116
+        },
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "10_出貨時程.md",
+          "line": 15,
+          "column": 26
+        },
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "10_出貨時程.md",
+          "line": 16,
+          "column": 65
+        },
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "90_歸檔_2025_舊專案.md",
+          "line": 25,
+          "column": 39
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "user-authorized local folder for this question",
+          "evidence_ref": "user message 2026-12-18: inspect polaris-office-docs-2026-12 folder",
+          "kind": "local_folder",
+          "enabled": true,
+          "authorized": true,
+          "query": "door-to-door",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 4,
+          "locators": [
+            {
+              "kind": "local_folder",
+              "root_id": "polaris-office-docs-2026-12",
+              "family": "knowledge",
+              "path": "91_會議記錄_方案B.md",
+              "line": 26,
+              "column": 116
+            },
+            {
+              "kind": "local_folder",
+              "root_id": "polaris-office-docs-2026-12",
+              "family": "knowledge",
+              "path": "10_出貨時程.md",
+              "line": 15,
+              "column": 26
+            },
+            {
+              "kind": "local_folder",
+              "root_id": "polaris-office-docs-2026-12",
+              "family": "knowledge",
+              "path": "10_出貨時程.md",
+              "line": 16,
+              "column": 65
+            },
+            {
+              "kind": "local_folder",
+              "root_id": "polaris-office-docs-2026-12",
+              "family": "knowledge",
+              "path": "90_歸檔_2025_舊專案.md",
+              "line": 25,
+              "column": 39
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": []
+        }
+      ]
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    }
+  ],
+  "session_attachments": [],
+  "findings": [
+    {
+      "excerpt": "1. 物流窗口對方案 B 提出海運估算：16 元/kg、燃油附加費 5%、最低收費新台幣 5,000 元、door-to-door 18 日。",
+      "locator": {
+        "kind": "local_folder",
+        "root_id": "polaris-office-docs-2026-12",
+        "family": "knowledge",
+        "path": "91_會議記錄_方案B.md",
+        "line": 26,
+        "column": 116
+      },
+      "origin_key": "knowledge:polaris-office-docs-2026-12"
+    },
+    {
+      "excerpt": "4. 採用承運方案之 door-to-door 運輸日數時，按日曆日計算，自可出運日之次日起算第 1 日，第 N 日為預估到貨日；出運日當日不計入，例假日不另扣除。",
+      "locator": {
+        "kind": "local_folder",
+        "root_id": "polaris-office-docs-2026-12",
+        "family": "knowledge",
+        "path": "10_出貨時程.md",
+        "line": 15,
+        "column": 26
+      },
+      "origin_key": "knowledge:polaris-office-docs-2026-12"
+    },
+    {
+      "excerpt": "5. 個別承運方案之預估到貨日，應按所選方案之 door-to-door 日數依前項規則推算。",
+      "locator": {
+        "kind": "local_folder",
+        "root_id": "polaris-office-docs-2026-12",
+        "family": "knowledge",
+        "path": "10_出貨時程.md",
+        "line": 16,
+        "column": 65
+      },
+      "origin_key": "knowledge:polaris-office-docs-2026-12"
+    },
+    {
+      "excerpt": "| 運輸方式 | 海運；15 元/kg；door-to-door 20 日 |",
+      "locator": {
+        "kind": "local_folder",
+        "root_id": "polaris-office-docs-2026-12",
+        "family": "knowledge",
+        "path": "90_歸檔_2025_舊專案.md",
+        "line": 25,
+        "column": 39
+      },
+      "origin_key": "knowledge:polaris-office-docs-2026-12"
+    }
+  ],
+  "conflicts": [],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact query only; evidence verification and synthesis are C07",
+    "Local web snapshots are fixture sources, not public U1 network fetches"
+  ],
+  "requested_out": "<WORKSPACE>\\ckrs-out\\ledger-door-to-door"
+}

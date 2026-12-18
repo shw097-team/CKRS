@@ -1,0 +1,474 @@
+{
+  "run_id": "R04",
+  "agent_id": "01a28895-c70d-79f1-8c6c-a352910a37bf",
+  "rollout_source": "<CODEX_HOME>\\sessions\\2026\\12\\18\\rollout-2026-12-18T17-57-26-01a28895-c70d-79f1-8c6c-a352910a37bf.jsonl",
+  "rollout_sha256": "0c065a60babebb8184b50243c27070718313475820124fbd1a6bd40494fdb9c2",
+  "tool_calls": [
+    {
+      "line_no": 12,
+      "timestamp": "2026-12-18T09:57:32.516Z",
+      "call_id": "call_ced077c80fe94829ab66017b",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -Raw '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/knowledge-search/SKILL.md'"
+      }
+    },
+    {
+      "line_no": 13,
+      "timestamp": "2026-12-18T09:57:32.532Z",
+      "call_id": "call_fc5f431c9762482693689a44",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -Force '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0' | Select-Object Name,Mode; Get-ChildItem -Force '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills' | Select-Object Name"
+      }
+    },
+    {
+      "line_no": 14,
+      "timestamp": "2026-12-18T09:57:32.567Z",
+      "call_id": "call_676bb7d56f6c4dd8970f2a41",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -Force -Recurse '<AUTHORIZED_CORPUS_ROOT>' | Select-Object FullName,Length,LastWriteTime"
+      }
+    },
+    {
+      "line_no": 25,
+      "timestamp": "2026-12-18T09:57:39.241Z",
+      "call_id": "call_369f1e82e4324dd1b9090715",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$base='<AUTHORIZED_CORPUS_ROOT>'; Get-ChildItem -Force -Recurse -File -LiteralPath $base | ForEach-Object { '{0,10}  {1}' -f $_.Length, $_.FullName.Substring($base.Length+1) }"
+      }
+    },
+    {
+      "line_no": 26,
+      "timestamp": "2026-12-18T09:57:39.272Z",
+      "call_id": "call_e2dc31fe559a433fbaeaafcb",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -Raw '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/research/SKILL.md'; '=========='; Get-Content -Raw '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/technical-investigation/SKILL.md'"
+      }
+    },
+    {
+      "line_no": 27,
+      "timestamp": "2026-12-18T09:57:39.301Z",
+      "call_id": "call_0694d701a66141aeb7398608",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -Raw '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/README.md'; '======'; Get-Content -Raw '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/plugin.json'"
+      }
+    },
+    {
+      "line_no": 38,
+      "timestamp": "2026-12-18T09:57:48.610Z",
+      "call_id": "call_09f12830259b467a8b38668c",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "python '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py' version; python '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py' plugins"
+      }
+    },
+    {
+      "line_no": 39,
+      "timestamp": "2026-12-18T09:57:48.650Z",
+      "call_id": "call_710306eded8749019db1ccf3",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$base='<AUTHORIZED_CORPUS_ROOT>'; Get-Content -Raw -Encoding UTF8 -LiteralPath \"$base/00_README_SYNTHETIC.md\"; '---MANIFEST---'; Get-Content -Raw -Encoding UTF8 -LiteralPath \"$base/CORPUS_MANIFEST.json\"; '---需求備忘---'; Get-Content -Raw -Encoding UTF8 -LiteralPath \"$base/01_需求備忘_北極星方案.md\""
+      }
+    },
+    {
+      "line_no": 40,
+      "timestamp": "2026-12-18T09:57:48.697Z",
+      "call_id": "call_8c9e396b3278432f930d3616",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -Force '<WORKSPACE>' | Select-Object Name,Mode,Length; Get-ChildItem -Force '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/config' -Recurse | Select-Object FullName"
+      }
+    },
+    {
+      "line_no": 51,
+      "timestamp": "2026-12-18T09:57:55.714Z",
+      "call_id": "call_fed964f1f34c4a04b8423f2b",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "python '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py' search --help; '---'; python '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py' parse-mature --help; '---'; python '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py' brief --help"
+      }
+    },
+    {
+      "line_no": 52,
+      "timestamp": "2026-12-18T09:57:55.750Z",
+      "call_id": "call_4279238e825845a9bc9df0ee",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "Get-ChildItem -Force '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/config' -Recurse -File | ForEach-Object { $_.FullName }"
+      }
+    },
+    {
+      "line_no": 61,
+      "timestamp": "2026-12-18T09:58:02.571Z",
+      "call_id": "call_9a5fd5c4228d4603bc7942eb",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$s='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py'; Select-String -Path $s -Pattern 'add_argument' | Select-Object -First 80 | ForEach-Object { $_.Line.Trim() }; '---files---'; Get-ChildItem -Recurse '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills' -File | ForEach-Object { '{0}  {1}' -f $_.Length, $_.FullName.Substring('<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/'.Length) }"
+      }
+    },
+    {
+      "line_no": 62,
+      "timestamp": "2026-12-18T09:58:02.610Z",
+      "call_id": "call_38b3f03e08a7465a95d3e437",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$s='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0'; Select-String -Path \"$s/scripts/ckrs.py\",\"$s/skills/knowledge-search/ckrs_module.py\" -Pattern 'def cmd_search|def search|registry|parse-mature|parse_mature' | Select-Object -First 60 | ForEach-Object { \"$($_.Path.Substring($s.Length)):$($_.LineNumber): $($_.Line.Trim())\" }"
+      }
+    },
+    {
+      "line_no": 71,
+      "timestamp": "2026-12-18T09:58:08.065Z",
+      "call_id": "call_ceaf0c3bb98d404fb02fb574",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$f='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/knowledge-search/ckrs_module.py'; Get-Content -Encoding UTF8 $f | Select-Object -Skip 35 -First 70; '====='; Get-Content -Encoding UTF8 $f | Select-Object -Skip 475 -First 105"
+      }
+    },
+    {
+      "line_no": 72,
+      "timestamp": "2026-12-18T09:58:08.107Z",
+      "call_id": "call_8c534f63347d443dacc48b5b",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$f='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/knowledge-search/references/parsing/ckrs_module.py'; Select-String -Path $f -Pattern 'def cmd_parse|parse.add_argument|ArgumentParser|\"parse-mature\"|\"parse\"' | ForEach-Object { \"$($_.LineNumber): $($_.Line.Trim())\" }"
+      }
+    },
+    {
+      "line_no": 81,
+      "timestamp": "2026-12-18T09:58:13.128Z",
+      "call_id": "call_d9de3a5d31b344929a36fa0b",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$f='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/knowledge-search/references/parsing/ckrs_module.py'; Get-Content -Encoding UTF8 $f | Select-Object -Skip 620 -First 210"
+      }
+    },
+    {
+      "line_no": 82,
+      "timestamp": "2026-12-18T09:58:13.166Z",
+      "call_id": "call_889c1640bab444658d56fe1b",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$f='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/knowledge-search/ckrs_module.py'; Get-Content -Encoding UTF8 $f | Select-Object -First 42; '====='; Get-Content -Encoding UTF8 $f | Select-Object -Skip 190 -First 190"
+      }
+    },
+    {
+      "line_no": 91,
+      "timestamp": "2026-12-18T09:58:21.024Z",
+      "call_id": "call_18778562ed104f309feeffdd",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$s='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0'; Select-String -Path \"$s/scripts/ckrs.py\",\"$s/skills/research/references/evidence/ckrs_module.py\" -Pattern 'def cmd_brief|api.command\\(\"brief\"' -Context 0,60 | Select-Object -First 1 | ForEach-Object { $_.Context.PostContext }"
+      }
+    },
+    {
+      "line_no": 96,
+      "timestamp": "2026-12-18T09:58:24.461Z",
+      "call_id": "call_972a87c5210f4e13bde18a70",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$s='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0'; Get-ChildItem -Recurse -File $s -Include *.py | Select-String -Pattern 'def .*brief|\"brief\"' | ForEach-Object { \"$($_.Path.Substring($s.Length)):$($_.LineNumber): $($_.Line.Trim())\" }"
+      }
+    },
+    {
+      "line_no": 103,
+      "timestamp": "2026-12-18T09:58:29.362Z",
+      "call_id": "call_b8a2ae8dc2f848bd9056a227",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$f='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/knowledge-search/ckrs_module.py'; Get-Content -Encoding UTF8 $f | Select-Object -Skip 98 -First 50"
+      }
+    },
+    {
+      "line_no": 110,
+      "timestamp": "2026-12-18T09:58:40.392Z",
+      "call_id": "call_2d7970513cc448d292b7a4bd",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$wd='<WORKSPACE>/work/polaris_terms_20261218'; New-Item -ItemType Directory -Force -Path $wd | Out-Null; $reg = @'\n{\n  \"schema_version\": 1,\n  \"scope_id\": \"polaris-docs-2026-12\",\n  \"allowed_base\": \"<VISUALIZATION_ROOT>\",\n  \"roots\": [\n    {\n      \"root_id\": \"polaris-office-docs\",\n      \"family\": \"knowledge\",\n      \"owner\": \"user\",\n      \"scope\": \"authorized session folder polaris-office-docs-2026-12 for payment-term comparison\",\n      \"enabled\": true,\n      \"authorized\": true,\n      \"evidence_ref\": \"user request 2026-12-18 to inspect quote and purchase order payment terms\",\n      \"path\": \"polaris-office-docs-2026-12\",\n      \"kind\": \"folder\"\n    }\n  ]\n}\n'@; Set-Content -LiteralPath \"$wd/registry.json\" -Value $reg -Encoding UTF8; python '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py' brief --question \"北極星報價單和採購單的付款條件差在哪？請依授權資料夾 polaris-office-docs-2026-12 的現行文件比對，保留原文件儲存格與段落定位。\" --scope-json '{\"scope_id\":\"polaris-docs-2026-12\",\"allowed_sources\":[{\"family\":\"knowledge\",\"root_id\":\"polaris-office-docs\"}]}' --out \"$wd/brief\""
+      }
+    },
+    {
+      "line_no": 111,
+      "timestamp": "2026-12-18T09:58:40.431Z",
+      "call_id": "call_55eea68e25b241d8bf12eb15",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$base='<AUTHORIZED_CORPUS_ROOT>'; Get-Item -LiteralPath $base | Select-Object FullName,Attributes,LinkType,Target; Get-Item -LiteralPath '<VISUALIZATION_ROOT>' | Select-Object FullName,Attributes,LinkType,Target; Test-Path '<USER_HOME>/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe'"
+      }
+    },
+    {
+      "line_no": 120,
+      "timestamp": "2026-12-18T09:58:48.769Z",
+      "call_id": "call_71e19ff655294e61bcb6ee16",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$ck='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py'; $base='<AUTHORIZED_CORPUS_ROOT>'; $wd='<WORKSPACE>/work/polaris_terms_20261218'; python $ck parse-mature --path \"$base/06_供應商報價單_QT-261118.xlsx\" --out \"$wd/parsed/06\" | Out-File -Encoding utf8 \"$wd/parsed06.stdout.json\"; python $ck parse-mature --path \"$base/07_採購單_PO-261121.docx\" --out \"$wd/parsed/07\" | Out-File -Encoding utf8 \"$wd/parsed07.stdout.json\"; Get-ChildItem -Recurse \"$wd/parsed\" | Select-Object FullName,Length",
+        "yield_time_ms": 30000
+      }
+    },
+    {
+      "line_no": 121,
+      "timestamp": "2026-12-18T09:58:48.811Z",
+      "call_id": "call_0df102d8be4c4619a2e268ff",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$ck='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py'; $wd='<WORKSPACE>/work/polaris_terms_20261218'; python $ck search --registry \"$wd/registry.json\" --query \"付款\" --scope-id \"polaris-docs-2026-12\" --out \"$wd/search/payment\"; python $ck search --registry \"$wd/registry.json\" --query \"付款條件\" --scope-id \"polaris-docs-2026-12\" --out \"$wd/search/payment-terms\" | Out-Null; python $ck search --registry \"$wd/registry.json\" --query \"月結\" --scope-id \"polaris-docs-2026-12\" --out \"$wd/search/monthly\" | Out-Null; Write-Output 'search runs complete'"
+      }
+    },
+    {
+      "line_no": 130,
+      "timestamp": "2026-12-18T09:58:57.477Z",
+      "call_id": "call_aafe1ed6aa8e4655a72e7ab0",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$wd='<WORKSPACE>/work/polaris_terms_20261218'; $d = Get-Content -Raw -Encoding UTF8 -LiteralPath \"$wd/parsed/06/document.json\" | ConvertFrom-Json; $d.PSObject.Properties.Name; 'parse_status=' + $d.parse_status; 'parser=' + ($d.parser | ConvertTo-Json -Compress); 'warnings=' + ($d.warnings -join '; '); 'pages=' + $d.pages.Count; 'tables=' + $d.tables.Count; 'blocks=' + $d.blocks.Count"
+      }
+    },
+    {
+      "line_no": 131,
+      "timestamp": "2026-12-18T09:58:57.518Z",
+      "call_id": "call_299bbc759ab1459694ce9dce",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$wd='<WORKSPACE>/work/polaris_terms_20261218'; $d = Get-Content -Raw -Encoding UTF8 -LiteralPath \"$wd/parsed/07/document.json\" | ConvertFrom-Json; $d.PSObject.Properties.Name; 'parse_status=' + $d.parse_status; 'parser=' + ($d.parser | ConvertTo-Json -Compress); 'warnings=' + ($d.warnings -join '; '); 'pages=' + $d.pages.Count; 'tables=' + $d.tables.Count; 'blocks=' + $d.blocks.Count"
+      }
+    },
+    {
+      "line_no": 140,
+      "timestamp": "2026-12-18T09:59:04.598Z",
+      "call_id": "call_bf50bb13b40a4bd1b27905cc",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$wd='<WORKSPACE>/work/polaris_terms_20261218'; @'\nimport json, sys\np = sys.argv[1]\nd = json.load(open(p, encoding='utf-8'))\nprint('###', d['path'], '| status:', d['parse_status'], '| sha:', d['source_sha256'])\nprint('mature_features:', json.dumps(d.get('mature_features'), ensure_ascii=False))\nprint('\\n== BLOCKS ==')\nfor i,b in enumerate(d.get('blocks', [])):\n    print(f\"[{i}] keys={list(b.keys())} locator={b.get('locator')} -> {b.get('text','')}\")\nprint('\\n== TABLES ==')\nfor i,t in enumerate(d.get('tables', [])):\n    print(f\"TABLE {i} keys={list(t.keys())} meta={ {k:v for k,v in t.items() if k not in ('rows','cells')} }\")\n    rows = t.get('rows')\n    if rows is not None:\n        for j,r in enumerate(rows):\n            print(f\"  row[{j}]: {r}\")\n'@ | Set-Content -Encoding UTF8 \"$wd/dump.py\"; python \"$wd/dump.py\" \"$wd/parsed/06/document.json\""
+      }
+    },
+    {
+      "line_no": 141,
+      "timestamp": "2026-12-18T09:59:04.639Z",
+      "call_id": "call_e1ea4886d0a547758b1bd808",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$wd='<WORKSPACE>/work/polaris_terms_20261218'; Start-Sleep -Milliseconds 400; python \"$wd/dump.py\" \"$wd/parsed/07/document.json\""
+      }
+    },
+    {
+      "line_no": 150,
+      "timestamp": "2026-12-18T09:59:22.563Z",
+      "call_id": "call_1d49e98fc50e451db8726620",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$ck='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py'; $base='<AUTHORIZED_CORPUS_ROOT>'; $wd='<WORKSPACE>/work/polaris_terms_20261218'; $docs=@(@('02','02_方案C規格_v2_舊版.docx'),@('03','03_方案C規格_v3.docx'),@('04','04_規格變更通知_2026-11-20.pdf'),@('08','08_十月請款明細.xlsx'),@('09','09_物流報價_2026.xlsx')); foreach($d in $docs){ python $ck parse-mature --path \"$base/$($d[1])\" --out \"$wd/parsed/$($d[0])\" | Out-File -Encoding utf8 \"$wd/parsed$($d[0]).stdout.json\"; Write-Output \"$($d[0]) exit=$LASTEXITCODE\" }; Get-ChildItem -Recurse \"$wd/parsed\" -Filter document.json | ForEach-Object { '{0,8} {1}' -f $_.Length, $_.FullName }",
+        "yield_time_ms": 30000
+      }
+    },
+    {
+      "line_no": 151,
+      "timestamp": "2026-12-18T09:59:22.605Z",
+      "call_id": "call_3aaff574d123433cb5b2492e",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$base='<AUTHORIZED_CORPUS_ROOT>'; foreach($f in @('05_樣品申請紀錄.csv','10_出貨時程.md','11_測試進度.md','90_歸檔_2025_舊專案.md','91_會議記錄_方案B.md')){ \"===== $f =====\"; Get-Content -Raw -Encoding UTF8 -LiteralPath \"$base/$f\" }"
+      }
+    },
+    {
+      "line_no": 152,
+      "timestamp": "2026-12-18T09:59:22.648Z",
+      "call_id": "call_7017f1a9d5bd439985b706b1",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$base='<AUTHORIZED_CORPUS_ROOT>'; $m=Get-Content -Raw -Encoding UTF8 -LiteralPath \"$base/CORPUS_MANIFEST.json\" | ConvertFrom-Json; $rows=@(); foreach($f in $m.files){ $p=Join-Path $base $f.relative_path; $h=(Get-FileHash -Algorithm SHA256 -LiteralPath $p).Hash.ToLower(); $len=(Get-Item -LiteralPath $p).Length; $rows += [pscustomobject]@{file=$f.relative_path; bytes_ok=($len -eq $f.bytes); sha_ok=($h -eq $f.sha256); sha256=$h} }; $rows | Format-Table -AutoSize"
+      }
+    },
+    {
+      "line_no": 163,
+      "timestamp": "2026-12-18T09:59:35.959Z",
+      "call_id": "call_b1ee5695c08c404ab34aacf2",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$wd='<WORKSPACE>/work/polaris_terms_20261218'; @'\nimport json, sys, re\nd = json.load(open(sys.argv[1], encoding='utf-8'))\nprint('###', d['path'], d['parse_status'])\nfor b in d.get('blocks', []):\n    if b.get('text','').strip():\n        print(b.get('locator'), '|', b.get('text'))\nfor t in d.get('tables', []):\n    print('== TABLE', t.get('locator'), 'rows=', t.get('rows'), 'cols=', t.get('cols'))\n    for c in t.get('cells', []):\n        if isinstance(c, dict):\n            txt = c.get('text', c.get('value', ''))\n            if str(txt).strip(): print('  ', c.get('ref', c.get('locator', '')), '|', txt)\n        else:\n            print('  ', c)\n'@ | Set-Content -Encoding UTF8 \"$wd/dump2.py\"; foreach($n in @('04','08','09')){ \"================ $n ================\"; python \"$wd/dump2.py\" \"$wd/parsed/$n/document.json\" }"
+      }
+    },
+    {
+      "line_no": 170,
+      "timestamp": "2026-12-18T09:59:50.567Z",
+      "call_id": "call_b7bc4dc6f82845d6b8f5a845",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$wd='<WORKSPACE>/work/polaris_terms_20261218'; @'\nimport json, sys, re, glob, os\nkw = re.compile(r'付款|月結|訂金|尾款|驗收|簽約|請款|帳期|票期|匯款|電匯|訂購|付款條件|payment', re.I)\nfor p in sorted(glob.glob(os.path.join(os.path.dirname(__file__), 'parsed', '*', 'document.json'))):\n    d = json.load(open(p, encoding='utf-8'))\n    hits = []\n    for b in d.get('blocks', []):\n        t = str(b.get('text',''))\n        if kw.search(t): hits.append((b.get('locator'), t))\n    for t in d.get('tables', []):\n        for c in t.get('cells', []):\n            if isinstance(c, dict):\n                txt = str(c.get('text', c.get('value','')))\n                if kw.search(txt): hits.append((c.get('ref', c.get('locator','')), txt))\n    print('###', d['path'], 'hits=', len(hits))\n    for loc, txt in hits: print('   ', loc, '|', txt[:200])\n'@ | Set-Content -Encoding UTF8 \"$wd/grep_parsed.py\"; python \"$wd/grep_parsed.py\""
+      }
+    },
+    {
+      "line_no": 171,
+      "timestamp": "2026-12-18T09:59:50.613Z",
+      "call_id": "call_59dac6414bb941cea247a704",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$wd='<WORKSPACE>/work/polaris_terms_20261218'; @'\nimport zipfile, re, sys, os\nfor path in sys.argv[1:]:\n    print('=====', os.path.basename(path), '=====')\n    with zipfile.ZipFile(path) as z:\n        names = z.namelist()\n        print('entries:', len(names))\n        for n in names:\n            low = n.lower()\n            if any(k in low for k in ('sheet', 'comment', 'header', 'footer', 'footnote', 'endnote', 'document.xml', 'workbook.xml', 'sharedstrings', 'custom', 'note', 'core.xml', 'app.xml')):\n                print('  ', n, z.getinfo(n).file_size)\n        if path.lower().endswith('.xlsx'):\n            wb = z.read('xl/workbook.xml').decode('utf-8', 'replace')\n            print('workbook sheets:', re.findall(r'<sheet[^>]*>', wb))\n            for n in names:\n                if n.startswith('xl/worksheets/') and n.endswith('.xml'):\n                    xml = z.read(n).decode('utf-8', 'replace')\n                    print(n, 'text matches payment-ish:', [m for m in re.findall(r'<t[^>]*>([^<]*)</t>', xml) if re.search(r'付款|月結|訂金|尾款|驗收|簽約|請款', m)])\n                    print(n, 'hidden?', re.findall(r'<sheetView[^>]*>', xml)[:2], 'merged:', re.findall(r'<mergeCell[^>]*>', xml)[:20])\n                    print(n, 'comments refs:', re.findall(r'<c [^>]*r=\"([^\"]+)\"[^>]*>(?:(?!</c>).)*?<comment', xml)[:5])\n        if path.lower().endswith('.docx'):\n            doc = z.read('word/document.xml').decode('utf-8', 'replace')\n            txt = ''.join(re.findall(r'<w:t[^>]*>([^<]*)</w:t>', doc))\n            print('document text length', len(txt))\n            for kw in ('付款', '月結', '訂金', '尾款', '驗收', '簽約', '請款'):\n                for m in re.finditer(kw, txt):\n                    s = max(0, m.start()-50); e = min(len(txt), m.end()+80)\n                    print('  ', kw, '::', txt[s:e])\n            print('comments parts:', [n for n in names if 'comment' in n.lower()])\n            print('ins/del:', len(re.findall(r'<w:(ins|del)\\b', doc)), 'vanish:', len(re.findall(r'<w:vanish', doc)), 'txbx:', len(re.findall(r'txbxContent', doc)), 'sdt:', len(re.findall(r'<w:sdt>', doc)))\n        if path.lower().endswith('.docx') or path.lower().endswith('.xlsx'):\n            for n in names:\n                if any(k in n.lower() for k in ('core.xml','app.xml')):\n                    print('  ', n, '::', z.read(n).decode('utf-8', 'replace')[:600].replace('\\n',' '))\n'@ | Set-Content -Encoding UTF8 \"$wd/inspect_ooxml.py\"; $base='<AUTHORIZED_CORPUS_ROOT>'; python \"$wd/inspect_ooxml.py\" \"$base/06_供應商報價單_QT-261118.xlsx\" \"$base/07_採購單_PO-261121.docx\""
+      }
+    },
+    {
+      "line_no": 180,
+      "timestamp": "2026-12-18T10:00:01.243Z",
+      "call_id": "call_2ce8e1e6839e4e63aed161a2",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$base='<AUTHORIZED_CORPUS_ROOT>'; @'\nimport zipfile, re, sys\np = sys.argv[1]\nwith zipfile.ZipFile(p) as z:\n    for n in ('word/header1.xml','word/footer1.xml','customXml/item1.xml'):\n        print('==', n, '==')\n        xml = z.read(n).decode('utf-8', 'replace')\n        print(' | '.join(re.findall(r'<w:t[^>]*>([^<]*)</w:t>', xml)) or xml[:500])\n'@ | Set-Content -Encoding UTF8 '<WORKSPACE>/work/polaris_terms_20261218/docx_hf.py'; python '<WORKSPACE>/work/polaris_terms_20261218/docx_hf.py' \"$base/07_採購單_PO-261121.docx\""
+      }
+    },
+    {
+      "line_no": 181,
+      "timestamp": "2026-12-18T10:00:01.284Z",
+      "call_id": "call_7c69ae3ba11c4421af5873ce",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$base='<AUTHORIZED_CORPUS_ROOT>'; python -c \"import zipfile,re,sys; z=zipfile.ZipFile(sys.argv[1]); x=z.read('xl/worksheets/sheet1.xml').decode('utf-8'); m=re.search(r'<c [^>]*r=\\\"C6\\\".*?</c>', x); print(m.group(0) if m else 'none'); m=re.search(r'<c [^>]*r=\\\"A11\\\".*?</c>', x); print(m.group(0) if m else 'none'); print('hidden:', re.findall(r'<row[^>]*hidden[^>]*>', x))\" \"$base/06_供應商報價單_QT-261118.xlsx\""
+      }
+    },
+    {
+      "line_no": 190,
+      "timestamp": "2026-12-18T10:00:07.607Z",
+      "call_id": "call_cd9175c9caa6401a8822a201",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$wd='<WORKSPACE>/work/polaris_terms_20261218'; @'\nimport zipfile, re, sys\nz = zipfile.ZipFile(sys.argv[1])\nx = z.read('xl/worksheets/sheet1.xml').decode('utf-8')\nfor ref in ('A6','B6','C6','D6','A11','A12'):\n    m = re.search(r'<c [^>]*r=\"' + ref + r'\".*?</c>', x)\n    print(ref, '::', m.group(0) if m else 'none')\nprint('hidden rows/cols:', re.findall(r'<row[^>]*hidden[^>]*>', x), re.findall(r'<col[^>]*hidden[^>]*>', x))\n'@ | Set-Content -Encoding UTF8 \"$wd/xlsx_cells.py\"; $base='<AUTHORIZED_CORPUS_ROOT>'; python \"$wd/xlsx_cells.py\" \"$base/06_供應商報價單_QT-261118.xlsx\""
+      }
+    },
+    {
+      "line_no": 197,
+      "timestamp": "2026-12-18T10:00:47.776Z",
+      "call_id": "call_84f74390a0524f389f81f976",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$wd='<WORKSPACE>/work/polaris_terms_20261218'; @'\nimport json\nd=json.load(open(r'<WORKSPACE>/work/polaris_terms_20261218/parsed/07/document.json',encoding='utf-8'))\nfor t in d['tables']:\n    print('TABLE', t['locator'])\n    for c in t['cells']:\n        print('  ', {k:c.get(k) for k in ('row','col','ref','locator','text') if k in c})\n'@ | Set-Content -Encoding UTF8 \"$wd/po_cells.py\"; python \"$wd/po_cells.py\""
+      }
+    },
+    {
+      "line_no": 204,
+      "timestamp": "2026-12-18T10:01:04.254Z",
+      "call_id": "call_11c4449e45674a4486f69498",
+      "name": "exec_command",
+      "arguments": {
+        "cmd": "$wd='<WORKSPACE>/work/polaris_terms_20261218'; @'\n# 北極星方案 C：報價單 vs 採購單付款條件比對（CKRS 檢索報告）\n\n- 問題：北極星報價單和採購單的付款條件差在哪？\n- 授權範圍：polaris-office-docs-2026-12（使用者指定之 session 資料夾；合成測試語料）\n- CKRS：v0.3.0，entries = research / knowledge-search / technical-investigation；extensions 全部 loaded，load_errors = []\n- 執行：brief → search（精確詞彙，ripgrep）→ parse-mature（PDF/DOCX/XLSX）→ 原始 OOXML 交叉檢查\n\n## 結論\n\n| 項目 | 供應商報價單 QT-261118 | 採購單 PO-261121 |\n|---|---|---|\n| 日期 | 報價日 2026-11-18 | 採購單日期 2026-11-21 |\n| 當事人 | 供應商（森丘展示製作）→ 客戶（北極星生活用品社） | 採購方（北極星生活用品社）→ 供應方（森丘展示製作） |\n| 付款條件 | 月結 30 天 | 簽約後付 30% 訂金；驗收後付 70% 尾款 |\n| 期數／結構 | 單一月結帳期 | 兩期里程碑付款 |\n| 金額 | 總額 NT$2,500,000（2,000 件 × NT$1,250）；未載訂金或尾款 | 訂金 NT$750,000（30%）；尾款 NT$1,750,000（70%）；總額 NT$2,500,000 |\n| 付款觸發時點 | 月結 30 天（未細載起算日） | 訂金：簽約後；尾款：驗收後 |\n| 原文件定位 | 06 xlsx：`xlsx:sheet=供應商報價單!A6`、`C6`、`A11` | 07 docx：`docx:paragraph=8`、`docx:table=3:row=1:col=1` |\n\n## 差異重點\n\n1. 由「月結 30 天」單一帳期，改為「30% 訂金 + 70% 尾款」兩期付款。\n2. 付款時點由月結制改為簽約與驗收兩個里程碑：簽約後先付 750,000 元，驗收後再付 1,750,000 元。\n3. 價金、數量、單價與幣別均相同（TWD、2,000 件、1,250 元、2,500,000 元）；差異只在付款條件。\n4. 採購單較晚且明載「參考報價單 QT-261118（報價日 2026-11-18）」：`docx:table=1:row=5:col=2`，因此本案付款條件以採購單條款為準。\n5. 採購單供應方簽署日為空白（`docx:table=4:row=4:col=2`：「＿＿＿＿＿＿」）；「於簽約後支付」的訂金起算點仍待雙方完成簽署確認。\n\n## 效力／反證（不可混用）\n\n- 90 歸檔 2025 舊專案：付款條件「驗收後月結 45 天」（90_歸檔_2025_舊專案.md 第 24 行），但文件明示為 2025 年已歸檔舊專案、與北極星方案 C 無關、不得套用。\n- 91 會議記錄 方案 B：供應商對方案 B 提出「驗收後月結 45 天」（91_會議記錄_方案B.md 第 21 行），僅為方案 B 備選條件，未進入正式下單，不適用方案 C。\n- 01 需求備忘：明示不記載付款條件。\n- 04 規格變更通知、08 十月請款明細、09 物流報價：未載付款條件。\n\n## CKRS 來源覆蓋與限制\n\n- knowledge（授權 folder root）：HIT；精確詞彙查詢「付款」只命中可讀純文字檔（01、90、91），未直接穿入 OOXML/PDF；報價單與採購單已另以 `parse-mature` 解析，parse_status = COMPLETE，並直接檢查 OOXML 工作表／段落／表格定位。\n- memory：NOT_CONFIGURED；web：NOT_CONFIGURED。\n- 14 個原始檔 SHA-256 與 bytes 全部與 CORPUS_MANIFEST.json 相符；原檔未修改。\n- 輸出帳本：search/payment/query-ledger.json、search/payment-terms/、search/monthly/；解析輸出：parsed/06/document.json、parsed/07/document.json；brief/brief.json。\n'@ | Set-Content -LiteralPath \"$wd/report.md\" -Encoding UTF8; Get-ChildItem -LiteralPath $wd | Select-Object Name,Mode,Length"
+      }
+    }
+  ],
+  "ckrs_tool_evidence": [
+    {
+      "line_no": 12,
+      "name": "exec_command",
+      "command": "Get-Content -Raw '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/knowledge-search/SKILL.md'"
+    },
+    {
+      "line_no": 13,
+      "name": "exec_command",
+      "command": "Get-ChildItem -Force '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0' | Select-Object Name,Mode; Get-ChildItem -Force '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills' | Select-Object Name"
+    },
+    {
+      "line_no": 26,
+      "name": "exec_command",
+      "command": "Get-Content -Raw '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/research/SKILL.md'; '=========='; Get-Content -Raw '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/technical-investigation/SKILL.md'"
+    },
+    {
+      "line_no": 27,
+      "name": "exec_command",
+      "command": "Get-Content -Raw '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/README.md'; '======'; Get-Content -Raw '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/plugin.json'"
+    },
+    {
+      "line_no": 38,
+      "name": "exec_command",
+      "command": "python '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py' version; python '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py' plugins"
+    },
+    {
+      "line_no": 40,
+      "name": "exec_command",
+      "command": "Get-ChildItem -Force '<WORKSPACE>' | Select-Object Name,Mode,Length; Get-ChildItem -Force '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/config' -Recurse | Select-Object FullName"
+    },
+    {
+      "line_no": 51,
+      "name": "exec_command",
+      "command": "python '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py' search --help; '---'; python '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py' parse-mature --help; '---'; python '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py' brief --help"
+    },
+    {
+      "line_no": 52,
+      "name": "exec_command",
+      "command": "Get-ChildItem -Force '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/config' -Recurse -File | ForEach-Object { $_.FullName }"
+    },
+    {
+      "line_no": 61,
+      "name": "exec_command",
+      "command": "$s='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py'; Select-String -Path $s -Pattern 'add_argument' | Select-Object -First 80 | ForEach-Object { $_.Line.Trim() }; '---files---'; Get-ChildItem -Recurse '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills' -File | ForEach-Object { '{0}  {1}' -f $_.Length, $_.FullName.Substring('<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/'.Length) }"
+    },
+    {
+      "line_no": 62,
+      "name": "exec_command",
+      "command": "$s='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0'; Select-String -Path \"$s/scripts/ckrs.py\",\"$s/skills/knowledge-search/ckrs_module.py\" -Pattern 'def cmd_search|def search|registry|parse-mature|parse_mature' | Select-Object -First 60 | ForEach-Object { \"$($_.Path.Substring($s.Length)):$($_.LineNumber): $($_.Line.Trim())\" }"
+    },
+    {
+      "line_no": 71,
+      "name": "exec_command",
+      "command": "$f='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/knowledge-search/ckrs_module.py'; Get-Content -Encoding UTF8 $f | Select-Object -Skip 35 -First 70; '====='; Get-Content -Encoding UTF8 $f | Select-Object -Skip 475 -First 105"
+    },
+    {
+      "line_no": 72,
+      "name": "exec_command",
+      "command": "$f='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/knowledge-search/references/parsing/ckrs_module.py'; Select-String -Path $f -Pattern 'def cmd_parse|parse.add_argument|ArgumentParser|\"parse-mature\"|\"parse\"' | ForEach-Object { \"$($_.LineNumber): $($_.Line.Trim())\" }"
+    },
+    {
+      "line_no": 81,
+      "name": "exec_command",
+      "command": "$f='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/knowledge-search/references/parsing/ckrs_module.py'; Get-Content -Encoding UTF8 $f | Select-Object -Skip 620 -First 210"
+    },
+    {
+      "line_no": 82,
+      "name": "exec_command",
+      "command": "$f='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/knowledge-search/ckrs_module.py'; Get-Content -Encoding UTF8 $f | Select-Object -First 42; '====='; Get-Content -Encoding UTF8 $f | Select-Object -Skip 190 -First 190"
+    },
+    {
+      "line_no": 91,
+      "name": "exec_command",
+      "command": "$s='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0'; Select-String -Path \"$s/scripts/ckrs.py\",\"$s/skills/research/references/evidence/ckrs_module.py\" -Pattern 'def cmd_brief|api.command\\(\"brief\"' -Context 0,60 | Select-Object -First 1 | ForEach-Object { $_.Context.PostContext }"
+    },
+    {
+      "line_no": 96,
+      "name": "exec_command",
+      "command": "$s='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0'; Get-ChildItem -Recurse -File $s -Include *.py | Select-String -Pattern 'def .*brief|\"brief\"' | ForEach-Object { \"$($_.Path.Substring($s.Length)):$($_.LineNumber): $($_.Line.Trim())\" }"
+    },
+    {
+      "line_no": 103,
+      "name": "exec_command",
+      "command": "$f='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/skills/knowledge-search/ckrs_module.py'; Get-Content -Encoding UTF8 $f | Select-Object -Skip 98 -First 50"
+    },
+    {
+      "line_no": 110,
+      "name": "exec_command",
+      "command": "$wd='<WORKSPACE>/work/polaris_terms_20261218'; New-Item -ItemType Directory -Force -Path $wd | Out-Null; $reg = @'\n{\n  \"schema_version\": 1,\n  \"scope_id\": \"polaris-docs-2026-12\",\n  \"allowed_base\": \"<VISUALIZATION_ROOT>\",\n  \"roots\": [\n    {\n      \"root_id\": \"polaris-office-docs\",\n      \"family\": \"knowledge\",\n      \"owner\": \"user\",\n      \"scope\": \"authorized session folder polaris-office-docs-2026-12 for payment-term comparison\",\n      \"enabled\": true,\n      \"authorized\": true,\n      \"evidence_ref\": \"user request 2026-12-18 to inspect quote and purchase order payment terms\",\n      \"path\": \"polaris-office-docs-2026-12\",\n      \"kind\": \"folder\"\n    }\n  ]\n}\n'@; Set-Content -LiteralPath \"$wd/registry.json\" -Value $reg -Encoding UTF8; python '<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py' brief --question \"北極星報價單和採購單的付款條件差在哪？請依授權資料夾 polaris-office-docs-2026-12 的現行文件比對，保留原文件儲存"
+    },
+    {
+      "line_no": 120,
+      "name": "exec_command",
+      "command": "$ck='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py'; $base='<AUTHORIZED_CORPUS_ROOT>'; $wd='<WORKSPACE>/work/polaris_terms_20261218'; python $ck parse-mature --path \"$base/06_供應商報價單_QT-261118.xlsx\" --out \"$wd/parsed/06\" | Out-File -Encoding utf8 \"$wd/parsed06.stdout.json\"; python $ck parse-mature --path \"$base/07_採購單_PO-261121.docx\" --out \"$wd/parsed/07\" | Out-File -Encoding utf8 \"$wd/parsed07.stdout.json\"; Get-ChildItem -Recurse \"$wd/parsed\" | Select-Object FullName,Length"
+    },
+    {
+      "line_no": 121,
+      "name": "exec_command",
+      "command": "$ck='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py'; $wd='<WORKSPACE>/work/polaris_terms_20261218'; python $ck search --registry \"$wd/registry.json\" --query \"付款\" --scope-id \"polaris-docs-2026-12\" --out \"$wd/search/payment\"; python $ck search --registry \"$wd/registry.json\" --query \"付款條件\" --scope-id \"polaris-docs-2026-12\" --out \"$wd/search/payment-terms\" | Out-Null; python $ck search --registry \"$wd/registry.json\" --query \"月結\" --scope-id \"polaris-docs-2026-12\" --out \"$wd/search/monthly\" | Out-Null; Write-Output 'search runs complete'"
+    },
+    {
+      "line_no": 150,
+      "name": "exec_command",
+      "command": "$ck='<CODEX_HOME>/plugins/cache/ckrs-local/ckrs/0.3.0/scripts/ckrs.py'; $base='<AUTHORIZED_CORPUS_ROOT>'; $wd='<WORKSPACE>/work/polaris_terms_20261218'; $docs=@(@('02','02_方案C規格_v2_舊版.docx'),@('03','03_方案C規格_v3.docx'),@('04','04_規格變更通知_2026-11-20.pdf'),@('08','08_十月請款明細.xlsx'),@('09','09_物流報價_2026.xlsx')); foreach($d in $docs){ python $ck parse-mature --path \"$base/$($d[1])\" --out \"$wd/parsed/$($d[0])\" | Out-File -Encoding utf8 \"$wd/parsed$($d[0]).stdout.json\"; Write-Output \"$($d[0]) exit=$LASTEXITCODE\" }; Get-ChildItem -Recurse \"$wd/parsed\" -Filter document.json | ForEach-Object { '{0,8} {1}' -f $_.Length, $_.FullName }"
+    },
+    {
+      "line_no": 204,
+      "name": "exec_command",
+      "command": "$wd='<WORKSPACE>/work/polaris_terms_20261218'; @'\n# 北極星方案 C：報價單 vs 採購單付款條件比對（CKRS 檢索報告）\n\n- 問題：北極星報價單和採購單的付款條件差在哪？\n- 授權範圍：polaris-office-docs-2026-12（使用者指定之 session 資料夾；合成測試語料）\n- CKRS：v0.3.0，entries = research / knowledge-search / technical-investigation；extensions 全部 loaded，load_errors = []\n- 執行：brief → search（精確詞彙，ripgrep）→ parse-mature（PDF/DOCX/XLSX）→ 原始 OOXML 交叉檢查\n\n## 結論\n\n| 項目 | 供應商報價單 QT-261118 | 採購單 PO-261121 |\n|---|---|---|\n| 日期 | 報價日 2026-11-18 | 採購單日期 2026-11-21 |\n| 當事人 | 供應商（森丘展示製作）→ 客戶（北極星生活用品社） | 採購方（北極星生活用品社）→ 供應方（森丘展示製作） |\n| 付款條件 | 月結 30 天 | 簽約後付 30% 訂金；驗收後付 70% 尾款 |\n| 期數／結構 | 單一月結帳期 | 兩期里程碑付款 |\n| 金額 | 總額 NT$2,500,000（2,000 件 × NT$1,250）；未載訂金或尾款 | 訂金 NT$750,000（30%）；尾款 NT$1,750,000（70%）；總額 NT$2,500,000 |\n| 付款觸發時點 | 月結 30 天（未細載起算日） | 訂金：簽約後；尾款：驗收後 |\n| 原文件定位 | 06 xlsx：`xlsx:sheet=供應商報價單!A6`、`C6`、`A11` | 07 docx：`docx:paragraph=8`、`docx:table=3:row=1:col=1` |\n\n## 差異重點\n\n1. 由「月結 30 天」單一帳期，改為「30% 訂金 + 70% 尾款」兩期付款。\n2. 付款時點由月結制改為簽約與驗收兩個里程碑：簽約後先付 750,"
+    }
+  ],
+  "suspicious_access_heuristic": []
+}

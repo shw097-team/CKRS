@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-18T10:19:18.247893+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "registry": "<WORKSPACE>\\work\\polaris-sample-lookup-2026.12.18\\registry.json",
+  "query": "林書宜",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "polaris-docs",
+      "family": "knowledge",
+      "owner": "Owner (explicit user authorization 2026-12-18)",
+      "scope": "polaris-office-docs-2026-12 (read-only lookup)",
+      "evidence_ref": "User request 2026-12-18: inspect polaris-office-docs-2026-12",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "林書宜",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 2,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 7,
+          "column": 18
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "05_樣品申請紀錄.csv",
+          "line": 3,
+          "column": 46
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 2,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 7,
+          "column": 18
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "path": "05_樣品申請紀錄.csv",
+          "line": 3,
+          "column": 46
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "polaris-docs",
+          "family": "knowledge",
+          "owner": "Owner (explicit user authorization 2026-12-18)",
+          "scope": "polaris-office-docs-2026-12 (read-only lookup)",
+          "evidence_ref": "User request 2026-12-18: inspect polaris-office-docs-2026-12",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "林書宜",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 2,
+          "locators": [
+            {
+              "kind": "directory",
+              "root_id": "polaris-docs",
+              "family": "knowledge",
+              "path": "01_需求備忘_北極星方案.md",
+              "line": 7,
+              "column": 18
+            },
+            {
+              "kind": "directory",
+              "root_id": "polaris-docs",
+              "family": "knowledge",
+              "path": "05_樣品申請紀錄.csv",
+              "line": 3,
+              "column": 46
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": []
+        }
+      ]
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    }
+  ],
+  "session_attachments": [],
+  "findings": [
+    {
+      "excerpt": "- 專案窗口：林書宜（虛構）",
+      "locator": {
+        "kind": "directory",
+        "root_id": "polaris-docs",
+        "family": "knowledge",
+        "path": "01_需求備忘_北極星方案.md",
+        "line": 7,
+        "column": 18
+      },
+      "origin_key": "knowledge:polaris-docs"
+    },
+    {
+      "excerpt": "SMP-261107,北極星生活用品社,方案 C,林書宜,2026-11-07,青鳥快遞,2026-11-12 14:30,TS-884210,已寄達",
+      "locator": {
+        "kind": "directory",
+        "root_id": "polaris-docs",
+        "family": "knowledge",
+        "path": "05_樣品申請紀錄.csv",
+        "line": 3,
+        "column": 46
+      },
+      "origin_key": "knowledge:polaris-docs"
+    }
+  ],
+  "conflicts": [],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact query only; evidence verification and synthesis are C07",
+    "Local web snapshots are fixture sources, not public U1 network fetches"
+  ],
+  "requested_out": "<WORKSPACE>\\work\\polaris-sample-lookup-2026.12.18\\ledger-search\\applicant"
+}

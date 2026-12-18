@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "kind": "RootDiscoverySnapshot",
+  "at": "2026-12-18T10:28:41.186651+00:00",
+  "scope_id": "polaris-oct-claim-2026-12-18",
+  "query": "請款總額",
+  "roots": [
+    {
+      "root_id": "polaris-office-docs-2026-12",
+      "family": "knowledge",
+      "owner": "user-authorized",
+      "scope": "北極星十月請款明細核對",
+      "evidence_ref": "user-request-2026-12-18",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "請款總額",
+      "attempted": true,
+      "outcome": "NO_MATCH",
+      "result_count": 0,
+      "locators": [],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ]
+}

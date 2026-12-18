@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-18T10:23:19.691227+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "registry": "<WORKSPACE>\\work\\polaris-payment-terms-2026-12-18\\authorized-roots.json",
+  "query": "付款條件",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "polaris_office_docs",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "Explicitly authorized local folder in current user request",
+      "evidence_ref": "Current user request: inspect polaris-office-docs-2026-12",
+      "kind": "directory",
+      "enabled": true,
+      "authorized": true,
+      "query": "付款條件",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 5,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 23,
+          "column": 91
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "path": "90_歸檔_2025_舊專案.md",
+          "line": 24,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "path": "91_會議記錄_方案B.md",
+          "line": 19,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "path": "91_會議記錄_方案B.md",
+          "line": 21,
+          "column": 34
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "path": "91_會議記錄_方案B.md",
+          "line": 22,
+          "column": 61
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 5,
+      "locators": [
+        {
+          "kind": "directory",
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 23,
+          "column": 91
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "path": "90_歸檔_2025_舊專案.md",
+          "line": 24,
+          "column": 3
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "path": "91_會議記錄_方案B.md",
+          "line": 19,
+          "column": 10
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "path": "91_會議記錄_方案B.md",
+          "line": 21,
+          "column": 34
+        },
+        {
+          "kind": "directory",
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "path": "91_會議記錄_方案B.md",
+          "line": 22,
+          "column": 61
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "polaris_office_docs",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "Explicitly authorized local folder in current user request",
+          "evidence_ref": "Current user request: inspect polaris-office-docs-2026-12",
+          "kind": "directory",
+          "enabled": true,
+          "authorized": true,
+          "query": "付款條件",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 5,
+          "locators": [
+            {
+              "kind": "directory",
+              "root_id": "polaris_office_docs",
+              "family": "knowledge",
+              "path": "01_需求備忘_北極星方案.md",
+              "line": 23,
+              "column": 91
+            },
+            {
+              "kind": "directory",
+              "root_id": "polaris_office_docs",
+              "family": "knowledge",
+              "path": "90_歸檔_2025_舊專案.md",
+              "line": 24,
+              "column": 3
+            },
+            {
+              "kind": "directory",
+              "root_id": "polaris_office_docs",
+              "family": "knowledge",
+              "path": "91_會議記錄_方案B.md",
+              "line": 19,
+              "column": 10
+            },
+            {
+              "kind": "directory",
+              "root_id": "polaris_office_docs",
+              "family": "knowledge",
+              "path": "91_會議記錄_方案B.md",
+              "line": 21,
+              "column": 34
+            },
+            {
+              "kind": "directory",
+              "root_id": "polaris_office_docs",
+              "family": "knowledge",
+              "path": "91_會議記錄_方案B.md",
+              "line": 22,
+              "column": 61
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": []
+        }
+      ]
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    }
+  ],
+  "session_attachments": [],
+  "findings": [
+    {
+      "excerpt": "2. 本備忘僅說明專案背景與時程，不記載具體產品規格、包裝材質、付款條件或運輸費率。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "polaris_office_docs",
+        "family": "knowledge",
+        "path": "01_需求備忘_北極星方案.md",
+        "line": 23,
+        "column": 91
+      },
+      "origin_key": "knowledge:polaris_office_docs"
+    },
+    {
+      "excerpt": "| 付款條件 | 驗收後月結 45 天 |",
+      "locator": {
+        "kind": "directory",
+        "root_id": "polaris_office_docs",
+        "family": "knowledge",
+        "path": "90_歸檔_2025_舊專案.md",
+        "line": 24,
+        "column": 3
+      },
+      "origin_key": "knowledge:polaris_office_docs"
+    },
+    {
+      "excerpt": "## 二、付款條件",
+      "locator": {
+        "kind": "directory",
+        "root_id": "polaris_office_docs",
+        "family": "knowledge",
+        "path": "91_會議記錄_方案B.md",
+        "line": 19,
+        "column": 10
+      },
+      "origin_key": "knowledge:polaris_office_docs"
+    },
+    {
+      "excerpt": "1. 供應商對方案 B 提出之付款條件為「驗收後月結 45 天」。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "polaris_office_docs",
+        "family": "knowledge",
+        "path": "91_會議記錄_方案B.md",
+        "line": 21,
+        "column": 34
+      },
+      "origin_key": "knowledge:polaris_office_docs"
+    },
+    {
+      "excerpt": "2. 採購部認為方案 B 尚未進入正式下單階段，付款條件僅列為備選條件。",
+      "locator": {
+        "kind": "directory",
+        "root_id": "polaris_office_docs",
+        "family": "knowledge",
+        "path": "91_會議記錄_方案B.md",
+        "line": 22,
+        "column": 61
+      },
+      "origin_key": "knowledge:polaris_office_docs"
+    }
+  ],
+  "conflicts": [],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact query only; evidence verification and synthesis are C07",
+    "Local web snapshots are fixture sources, not public U1 network fetches"
+  ],
+  "requested_out": "<WORKSPACE>\\work\\polaris-payment-terms-2026-12-18\\ledger"
+}

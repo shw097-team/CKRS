@@ -1,0 +1,78 @@
+### 09_物流報價_2026.xlsx | doc_id=doc-8bdf403b595a86ea | sha256=8bdf403b595a86ea6e5d6575d95782e8e51270b32bf50052ff66680894ec03fb | status=COMPLETE
+[block 0 loc="xlsx:sheet=物流報價!A1"] SYNTHETIC BENCHMARK FIXTURE — 非真實資料
+[block 1 loc="xlsx:sheet=物流報價!A2"] 2026 年物流報價
+[block 2 loc="xlsx:sheet=物流報價!A3"] 適用專案：北極星生活用品社 展示架方案 C
+[block 3 loc="xlsx:sheet=物流報價!D3"] 報價年度：2026 年
+[block 4 loc="xlsx:sheet=物流報價!G3"] 幣別：新台幣（TWD）
+[block 5 loc="xlsx:sheet=物流報價!A4"] 總重量（kg）
+[block 6 loc="xlsx:sheet=物流報價!C4"] 600
+[block 7 loc="xlsx:sheet=物流報價!D4"] 計費重量（kg）
+[block 8 loc="xlsx:sheet=物流報價!F4"] 600
+[block 9 loc="xlsx:sheet=物流報價!G4"] 計費重量依單一方案全程計收
+[block 10 loc="xlsx:sheet=物流報價!A6"] 運輸方式
+[block 11 loc="xlsx:sheet=物流報價!B6"] 計費重量（kg）
+[block 12 loc="xlsx:sheet=物流報價!C6"] 計費單價（新台幣/kg）
+[block 13 loc="xlsx:sheet=物流報價!D6"] 最低收費（新台幣）
+[block 14 loc="xlsx:sheet=物流報價!E6"] 燃油附加費率
+[block 15 loc="xlsx:sheet=物流報價!F6"] 港口費用（新台幣）
+[block 16 loc="xlsx:sheet=物流報價!G6"] door-to-door 運輸日數
+[block 17 loc="xlsx:sheet=物流報價!H6"] 計價規則
+[block 18 loc="xlsx:sheet=物流報價!A7"] 空運
+[block 19 loc="xlsx:sheet=物流報價!B7"] 600
+[block 20 loc="xlsx:sheet=物流報價!C7"] 24
+[block 21 loc="xlsx:sheet=物流報價!D7"] 無
+[block 22 loc="xlsx:sheet=物流報價!E7"] 15%
+[block 23 loc="xlsx:sheet=物流報價!F7"] 不適用
+[block 24 loc="xlsx:sheet=物流報價!G7"] 6
+[block 25 loc="xlsx:sheet=物流報價!H7"] 基本運費＝計費重量 × 24 元/kg；燃油附加費＝基本運費 × 15%；無最低收費、無港口費用。
+[block 26 loc="xlsx:sheet=物流報價!A8"] 海運
+[block 27 loc="xlsx:sheet=物流報價!B8"] 600
+[block 28 loc="xlsx:sheet=物流報價!C8"] 9
+[block 29 loc="xlsx:sheet=物流報價!D8"] 6000
+[block 30 loc="xlsx:sheet=物流報價!E8"] 0%（不另計）
+[block 31 loc="xlsx:sheet=物流報價!F8"] 1850
+[block 32 loc="xlsx:sheet=物流報價!G8"] 25
+[block 33 loc="xlsx:sheet=物流報價!H8"] 基本運費＝計費重量 × 9 元/kg；未達最低收費新台幣 6,000 元者以 6,000 元計；另加港口費用新台幣 1,850 元；不另計燃油附加費。
+[block 34 loc="xlsx:sheet=物流報價!A10"] 計價通則：表列費率、最低收費與港口費用均以新台幣計價；計費重量為 600 kg。
+[block 35 loc="xlsx:sheet=物流報價!A11"] 空運：費率 24 元/kg，燃油附加費按基本運費之 15% 另計，無最低收費，港口費用不適用，door-to-door 6 日。
+[block 36 loc="xlsx:sheet=物流報價!A12"] 海運：費率 9 元/kg，最低收費門檻新台幣 6,000 元（未達門檻以 6,000 元計），另加港口費用新台幣 1,850 元，不另計燃油附加費，door-to-door 25 日。
+[block 37 loc="xlsx:sheet=物流報價!A13"] 本報價表僅適用本頁所列方案；其他專案或方案之費率不適用。
+[table 0 loc=xlsx:sheet=物流報價]
+  xlsx:sheet=物流報價!A1 = SYNTHETIC BENCHMARK FIXTURE — 非真實資料
+  xlsx:sheet=物流報價!A2 = 2026 年物流報價
+  xlsx:sheet=物流報價!A3 = 適用專案：北極星生活用品社 展示架方案 C
+  xlsx:sheet=物流報價!D3 = 報價年度：2026 年
+  xlsx:sheet=物流報價!G3 = 幣別：新台幣（TWD）
+  xlsx:sheet=物流報價!A4 = 總重量（kg）
+  xlsx:sheet=物流報價!C4 = 600
+  xlsx:sheet=物流報價!D4 = 計費重量（kg）
+  xlsx:sheet=物流報價!F4 = 600
+  xlsx:sheet=物流報價!G4 = 計費重量依單一方案全程計收
+  xlsx:sheet=物流報價!A6 = 運輸方式
+  xlsx:sheet=物流報價!B6 = 計費重量（kg）
+  xlsx:sheet=物流報價!C6 = 計費單價（新台幣/kg）
+  xlsx:sheet=物流報價!D6 = 最低收費（新台幣）
+  xlsx:sheet=物流報價!E6 = 燃油附加費率
+  xlsx:sheet=物流報價!F6 = 港口費用（新台幣）
+  xlsx:sheet=物流報價!G6 = door-to-door 運輸日數
+  xlsx:sheet=物流報價!H6 = 計價規則
+  xlsx:sheet=物流報價!A7 = 空運
+  xlsx:sheet=物流報價!B7 = 600
+  xlsx:sheet=物流報價!C7 = 24
+  xlsx:sheet=物流報價!D7 = 無
+  xlsx:sheet=物流報價!E7 = 15%
+  xlsx:sheet=物流報價!F7 = 不適用
+  xlsx:sheet=物流報價!G7 = 6
+  xlsx:sheet=物流報價!H7 = 基本運費＝計費重量 × 24 元/kg；燃油附加費＝基本運費 × 15%；無最低收費、無港口費用。
+  xlsx:sheet=物流報價!A8 = 海運
+  xlsx:sheet=物流報價!B8 = 600
+  xlsx:sheet=物流報價!C8 = 9
+  xlsx:sheet=物流報價!D8 = 6000
+  xlsx:sheet=物流報價!E8 = 0%（不另計）
+  xlsx:sheet=物流報價!F8 = 1850
+  xlsx:sheet=物流報價!G8 = 25
+  xlsx:sheet=物流報價!H8 = 基本運費＝計費重量 × 9 元/kg；未達最低收費新台幣 6,000 元者以 6,000 元計；另加港口費用新台幣 1,850 元；不另計燃油附加費。
+  xlsx:sheet=物流報價!A10 = 計價通則：表列費率、最低收費與港口費用均以新台幣計價；計費重量為 600 kg。
+  xlsx:sheet=物流報價!A11 = 空運：費率 24 元/kg，燃油附加費按基本運費之 15% 另計，無最低收費，港口費用不適用，door-to-door 6 日。
+  xlsx:sheet=物流報價!A12 = 海運：費率 9 元/kg，最低收費門檻新台幣 6,000 元（未達門檻以 6,000 元計），另加港口費用新台幣 1,850 元，不另計燃油附加費，door-to-door 25 日。
+  xlsx:sheet=物流報價!A13 = 本報價表僅適用本頁所列方案；其他專案或方案之費率不適用。

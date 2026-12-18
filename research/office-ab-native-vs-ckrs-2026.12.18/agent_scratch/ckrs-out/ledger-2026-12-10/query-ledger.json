@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "kind": "QueryLedger",
+  "created_at": "2026-12-18T10:24:18.644317+00:00",
+  "scope_id": "polaris-office-docs-2026-12",
+  "registry": "<WORKSPACE>\\ckrs-out\\registry.json",
+  "query": "2026-12-10",
+  "engine": "ripgrep",
+  "roots": [
+    {
+      "root_id": "polaris-office-docs-2026-12",
+      "family": "knowledge",
+      "owner": "user",
+      "scope": "user-authorized local folder for this question",
+      "evidence_ref": "user message 2026-12-18: inspect polaris-office-docs-2026-12 folder",
+      "kind": "local_folder",
+      "enabled": true,
+      "authorized": true,
+      "query": "2026-12-10",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 4,
+      "locators": [
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 16,
+          "column": 27
+        },
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "10_出貨時程.md",
+          "line": 7,
+          "column": 36
+        },
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "10_出貨時程.md",
+          "line": 13,
+          "column": 44
+        },
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "10_出貨時程.md",
+          "line": 14,
+          "column": 65
+        }
+      ],
+      "reason": null,
+      "blocked_reparse": []
+    }
+  ],
+  "coverage": [
+    {
+      "family": "knowledge",
+      "attempted": true,
+      "outcome": "HIT",
+      "result_count": 4,
+      "locators": [
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "01_需求備忘_北極星方案.md",
+          "line": 16,
+          "column": 27
+        },
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "10_出貨時程.md",
+          "line": 7,
+          "column": 36
+        },
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "10_出貨時程.md",
+          "line": 13,
+          "column": 44
+        },
+        {
+          "kind": "local_folder",
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "path": "10_出貨時程.md",
+          "line": 14,
+          "column": 65
+        }
+      ],
+      "sources": [
+        {
+          "root_id": "polaris-office-docs-2026-12",
+          "family": "knowledge",
+          "owner": "user",
+          "scope": "user-authorized local folder for this question",
+          "evidence_ref": "user message 2026-12-18: inspect polaris-office-docs-2026-12 folder",
+          "kind": "local_folder",
+          "enabled": true,
+          "authorized": true,
+          "query": "2026-12-10",
+          "attempted": true,
+          "outcome": "HIT",
+          "result_count": 4,
+          "locators": [
+            {
+              "kind": "local_folder",
+              "root_id": "polaris-office-docs-2026-12",
+              "family": "knowledge",
+              "path": "01_需求備忘_北極星方案.md",
+              "line": 16,
+              "column": 27
+            },
+            {
+              "kind": "local_folder",
+              "root_id": "polaris-office-docs-2026-12",
+              "family": "knowledge",
+              "path": "10_出貨時程.md",
+              "line": 7,
+              "column": 36
+            },
+            {
+              "kind": "local_folder",
+              "root_id": "polaris-office-docs-2026-12",
+              "family": "knowledge",
+              "path": "10_出貨時程.md",
+              "line": 13,
+              "column": 44
+            },
+            {
+              "kind": "local_folder",
+              "root_id": "polaris-office-docs-2026-12",
+              "family": "knowledge",
+              "path": "10_出貨時程.md",
+              "line": 14,
+              "column": 65
+            }
+          ],
+          "reason": null,
+          "blocked_reparse": []
+        }
+      ]
+    },
+    {
+      "family": "memory",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    },
+    {
+      "family": "web",
+      "attempted": false,
+      "outcome": "NOT_CONFIGURED",
+      "result_count": 0,
+      "locators": [],
+      "sources": []
+    }
+  ],
+  "session_attachments": [],
+  "findings": [
+    {
+      "excerpt": "- 通路補貨上架日：2026-12-10",
+      "locator": {
+        "kind": "local_folder",
+        "root_id": "polaris-office-docs-2026-12",
+        "family": "knowledge",
+        "path": "01_需求備忘_北極星方案.md",
+        "line": 16,
+        "column": 27
+      },
+      "origin_key": "knowledge:polaris-office-docs-2026-12"
+    },
+    {
+      "excerpt": "- 通路補貨截止／上架日：2026-12-10",
+      "locator": {
+        "kind": "local_folder",
+        "root_id": "polaris-office-docs-2026-12",
+        "family": "knowledge",
+        "path": "10_出貨時程.md",
+        "line": 7,
+        "column": 36
+      },
+      "origin_key": "knowledge:polaris-office-docs-2026-12"
+    },
+    {
+      "excerpt": "2. 通路補貨截止日與上架日同為 2026-12-10；預估到貨日須不晚於 2026-12-10。",
+      "locator": {
+        "kind": "local_folder",
+        "root_id": "polaris-office-docs-2026-12",
+        "family": "knowledge",
+        "path": "10_出貨時程.md",
+        "line": 13,
+        "column": 44
+      },
+      "origin_key": "knowledge:polaris-office-docs-2026-12"
+    },
+    {
+      "excerpt": "3. 延後到貨即錯過本次檔期：凡預估到貨日晚於 2026-12-10，通路端即無法完成補貨與上架，不另保留檔期。",
+      "locator": {
+        "kind": "local_folder",
+        "root_id": "polaris-office-docs-2026-12",
+        "family": "knowledge",
+        "path": "10_出貨時程.md",
+        "line": 14,
+        "column": 65
+      },
+      "origin_key": "knowledge:polaris-office-docs-2026-12"
+    }
+  ],
+  "conflicts": [],
+  "status": "LIMITED",
+  "limitations": [
+    "C02 source discovery/exact query only; evidence verification and synthesis are C07",
+    "Local web snapshots are fixture sources, not public U1 network fetches"
+  ],
+  "requested_out": "<WORKSPACE>\\ckrs-out\\ledger-2026-12-10"
+}
