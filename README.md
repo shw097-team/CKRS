@@ -1,3 +1,7 @@
+> **FREEZE / 停止更新公告（2026-12-20，Owner 指示）**
+>
+> 本 `CKRS` repository is frozen and no longer updated. 自 2026-12-20 起，對 CKRS／PA-ASES 及其 AES 系列（`AES-CKRS`／`AES-PA-ASES`）的任何更新、升級、修補、研究或候選整合，統一集中於 AES repo：<https://github.com/shw097-team/AES>。本 repo 僅保留歷史、baseline tag 與稽核證據；README 不再更新。
+
 # CKRS — Composable Knowledge & Research Stack
 
 > **版本回推（2026-12-19，Owner-authorized）：** `v0.5.0` 已重新成為現行
